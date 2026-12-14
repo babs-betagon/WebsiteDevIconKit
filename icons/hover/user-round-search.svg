@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-search a-user-round-search">
+<style>.a-user-round-search *{transform-box:view-box}.a-user-round-search:hover :is(.e3,.e4){transform-origin:18.5px 18.5px;animation:lc-user-round-search-o 2s ease-in-out infinite}@keyframes lc-user-round-search-o{0%{transform:rotate(0) translate(0) rotate(0)}15%{transform:rotate(0) translate(1.5px) rotate(0)}85%{transform:rotate(360deg) translate(1.5px) rotate(-360deg)}100%{transform:rotate(360deg) translate(0) rotate(-360deg)}}@media (prefers-reduced-motion:reduce){.a-user-round-search *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="10" cy="8" r="5"/>
+<path class="e2" pathLength="1" d="M2 21a8 8 0 0 1 10.434-7.62"/>
+<circle class="e3" pathLength="1" cx="18" cy="18" r="3"/>
+<path class="e4" pathLength="1" d="m22 22-1.9-1.9"/>
+</svg>

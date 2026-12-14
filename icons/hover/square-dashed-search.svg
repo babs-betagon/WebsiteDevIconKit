@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-dashed-search a-square-dashed-search">
+<style>.a-square-dashed-search *{transform-box:view-box}.a-square-dashed-search:hover :is(.e3,.e11){transform-origin:17.5px 17.5px;animation:lc-square-dashed-search-o 2s ease-in-out infinite}@keyframes lc-square-dashed-search-o{0%{transform:rotate(0) translate(0) rotate(0)}15%{transform:rotate(0) translate(1.5px) rotate(0)}85%{transform:rotate(360deg) translate(1.5px) rotate(-360deg)}100%{transform:rotate(360deg) translate(0) rotate(-360deg)}}@media (prefers-reduced-motion:reduce){.a-square-dashed-search *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 3h1"/>
+<path class="e2" pathLength="1" d="M19 3a2 2 0 0 1 2 2"/>
+<path class="e3" pathLength="1" d="m21 21-1.875-1.875"/>
+<path class="e4" pathLength="1" d="M21 9v1"/>
+<path class="e5" pathLength="1" d="M3 14v1"/>
+<path class="e6" pathLength="1" d="M3 9v1"/>
+<path class="e7" pathLength="1" d="M5 21a2 2 0 0 1-2-2"/>
+<path class="e8" pathLength="1" d="M5 3a2 2 0 0 0-2 2"/>
+<path class="e9" pathLength="1" d="M9 21h1"/>
+<path class="e10" pathLength="1" d="M9 3h1"/>
+<circle class="e11" pathLength="1" cx="17" cy="17" r="3"/>
+</svg>

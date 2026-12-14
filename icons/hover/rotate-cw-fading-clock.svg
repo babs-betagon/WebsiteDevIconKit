@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-cw-fading-clock a-rotate-cw-fading-clock">
+<style>.a-rotate-cw-fading-clock *{transform-box:view-box}.a-rotate-cw-fading-clock:hover :is(.e6,.e7,.e8,.e9){transform-origin:16.5px 14px;animation:lc-rotate-cw-fading-clock-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-rotate-cw-fading-clock-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-rotate-cw-fading-clock *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 3a9.75 9.75 0 0 1 6.74 2.74"/>
+<path class="e2" pathLength="1" d="M18.74 5.74 21 8"/>
+<path class="e3" pathLength="1" d="M21 8V3"/>
+<path class="e4" pathLength="1" d="M7.5 19.794c-6-3.464-6-12.124 0-15.588"/>
+<path class="e5" pathLength="1" d="M7.5 4.206A9 9 0 0 1 12 3"/>
+<path class="e6" pathLength="1" d="M12 7v5l4 2"/>
+<path class="e7" pathLength="1" d="M14 20.775A9 9 0 0 1 12 21"/>
+<path class="e8" pathLength="1" d="M19 17.656a9 9 0 0 1-1.5 1.456"/>
+<path class="e9" pathLength="1" d="M21 12a9 9 0 0 1-.228 2"/>
+<path class="e10" pathLength="1" d="M21 8h-5"/>
+</svg>

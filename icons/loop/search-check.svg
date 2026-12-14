@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-check a-search-check">
+<style>.a-search-check *{transform-box:view-box}.a-search-check :is(.e1,.e3){stroke-dasharray:1 2;animation:lc-search-check-d 2s ease-out infinite both}.a-search-check .e3{animation-delay:0.12s}@keyframes lc-search-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-search-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m8 11 2 2 4-4"/>
+<circle class="e2" pathLength="1" cx="11" cy="11" r="8"/>
+<path class="e3" pathLength="1" d="m21 21-4.3-4.3"/>
+</svg>

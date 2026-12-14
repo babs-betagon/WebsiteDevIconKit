@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tram-front a-tram-front">
+<style>.a-tram-front *{transform-box:view-box}.a-tram-front:hover>*{animation:lc-tram-front-c 2.6s ease-in-out infinite}@keyframes lc-tram-front-c{0%,10%{transform:translateX(0);opacity:1}45%{transform:translateX(16px);opacity:0}46%{transform:translateX(-16px);opacity:0}80%,100%{transform:translateX(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-tram-front *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="16" height="16" x="4" y="3" rx="2"/>
+<path class="e2" pathLength="1" d="M4 11h16"/>
+<path class="e3" pathLength="1" d="M12 3v8"/>
+<path class="e4" pathLength="1" d="m8 19-2 3"/>
+<path class="e5" pathLength="1" d="m18 22-2-3"/>
+<path class="e6" pathLength="1" d="M8 15h.01"/>
+<path class="e7" pathLength="1" d="M16 15h.01"/>
+</svg>

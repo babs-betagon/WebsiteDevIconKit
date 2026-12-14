@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer-check a-printer-check">
+<style>.a-printer-check *{transform-box:view-box}.a-printer-check:hover :is(.e1,.e2){stroke-dasharray:1 2;animation:lc-printer-check-d 2s ease-out infinite both}.a-printer-check:hover .e2{animation-delay:0.12s}@keyframes lc-printer-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-printer-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13.5 22H7a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v.5"/>
+<path class="e2" pathLength="1" d="m16 19 2 2 4-4"/>
+<path class="e3" pathLength="1" d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2"/>
+<path class="e4" pathLength="1" d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/>
+</svg>

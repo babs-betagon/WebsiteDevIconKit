@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-headphones a-book-headphones">
+<style>.a-book-headphones *{transform-box:view-box}.a-book-headphones :is(.e2,.e3){transform-origin:12px 9.5px;animation:lc-book-headphones-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-book-headphones .e3{animation-delay:0.10s}@keyframes lc-book-headphones-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-book-headphones *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>
+<path class="e2" pathLength="1" d="M8 12v-2a4 4 0 0 1 8 0v2"/>
+<circle class="e3" pathLength="1" cx="15" cy="12" r="1"/>
+<circle class="e4" pathLength="1" cx="9" cy="12" r="1"/>
+</svg>

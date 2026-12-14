@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause a-pause">
+<style>.a-pause *{transform-box:view-box}.a-pause:hover .e2{transform-origin:7.5px 12px;animation:lc-pause-b 1.6s ease-in-out infinite}.a-pause:hover .e1{transform-origin:16.5px 12px;animation:lc-pause-b 1.6s ease-in-out .2s infinite}@keyframes lc-pause-b{0%,60%,100%{transform:scaleY(1)}30%{transform:scaleY(.7)}}@media (prefers-reduced-motion:reduce){.a-pause *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" x="14" y="3" width="5" height="18" rx="1"/>
+<rect class="e2" pathLength="1" x="5" y="3" width="5" height="18" rx="1"/>
+</svg>

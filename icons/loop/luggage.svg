@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-luggage a-luggage">
+<style>.a-luggage *{transform-box:view-box}.a-luggage>*{stroke-dasharray:1 2;animation:lc-luggage-d 2.6s ease-in-out infinite both}.a-luggage .e2{animation-delay:0.10s}.a-luggage .e3{animation-delay:0.20s}.a-luggage .e4{animation-delay:0.30s}.a-luggage .e5{animation-delay:0.40s}.a-luggage .e6{animation-delay:0.50s}.a-luggage .e7{animation-delay:0.60s}.a-luggage .e8{animation-delay:0.70s}.a-luggage .e9{animation-delay:0.80s}.a-luggage .e10{animation-delay:0.90s}.a-luggage .e11{animation-delay:1.00s}.a-luggage .e12{animation-delay:1.10s}.a-luggage .e13{animation-delay:1.20s}.a-luggage .e14{animation-delay:1.30s}.a-luggage .e15{animation-delay:1.40s}.a-luggage .e16{animation-delay:1.50s}.a-luggage .e17{animation-delay:1.60s}.a-luggage .e18{animation-delay:1.70s}.a-luggage .e19{animation-delay:1.80s}.a-luggage .e20{animation-delay:1.90s}.a-luggage .e21{animation-delay:2.00s}.a-luggage .e22{animation-delay:2.10s}.a-luggage .e23{animation-delay:2.20s}.a-luggage .e24{animation-delay:2.30s}@keyframes lc-luggage-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-luggage *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2"/>
+<path class="e2" pathLength="1" d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14"/>
+<path class="e3" pathLength="1" d="M10 20h4"/>
+<circle class="e4" pathLength="1" cx="16" cy="20" r="2"/>
+<circle class="e5" pathLength="1" cx="8" cy="20" r="2"/>
+</svg>

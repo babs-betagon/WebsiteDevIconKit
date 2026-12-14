@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business a-briefcase-business">
+<style>.a-briefcase-business *{transform-box:view-box}.a-briefcase-business:hover :is(.e1){transform-origin:12.01px 12px;animation:lc-briefcase-business-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-briefcase-business-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-briefcase-business *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12h.01"/>
+<path class="e2" pathLength="1" d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+<path class="e3" pathLength="1" d="M22 13a18.15 18.15 0 0 1-20 0"/>
+<rect class="e4" pathLength="1" width="20" height="14" x="2" y="6" rx="2"/>
+</svg>

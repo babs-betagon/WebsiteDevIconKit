@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sunrise a-sunrise">
+<style>.a-sunrise *{transform-box:view-box}.a-sunrise .e2{animation:lc-sunrise-u 2.6s ease-out infinite both}.a-sunrise :is(.e3,.e4,.e5,.e7){animation:lc-sunrise-r 2.6s ease-out infinite both}.a-sunrise :is(.e1,.e8){animation:lc-sunrise-a 2.6s ease-out infinite both}@keyframes lc-sunrise-u{0%{transform:translateY(4px);opacity:0}40%,100%{transform:translateY(0);opacity:1}}@keyframes lc-sunrise-r{0%,35%{opacity:0}55%,100%{opacity:1}}@keyframes lc-sunrise-a{0%,40%{transform:translateY(3px);opacity:0}65%,100%{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-sunrise *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 3v6"/>
+<path class="e2" pathLength="1" d="M16 17a4 4 0 0 0-8 0"/>
+<path class="e3" pathLength="1" d="m19.07 9.93-1.41 1.41"/>
+<path class="e4" pathLength="1" d="M2 17h2"/>
+<path class="e5" pathLength="1" d="M20 17h2"/>
+<path class="e6" pathLength="1" d="M22 21H2"/>
+<path class="e7" pathLength="1" d="m4.93 9.93 1.41 1.41"/>
+<path class="e8" pathLength="1" d="m9 6 3-3 3 3"/>
+</svg>

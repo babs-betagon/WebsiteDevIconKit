@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cigarette-off a-cigarette-off">
+<style>.a-cigarette-off *{transform-box:view-box}.a-cigarette-off :is(.e1,.e3,.e4){stroke-dasharray:1 2;animation:lc-cigarette-off-d 2s ease-out infinite both}.a-cigarette-off .e3{animation-delay:0.12s}.a-cigarette-off .e4{animation-delay:0.24s}@keyframes lc-cigarette-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-cigarette-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h13"/>
+<path class="e2" pathLength="1" d="M18 8c0-2.5-2-2.5-2-5"/>
+<path class="e3" pathLength="1" d="m2 2 20 20"/>
+<path class="e4" pathLength="1" d="M21 12a1 1 0 0 1 1 1v2a1 1 0 0 1-.5.866"/>
+<path class="e5" pathLength="1" d="M22 8c0-2.5-2-2.5-2-5"/>
+<path class="e6" pathLength="1" d="M7 12v4"/>
+</svg>

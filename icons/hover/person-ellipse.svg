@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-ellipse a-person-ellipse">
+<style>.a-person-ellipse *{transform-box:view-box}.a-person-ellipse:hover>*{animation:lc-person-ellipse-h 1.6s ease-in-out infinite}@keyframes lc-person-ellipse-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-person-ellipse *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 7v5.077"/>
+<path class="e2" pathLength="1" d="m14 18-.097-.679A13.6 13.6 0 0 0 12 12.077a13.6 13.6 0 0 0-1.903 5.244L10 18"/>
+<path class="e3" pathLength="1" d="M6.43 14.678C3.758 15.396 2 16.616 2 18c0 2.21 4.477 4 10 4s10-1.79 10-4c0-1.384-1.758-2.604-4.43-3.322"/>
+<path class="e4" pathLength="1" d="M8 11s1.932-4 4-4 4 4 4 4"/>
+<circle class="e5" pathLength="1" cx="12" cy="3" r="1" fill="currentColor"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-drum a-drum">
+<style>.a-drum *{transform-box:view-box}.a-drum>*{transform-origin:12px 22px;animation:lc-drum-m 1s ease-in-out infinite}@keyframes lc-drum-m{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-6deg) translateY(-1px)}75%{transform:rotate(6deg) translateY(-1px)}}@media (prefers-reduced-motion:reduce){.a-drum *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m2 2 8 8"/>
+<path class="e2" pathLength="1" d="m22 2-8 8"/>
+<ellipse class="e3" pathLength="1" cx="12" cy="9" rx="10" ry="5"/>
+<path class="e4" pathLength="1" d="M7 13.4v7.9"/>
+<path class="e5" pathLength="1" d="M12 14v8"/>
+<path class="e6" pathLength="1" d="M17 13.4v7.9"/>
+<path class="e7" pathLength="1" d="M2 9v8a10 5 0 0 0 20 0V9"/>
+</svg>

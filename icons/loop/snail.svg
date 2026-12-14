@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-snail a-snail">
+<style>.a-snail *{transform-box:view-box}.a-snail>*{animation:lc-snail-h 1.6s ease-in-out infinite}@keyframes lc-snail-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-snail *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0"/>
+<circle class="e2" pathLength="1" cx="10" cy="13" r="8"/>
+<path class="e3" pathLength="1" d="M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6"/>
+<path class="e4" pathLength="1" d="m18 3 1.1 2.2"/>
+<path class="e5" pathLength="1" d="m22 3-1.1 2.2"/>
+</svg>

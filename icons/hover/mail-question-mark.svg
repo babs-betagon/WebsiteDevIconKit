@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-question-mark a-mail-question-mark">
+<style>.a-mail-question-mark *{transform-box:view-box}.a-mail-question-mark:hover :is(.e3,.e4){transform-origin:20px 18px;animation:lc-mail-question-mark-w 1.8s ease-in-out infinite}@keyframes lc-mail-question-mark-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-mail-question-mark *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3"/>
+<path class="e2" pathLength="1" d="m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7"/>
+<path class="e3" pathLength="1" d="M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1"/>
+<path class="e4" pathLength="1" d="M20 22h.01"/>
+</svg>

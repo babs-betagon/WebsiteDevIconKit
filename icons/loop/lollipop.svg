@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lollipop a-lollipop">
+<style>.a-lollipop *{transform-box:view-box}.a-lollipop>*{transform-origin:12px 22px;animation:lc-lollipop-t 2s ease-in-out infinite}@keyframes lc-lollipop-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-lollipop *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="11" cy="11" r="8"/>
+<path class="e2" pathLength="1" d="m21 21-4.3-4.3"/>
+<path class="e3" pathLength="1" d="M11 11a2 2 0 0 0 4 0 4 4 0 0 0-8 0 6 6 0 0 0 12 0"/>
+</svg>

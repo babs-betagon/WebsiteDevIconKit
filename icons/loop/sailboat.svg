@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sailboat a-sailboat">
+<style>.a-sailboat *{transform-box:view-box}.a-sailboat>*{transform-origin:12px 20px;animation:lc-sailboat-b 2.4s ease-in-out infinite}@keyframes lc-sailboat-b{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-5deg) translateY(-.6px)}75%{transform:rotate(5deg) translateY(.4px)}}@media (prefers-reduced-motion:reduce){.a-sailboat *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2v15"/>
+<path class="e2" pathLength="1" d="M7 22a4 4 0 0 1-4-4 1 1 0 0 1 1-1h16a1 1 0 0 1 1 1 4 4 0 0 1-4 4z"/>
+<path class="e3" pathLength="1" d="M9.159 2.46a1 1 0 0 1 1.521-.193l9.977 8.98A1 1 0 0 1 20 13H4a1 1 0 0 1-.824-1.567z"/>
+</svg>

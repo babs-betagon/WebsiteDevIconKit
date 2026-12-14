@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-can-soda a-can-soda">
+<style>.a-can-soda *{transform-box:view-box}.a-can-soda:hover>*{stroke-dasharray:1 2;animation:lc-can-soda-d 2.6s ease-in-out infinite both}.a-can-soda:hover .e2{animation-delay:0.10s}.a-can-soda:hover .e3{animation-delay:0.20s}.a-can-soda:hover .e4{animation-delay:0.30s}.a-can-soda:hover .e5{animation-delay:0.40s}.a-can-soda:hover .e6{animation-delay:0.50s}.a-can-soda:hover .e7{animation-delay:0.60s}.a-can-soda:hover .e8{animation-delay:0.70s}.a-can-soda:hover .e9{animation-delay:0.80s}.a-can-soda:hover .e10{animation-delay:0.90s}.a-can-soda:hover .e11{animation-delay:1.00s}.a-can-soda:hover .e12{animation-delay:1.10s}.a-can-soda:hover .e13{animation-delay:1.20s}.a-can-soda:hover .e14{animation-delay:1.30s}.a-can-soda:hover .e15{animation-delay:1.40s}.a-can-soda:hover .e16{animation-delay:1.50s}.a-can-soda:hover .e17{animation-delay:1.60s}.a-can-soda:hover .e18{animation-delay:1.70s}.a-can-soda:hover .e19{animation-delay:1.80s}.a-can-soda:hover .e20{animation-delay:1.90s}.a-can-soda:hover .e21{animation-delay:2.00s}.a-can-soda:hover .e22{animation-delay:2.10s}.a-can-soda:hover .e23{animation-delay:2.20s}.a-can-soda:hover .e24{animation-delay:2.30s}@keyframes lc-can-soda-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-can-soda *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m17 22 1.664-2.496a2 2 0 0 0 .336-1.11V5.606a2 2 0 0 0-.336-1.11L17 2"/>
+<path class="e2" pathLength="1" d="M18 22H6"/>
+<path class="e3" pathLength="1" d="M18 2H6"/>
+<path class="e4" pathLength="1" d="M5 17h14"/>
+<path class="e5" pathLength="1" d="M5 7h14"/>
+<path class="e6" pathLength="1" d="m7 22-1.664-2.496A2 2 0 0 1 5 18.394V5.606a2 2 0 0 1 .336-1.11L7 2"/>
+</svg>

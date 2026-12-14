@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chess-rook a-chess-rook">
+<style>.a-chess-rook *{transform-box:view-box}.a-chess-rook:hover>*{stroke-dasharray:1 2;animation:lc-chess-rook-d 2.6s ease-in-out infinite both}.a-chess-rook:hover .e2{animation-delay:0.10s}.a-chess-rook:hover .e3{animation-delay:0.20s}.a-chess-rook:hover .e4{animation-delay:0.30s}.a-chess-rook:hover .e5{animation-delay:0.40s}.a-chess-rook:hover .e6{animation-delay:0.50s}.a-chess-rook:hover .e7{animation-delay:0.60s}.a-chess-rook:hover .e8{animation-delay:0.70s}.a-chess-rook:hover .e9{animation-delay:0.80s}.a-chess-rook:hover .e10{animation-delay:0.90s}.a-chess-rook:hover .e11{animation-delay:1.00s}.a-chess-rook:hover .e12{animation-delay:1.10s}.a-chess-rook:hover .e13{animation-delay:1.20s}.a-chess-rook:hover .e14{animation-delay:1.30s}.a-chess-rook:hover .e15{animation-delay:1.40s}.a-chess-rook:hover .e16{animation-delay:1.50s}.a-chess-rook:hover .e17{animation-delay:1.60s}.a-chess-rook:hover .e18{animation-delay:1.70s}.a-chess-rook:hover .e19{animation-delay:1.80s}.a-chess-rook:hover .e20{animation-delay:1.90s}.a-chess-rook:hover .e21{animation-delay:2.00s}.a-chess-rook:hover .e22{animation-delay:2.10s}.a-chess-rook:hover .e23{animation-delay:2.20s}.a-chess-rook:hover .e24{animation-delay:2.30s}@keyframes lc-chess-rook-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-chess-rook *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/>
+<path class="e2" pathLength="1" d="M10 2v2"/>
+<path class="e3" pathLength="1" d="M14 2v2"/>
+<path class="e4" pathLength="1" d="m17 18-1-9"/>
+<path class="e5" pathLength="1" d="M6 2v5a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2"/>
+<path class="e6" pathLength="1" d="M6 4h12"/>
+<path class="e7" pathLength="1" d="m7 18 1-9"/>
+</svg>

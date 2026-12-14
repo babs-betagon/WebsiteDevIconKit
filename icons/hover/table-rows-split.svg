@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-table-rows-split a-table-rows-split">
+<style>.a-table-rows-split *{transform-box:view-box}.a-table-rows-split:hover>*{transform-origin:12px 20px;animation:lc-table-rows-split-l 2s ease-in-out infinite}@keyframes lc-table-rows-split-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-table-rows-split *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 10h2"/>
+<path class="e2" pathLength="1" d="M15 22v-8"/>
+<path class="e3" pathLength="1" d="M15 2v4"/>
+<path class="e4" pathLength="1" d="M2 10h2"/>
+<path class="e5" pathLength="1" d="M20 10h2"/>
+<path class="e6" pathLength="1" d="M3 19h18"/>
+<path class="e7" pathLength="1" d="M3 22v-6a2 2 135 0 1 2-2h14a2 2 45 0 1 2 2v6"/>
+<path class="e8" pathLength="1" d="M3 2v2a2 2 45 0 0 2 2h14a2 2 135 0 0 2-2V2"/>
+<path class="e9" pathLength="1" d="M8 10h2"/>
+<path class="e10" pathLength="1" d="M9 22v-8"/>
+<path class="e11" pathLength="1" d="M9 2v4"/>
+</svg>

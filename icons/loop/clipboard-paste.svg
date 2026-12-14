@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-paste a-clipboard-paste">
+<style>.a-clipboard-paste *{transform-box:view-box}.a-clipboard-paste>*{transform-origin:12px 20px;animation:lc-clipboard-paste-l 2s ease-in-out infinite}@keyframes lc-clipboard-paste-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-clipboard-paste *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 14h8"/>
+<path class="e2" pathLength="1" d="M16 4h2a2 2 0 0 1 2 2v2.37"/>
+<path class="e3" pathLength="1" d="m17 17 3-3-3-3"/>
+<path class="e4" pathLength="1" d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.37"/>
+<rect class="e5" pathLength="1" x="8" y="2" width="8" height="4" rx="1"/>
+</svg>

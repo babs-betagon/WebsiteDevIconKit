@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-vibrate-off a-vibrate-off">
+<style>.a-vibrate-off *{transform-box:view-box}.a-vibrate-off :is(.e1,.e2,.e3){stroke-dasharray:1 2;animation:lc-vibrate-off-d 2s ease-out infinite both}.a-vibrate-off .e2{animation-delay:0.12s}.a-vibrate-off .e3{animation-delay:0.24s}@keyframes lc-vibrate-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-vibrate-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.657 5H14a2 2 0 0 1 2 2v3.343"/>
+<path class="e2" pathLength="1" d="M16 16v1a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8"/>
+<path class="e3" pathLength="1" d="m2 2 20 20"/>
+<path class="e4" pathLength="1" d="m2 8 2 2-2 2 2 2-2 2"/>
+<path class="e5" pathLength="1" d="m22 8-2 2 2 2-2 2 2 2"/>
+</svg>

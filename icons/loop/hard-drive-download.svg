@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hard-drive-download a-hard-drive-download">
+<style>.a-hard-drive-download *{transform-box:view-box}.a-hard-drive-download :is(.e5){animation:lc-hard-drive-download-n 1.6s ease-in-out infinite}@keyframes lc-hard-drive-download-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(0px,3px)}45%{transform:translate(0px,-0.8px)}58%{transform:translate(0px,0.4px)}}@media (prefers-reduced-motion:reduce){.a-hard-drive-download *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 18h.01"/>
+<path class="e2" pathLength="1" d="M12 2v8"/>
+<path class="e3" pathLength="1" d="m15 7-3 3-3-3"/>
+<path class="e4" pathLength="1" d="M6 18h.01"/>
+<rect class="e5" pathLength="1" x="2" y="14" width="20" height="8" rx="2"/>
+</svg>

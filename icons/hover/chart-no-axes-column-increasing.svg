@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-no-axes-column-increasing a-chart-no-axes-column-increasing">
+<style>.a-chart-no-axes-column-increasing *{transform-box:view-box}.a-chart-no-axes-column-increasing:hover :is(.e2){transform-origin:12px 15px;animation:lc-chart-no-axes-column-increasing-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-chart-no-axes-column-increasing-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-chart-no-axes-column-increasing *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M5 21v-6"/>
+<path class="e2" pathLength="1" d="M12 21V9"/>
+<path class="e3" pathLength="1" d="M19 21V3"/>
+</svg>

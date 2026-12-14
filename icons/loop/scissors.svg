@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scissors a-scissors">
+<style>.a-scissors *{transform-box:view-box}.a-scissors :is(.e1,.e2,.e5){transform-origin:12px 12px;animation:lc-scissors-a 1.2s ease-in-out infinite}.a-scissors :is(.e3,.e4){transform-origin:12px 12px;animation:lc-scissors-b 1.2s ease-in-out infinite}@keyframes lc-scissors-a{0%,50%,100%{transform:rotate(0)}25%,75%{transform:rotate(9deg)}}@keyframes lc-scissors-b{0%,50%,100%{transform:rotate(0)}25%,75%{transform:rotate(-9deg)}}@media (prefers-reduced-motion:reduce){.a-scissors *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="6" cy="6" r="3"/>
+<path class="e2" pathLength="1" d="M8.12 8.12 12 12"/>
+<path class="e3" pathLength="1" d="M20 4 8.12 15.88"/>
+<circle class="e4" pathLength="1" cx="6" cy="18" r="3"/>
+<path class="e5" pathLength="1" d="M14.8 14.8 20 20"/>
+</svg>

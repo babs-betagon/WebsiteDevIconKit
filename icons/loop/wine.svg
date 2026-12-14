@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wine a-wine">
+<style>.a-wine *{transform-box:view-box}.a-wine>*{transform-origin:12px 22px;animation:lc-wine-s 2s ease-in-out infinite}@keyframes lc-wine-s{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-wine *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M8 22h8"/>
+<path class="e2" pathLength="1" d="M7 10h10"/>
+<path class="e3" pathLength="1" d="M12 15v7"/>
+<path class="e4" pathLength="1" d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"/>
+</svg>

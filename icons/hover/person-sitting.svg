@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-sitting a-person-sitting">
+<style>.a-person-sitting *{transform-box:view-box}.a-person-sitting:hover>*{animation:lc-person-sitting-h 1.6s ease-in-out infinite}@keyframes lc-person-sitting-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-person-sitting *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13 18h-2.959a3 3 0 0 1-2.959-2.507L6 9"/>
+<path class="e2" pathLength="1" d="M17 21v-6a1 1 0 0 0-1-1h-4.153a1 1 0 0 1-.986-.836L10 8"/>
+<circle class="e3" pathLength="1" cx="10" cy="4" r="1" fill="currentColor"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendars a-calendars">
+<style>.a-calendars *{transform-box:view-box}.a-calendars>*{stroke-dasharray:1 2;animation:lc-calendars-d 2.6s ease-in-out infinite both}.a-calendars .e2{animation-delay:0.10s}.a-calendars .e3{animation-delay:0.20s}.a-calendars .e4{animation-delay:0.30s}.a-calendars .e5{animation-delay:0.40s}.a-calendars .e6{animation-delay:0.50s}.a-calendars .e7{animation-delay:0.60s}.a-calendars .e8{animation-delay:0.70s}.a-calendars .e9{animation-delay:0.80s}.a-calendars .e10{animation-delay:0.90s}.a-calendars .e11{animation-delay:1.00s}.a-calendars .e12{animation-delay:1.10s}.a-calendars .e13{animation-delay:1.20s}.a-calendars .e14{animation-delay:1.30s}.a-calendars .e15{animation-delay:1.40s}.a-calendars .e16{animation-delay:1.50s}.a-calendars .e17{animation-delay:1.60s}.a-calendars .e18{animation-delay:1.70s}.a-calendars .e19{animation-delay:1.80s}.a-calendars .e20{animation-delay:1.90s}.a-calendars .e21{animation-delay:2.00s}.a-calendars .e22{animation-delay:2.10s}.a-calendars .e23{animation-delay:2.20s}.a-calendars .e24{animation-delay:2.30s}@keyframes lc-calendars-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-calendars *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v2"/>
+<path class="e2" pathLength="1" d="M15.726 21.01A2 2 0 0 1 14 22H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2"/>
+<path class="e3" pathLength="1" d="M18 2v2"/>
+<path class="e4" pathLength="1" d="M2 13h2"/>
+<path class="e5" pathLength="1" d="M8 8h14"/>
+<rect class="e6" pathLength="1" x="8" y="3" width="14" height="14" rx="2"/>
+</svg>

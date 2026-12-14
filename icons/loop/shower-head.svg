@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shower-head a-shower-head">
+<style>.a-shower-head *{transform-box:view-box}.a-shower-head>*{stroke-dasharray:1 2;animation:lc-shower-head-d 2.6s ease-in-out infinite both}.a-shower-head .e2{animation-delay:0.10s}.a-shower-head .e3{animation-delay:0.20s}.a-shower-head .e4{animation-delay:0.30s}.a-shower-head .e5{animation-delay:0.40s}.a-shower-head .e6{animation-delay:0.50s}.a-shower-head .e7{animation-delay:0.60s}.a-shower-head .e8{animation-delay:0.70s}.a-shower-head .e9{animation-delay:0.80s}.a-shower-head .e10{animation-delay:0.90s}.a-shower-head .e11{animation-delay:1.00s}.a-shower-head .e12{animation-delay:1.10s}.a-shower-head .e13{animation-delay:1.20s}.a-shower-head .e14{animation-delay:1.30s}.a-shower-head .e15{animation-delay:1.40s}.a-shower-head .e16{animation-delay:1.50s}.a-shower-head .e17{animation-delay:1.60s}.a-shower-head .e18{animation-delay:1.70s}.a-shower-head .e19{animation-delay:1.80s}.a-shower-head .e20{animation-delay:1.90s}.a-shower-head .e21{animation-delay:2.00s}.a-shower-head .e22{animation-delay:2.10s}.a-shower-head .e23{animation-delay:2.20s}.a-shower-head .e24{animation-delay:2.30s}@keyframes lc-shower-head-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-shower-head *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m4 4 2.5 2.5"/>
+<path class="e2" pathLength="1" d="M13.5 6.5a4.95 4.95 0 0 0-7 7"/>
+<path class="e3" pathLength="1" d="M15 5 5 15"/>
+<path class="e4" pathLength="1" d="M14 17v.01"/>
+<path class="e5" pathLength="1" d="M10 16v.01"/>
+<path class="e6" pathLength="1" d="M13 13v.01"/>
+<path class="e7" pathLength="1" d="M16 10v.01"/>
+<path class="e8" pathLength="1" d="M11 20v.01"/>
+<path class="e9" pathLength="1" d="M17 14v.01"/>
+<path class="e10" pathLength="1" d="M20 11v.01"/>
+</svg>

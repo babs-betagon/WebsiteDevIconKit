@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-euro a-badge-euro">
+<style>.a-badge-euro *{transform-box:view-box}.a-badge-euro:hover :is(.e3){transform-origin:11.48px 12px;animation:lc-badge-euro-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-badge-euro-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-badge-euro *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/>
+<path class="e2" pathLength="1" d="M7 12h5"/>
+<path class="e3" pathLength="1" d="M15 9.4a4 4 0 1 0 0 5.2"/>
+</svg>

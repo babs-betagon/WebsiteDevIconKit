@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-dashed-mouse-pointer a-square-dashed-mouse-pointer">
+<style>.a-square-dashed-mouse-pointer *{transform-box:view-box}.a-square-dashed-mouse-pointer :is(.e1,.e6,.e9){transform-origin:15.5px 15.5px;animation:lc-square-dashed-mouse-pointer-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-square-dashed-mouse-pointer .e6{animation-delay:0.10s}.a-square-dashed-mouse-pointer .e9{animation-delay:0.20s}@keyframes lc-square-dashed-mouse-pointer-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-square-dashed-mouse-pointer *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12.034 12.681a.498.498 0 0 1 .647-.647l9 3.5a.5.5 0 0 1-.033.943l-3.444 1.068a1 1 0 0 0-.66.66l-1.067 3.443a.5.5 0 0 1-.943.033z"/>
+<path class="e2" pathLength="1" d="M5 3a2 2 0 0 0-2 2"/>
+<path class="e3" pathLength="1" d="M19 3a2 2 0 0 1 2 2"/>
+<path class="e4" pathLength="1" d="M5 21a2 2 0 0 1-2-2"/>
+<path class="e5" pathLength="1" d="M9 3h1"/>
+<path class="e6" pathLength="1" d="M9 21h2"/>
+<path class="e7" pathLength="1" d="M14 3h1"/>
+<path class="e8" pathLength="1" d="M3 9v1"/>
+<path class="e9" pathLength="1" d="M21 9v2"/>
+<path class="e10" pathLength="1" d="M3 14v1"/>
+</svg>

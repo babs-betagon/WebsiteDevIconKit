@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor-down a-monitor-down">
+<style>.a-monitor-down *{transform-box:view-box}.a-monitor-down:hover :is(.e1,.e2,.e4,.e5){animation:lc-monitor-down-n 1.6s ease-in-out infinite}@keyframes lc-monitor-down-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(0px,3px)}45%{transform:translate(0px,-0.8px)}58%{transform:translate(0px,0.4px)}}@media (prefers-reduced-motion:reduce){.a-monitor-down *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 13V7"/>
+<path class="e2" pathLength="1" d="m15 10-3 3-3-3"/>
+<rect class="e3" pathLength="1" width="20" height="14" x="2" y="3" rx="2"/>
+<path class="e4" pathLength="1" d="M12 17v4"/>
+<path class="e5" pathLength="1" d="M8 21h8"/>
+</svg>

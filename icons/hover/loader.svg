@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-loader a-loader">
+<style>.a-loader *{transform-box:view-box}.a-loader:hover>*{transform-origin:12px 12px;animation:lc-loader-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-loader-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-loader *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v4"/>
+<path class="e2" pathLength="1" d="m16.2 7.8 2.9-2.9"/>
+<path class="e3" pathLength="1" d="M18 12h4"/>
+<path class="e4" pathLength="1" d="m16.2 16.2 2.9 2.9"/>
+<path class="e5" pathLength="1" d="M12 18v4"/>
+<path class="e6" pathLength="1" d="m4.9 19.1 2.9-2.9"/>
+<path class="e7" pathLength="1" d="M2 12h4"/>
+<path class="e8" pathLength="1" d="m4.9 4.9 2.9 2.9"/>
+</svg>

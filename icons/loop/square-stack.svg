@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-stack a-square-stack">
+<style>.a-square-stack *{transform-box:view-box}.a-square-stack>*{transform-origin:12px 20px;animation:lc-square-stack-l 2s ease-in-out infinite}@keyframes lc-square-stack-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-square-stack *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 10c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2"/>
+<path class="e2" pathLength="1" d="M10 16c-1.1 0-2-.9-2-2v-4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2"/>
+<rect class="e3" pathLength="1" width="8" height="8" x="14" y="14" rx="2"/>
+</svg>

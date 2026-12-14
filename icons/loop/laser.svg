@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-laser a-laser">
+<style>.a-laser *{transform-box:view-box}.a-laser>*{stroke-dasharray:1 2;animation:lc-laser-d 2.6s ease-in-out infinite both}.a-laser .e2{animation-delay:0.10s}.a-laser .e3{animation-delay:0.20s}.a-laser .e4{animation-delay:0.30s}.a-laser .e5{animation-delay:0.40s}.a-laser .e6{animation-delay:0.50s}.a-laser .e7{animation-delay:0.60s}.a-laser .e8{animation-delay:0.70s}.a-laser .e9{animation-delay:0.80s}.a-laser .e10{animation-delay:0.90s}.a-laser .e11{animation-delay:1.00s}.a-laser .e12{animation-delay:1.10s}.a-laser .e13{animation-delay:1.20s}.a-laser .e14{animation-delay:1.30s}.a-laser .e15{animation-delay:1.40s}.a-laser .e16{animation-delay:1.50s}.a-laser .e17{animation-delay:1.60s}.a-laser .e18{animation-delay:1.70s}.a-laser .e19{animation-delay:1.80s}.a-laser .e20{animation-delay:1.90s}.a-laser .e21{animation-delay:2.00s}.a-laser .e22{animation-delay:2.10s}.a-laser .e23{animation-delay:2.20s}.a-laser .e24{animation-delay:2.30s}@keyframes lc-laser-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-laser *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m13 8 .95-.95"/>
+<path class="e2" pathLength="1" d="M13.95 16.95 13 16"/>
+<path class="e3" pathLength="1" d="M22 12h-9"/>
+<path class="e4" pathLength="1" d="M4 12H2"/>
+<path class="e5" pathLength="1" d="M4.05 16.95 5 16"/>
+<path class="e6" pathLength="1" d="m5 8-.95-.95"/>
+<path class="e7" pathLength="1" d="M9 12h.01"/>
+<path class="e8" pathLength="1" d="M9 19v-2"/>
+<path class="e9" pathLength="1" d="M9 7V5"/>
+</svg>

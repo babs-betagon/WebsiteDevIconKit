@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open-check a-book-open-check">
+<style>.a-book-open-check *{transform-box:view-box}.a-book-open-check :is(.e2){stroke-dasharray:1 2;animation:lc-book-open-check-d 2s ease-out infinite both}@keyframes lc-book-open-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-book-open-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 5v16"/>
+<path class="e2" pathLength="1" d="m16 12 2 2 4-4"/>
+<path class="e3" pathLength="1" d="M22 6V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2h4.001A2 2 0 0 0 22 17v-1.344"/>
+</svg>

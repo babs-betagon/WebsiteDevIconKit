@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud a-cloud">
+<style>.a-cloud *{transform-box:view-box}.a-cloud:hover>*{animation:lc-cloud-d 3s ease-in-out infinite}@keyframes lc-cloud-d{0%,100%{transform:translateX(0)}50%{transform:translateX(1.8px)}}@media (prefers-reduced-motion:reduce){.a-cloud *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"/>
+</svg>

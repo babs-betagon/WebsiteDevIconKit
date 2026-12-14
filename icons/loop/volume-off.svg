@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-off a-volume-off">
+<style>.a-volume-off *{transform-box:view-box}.a-volume-off :is(.e2,.e3,.e4,.e5){stroke-dasharray:1 2;animation:lc-volume-off-d 2s ease-out infinite both}.a-volume-off .e3{animation-delay:0.12s}.a-volume-off .e4{animation-delay:0.24s}.a-volume-off .e5{animation-delay:0.36s}@keyframes lc-volume-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-volume-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 9a5 5 0 0 1 .95 2.293"/>
+<path class="e2" pathLength="1" d="M19.364 5.636a9 9 0 0 1 1.889 9.96"/>
+<path class="e3" pathLength="1" d="m2 2 20 20"/>
+<path class="e4" pathLength="1" d="m7 7-.587.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298V11"/>
+<path class="e5" pathLength="1" d="M9.828 4.172A.686.686 0 0 1 11 4.657v.686"/>
+</svg>

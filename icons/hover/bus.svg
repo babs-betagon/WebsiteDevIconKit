@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bus a-bus">
+<style>.a-bus *{transform-box:view-box}.a-bus:hover>*{transform-origin:12px 18px;animation:lc-bus-b 2.6s ease-out infinite both}@keyframes lc-bus-b{0%{transform:translateX(-12px) rotate(0);opacity:0}35%{transform:translateX(.8px) rotate(2deg);opacity:1}45%{transform:translateX(0) rotate(-1deg)}55%,85%{transform:translateX(0) rotate(0);opacity:1}100%{transform:translateX(12px) rotate(0);opacity:0}}@media (prefers-reduced-motion:reduce){.a-bus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M8 6v6"/>
+<path class="e2" pathLength="1" d="M15 6v6"/>
+<path class="e3" pathLength="1" d="M2 12h19.6"/>
+<path class="e4" pathLength="1" d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/>
+<circle class="e5" pathLength="1" cx="7" cy="18" r="2"/>
+<path class="e6" pathLength="1" d="M9 18h5"/>
+<circle class="e7" pathLength="1" cx="16" cy="18" r="2"/>
+</svg>

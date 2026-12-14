@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-margin-left a-margin-left">
+<style>.a-margin-left *{transform-box:view-box}.a-margin-left :is(.e2){animation:lc-margin-left-n 1.6s ease-in-out infinite}@keyframes lc-margin-left-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(-3px,0px)}45%{transform:translate(0.8px,0px)}58%{transform:translate(-0.4px,0px)}}@media (prefers-reduced-motion:reduce){.a-margin-left *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" x="9" y="9" width="6" height="6" rx="1"/>
+<path class="e2" pathLength="1" d="M3 3v18"/>
+</svg>

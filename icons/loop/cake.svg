@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cake a-cake">
+<style>.a-cake *{transform-box:view-box}.a-cake :is(.e7,.e8,.e9){animation:lc-cake-f .9s ease-in-out infinite}.a-cake .e8{animation-delay:-.3s}.a-cake .e9{animation-delay:-.6s}@keyframes lc-cake-f{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(-.8px);opacity:.4}}@media (prefers-reduced-motion:reduce){.a-cake *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
+<path class="e2" pathLength="1" d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
+<path class="e3" pathLength="1" d="M2 21h20"/>
+<path class="e4" pathLength="1" d="M7 8v3"/>
+<path class="e5" pathLength="1" d="M12 8v3"/>
+<path class="e6" pathLength="1" d="M17 8v3"/>
+<path class="e7" pathLength="1" d="M7 4h.01"/>
+<path class="e8" pathLength="1" d="M12 4h.01"/>
+<path class="e9" pathLength="1" d="M17 4h.01"/>
+</svg>

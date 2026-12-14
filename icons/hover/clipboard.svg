@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard a-clipboard">
+<style>.a-clipboard *{transform-box:view-box}.a-clipboard:hover>*{transform-origin:12px 20px;animation:lc-clipboard-l 2s ease-in-out infinite}@keyframes lc-clipboard-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-clipboard *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+<path class="e2" pathLength="1" d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+</svg>

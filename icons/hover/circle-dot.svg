@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot a-circle-dot">
+<style>.a-circle-dot *{transform-box:view-box}.a-circle-dot:hover :is(.e1){transform-origin:12px 12px;animation:lc-circle-dot-p 1.6s ease-in-out infinite}@keyframes lc-circle-dot-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-circle-dot *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="1"/>
+<circle class="e2" pathLength="1" cx="12" cy="12" r="10"/>
+</svg>

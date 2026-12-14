@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-exclamation-point a-mail-exclamation-point">
+<style>.a-mail-exclamation-point *{transform-box:view-box}.a-mail-exclamation-point>*{transform-origin:12px 22px;animation:lc-mail-exclamation-point-b 2s ease-in infinite both}@keyframes lc-mail-exclamation-point-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-mail-exclamation-point *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 10.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h12.5"/>
+<path class="e2" pathLength="1" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+<path class="e3" pathLength="1" d="M20 14v4"/>
+<path class="e4" pathLength="1" d="M20 22v.01"/>
+</svg>

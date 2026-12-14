@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grid-2x2-check a-grid-2x2-check">
+<style>.a-grid-2x2-check *{transform-box:view-box}.a-grid-2x2-check :is(.e2){stroke-dasharray:1 2;animation:lc-grid-2x2-check-d 2s ease-out infinite both}@keyframes lc-grid-2x2-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-grid-2x2-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3"/>
+<path class="e2" pathLength="1" d="m16 19 2 2 4-4"/>
+</svg>

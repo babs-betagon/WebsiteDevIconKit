@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dna-off a-dna-off">
+<style>.a-dna-off *{transform-box:view-box}.a-dna-off:hover :is(.e1,.e3,.e4,.e6,.e10){stroke-dasharray:1 2;animation:lc-dna-off-d 2s ease-out infinite both}.a-dna-off:hover .e3{animation-delay:0.12s}.a-dna-off:hover .e4{animation-delay:0.24s}.a-dna-off:hover .e6{animation-delay:0.36s}.a-dna-off:hover .e10{animation-delay:0.48s}@keyframes lc-dna-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-dna-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 2c-1.35 1.5-2.092 3-2.5 4.5L14 8"/>
+<path class="e2" pathLength="1" d="m17 6-2.891-2.891"/>
+<path class="e3" pathLength="1" d="M2 15c3.333-3 6.667-3 10-3"/>
+<path class="e4" pathLength="1" d="m2 2 20 20"/>
+<path class="e5" pathLength="1" d="m20 9 .891.891"/>
+<path class="e6" pathLength="1" d="M22 9c-1.5 1.35-3 2.092-4.5 2.5l-1-1"/>
+<path class="e7" pathLength="1" d="M3.109 14.109 4 15"/>
+<path class="e8" pathLength="1" d="m6.5 12.5 1 1"/>
+<path class="e9" pathLength="1" d="m7 18 2.891 2.891"/>
+<path class="e10" pathLength="1" d="M9 22c1.35-1.5 2.092-3 2.5-4.5L10 16"/>
+</svg>

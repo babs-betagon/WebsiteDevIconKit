@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-birdhouse a-birdhouse">
+<style>.a-birdhouse *{transform-box:view-box}.a-birdhouse:hover>*{animation:lc-birdhouse-h 1.6s ease-in-out infinite}@keyframes lc-birdhouse-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-birdhouse *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 18v4"/>
+<path class="e2" pathLength="1" d="m17 18 1.956-11.468"/>
+<path class="e3" pathLength="1" d="m3 8 7.82-5.615a2 2 0 0 1 2.36 0L21 8"/>
+<path class="e4" pathLength="1" d="M4 18h16"/>
+<path class="e5" pathLength="1" d="M7 18 5.044 6.532"/>
+<circle class="e6" pathLength="1" cx="12" cy="10" r="2"/>
+</svg>

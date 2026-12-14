@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bridge a-bridge">
+<style>.a-bridge *{transform-box:view-box}.a-bridge>*{stroke-dasharray:1 2;animation:lc-bridge-d 2.6s ease-in-out infinite both}.a-bridge .e2{animation-delay:0.10s}.a-bridge .e3{animation-delay:0.20s}.a-bridge .e4{animation-delay:0.30s}.a-bridge .e5{animation-delay:0.40s}.a-bridge .e6{animation-delay:0.50s}.a-bridge .e7{animation-delay:0.60s}.a-bridge .e8{animation-delay:0.70s}.a-bridge .e9{animation-delay:0.80s}.a-bridge .e10{animation-delay:0.90s}.a-bridge .e11{animation-delay:1.00s}.a-bridge .e12{animation-delay:1.10s}.a-bridge .e13{animation-delay:1.20s}.a-bridge .e14{animation-delay:1.30s}.a-bridge .e15{animation-delay:1.40s}.a-bridge .e16{animation-delay:1.50s}.a-bridge .e17{animation-delay:1.60s}.a-bridge .e18{animation-delay:1.70s}.a-bridge .e19{animation-delay:1.80s}.a-bridge .e20{animation-delay:1.90s}.a-bridge .e21{animation-delay:2.00s}.a-bridge .e22{animation-delay:2.10s}.a-bridge .e23{animation-delay:2.20s}.a-bridge .e24{animation-delay:2.30s}@keyframes lc-bridge-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-bridge *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 9.728V16"/>
+<path class="e2" pathLength="1" d="M14 9.728V16"/>
+<path class="e3" pathLength="1" d="M18 20V4"/>
+<path class="e4" pathLength="1" d="m22 11-4-4A7.5 7.5 0 0 1 6 7l-4 4"/>
+<path class="e5" pathLength="1" d="M22 16H2"/>
+<path class="e6" pathLength="1" d="M6 20V4"/>
+</svg>

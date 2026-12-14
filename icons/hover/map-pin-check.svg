@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-check a-map-pin-check">
+<style>.a-map-pin-check *{transform-box:view-box}.a-map-pin-check:hover :is(.e3){stroke-dasharray:1 2;animation:lc-map-pin-check-d 2s ease-out infinite both}@keyframes lc-map-pin-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-map-pin-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .813-.728"/>
+<circle class="e2" pathLength="1" cx="12" cy="10" r="3"/>
+<path class="e3" pathLength="1" d="m16 18 2 2 4-4"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash-2 a-trash-2">
+<style>.a-trash-2 *{transform-box:view-box}.a-trash-2 :is(.e4,.e5){transform-origin:21px 6px;animation:lc-trash-2-l 2s ease-in-out infinite}@keyframes lc-trash-2-l{0%,15%{transform:rotate(0)}35%,60%{transform:rotate(18deg)}78%{transform:rotate(0)}84%{transform:rotate(3deg)}90%,100%{transform:rotate(0)}}@media (prefers-reduced-motion:reduce){.a-trash-2 *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 11v6"/>
+<path class="e2" pathLength="1" d="M14 11v6"/>
+<path class="e3" pathLength="1" d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/>
+<path class="e4" pathLength="1" d="M3 6h18"/>
+<path class="e5" pathLength="1" d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+</svg>

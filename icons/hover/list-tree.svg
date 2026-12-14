@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-list-tree a-list-tree">
+<style>.a-list-tree *{transform-box:view-box}.a-list-tree:hover :is(.e2,.e3){transform-origin:17px 15.5px;animation:lc-list-tree-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-list-tree:hover .e3{animation-delay:0.10s}@keyframes lc-list-tree-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-list-tree *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M8 5h13"/>
+<path class="e2" pathLength="1" d="M13 12h8"/>
+<path class="e3" pathLength="1" d="M13 19h8"/>
+<path class="e4" pathLength="1" d="M3 10a2 2 0 0 0 2 2h3"/>
+<path class="e5" pathLength="1" d="M3 5v12a2 2 0 0 0 2 2h3"/>
+</svg>

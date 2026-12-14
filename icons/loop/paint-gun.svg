@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paint-gun a-paint-gun">
+<style>.a-paint-gun *{transform-box:view-box}.a-paint-gun>*{stroke-dasharray:1 2;animation:lc-paint-gun-d 2.6s ease-in-out infinite both}.a-paint-gun .e2{animation-delay:0.10s}.a-paint-gun .e3{animation-delay:0.20s}.a-paint-gun .e4{animation-delay:0.30s}.a-paint-gun .e5{animation-delay:0.40s}.a-paint-gun .e6{animation-delay:0.50s}.a-paint-gun .e7{animation-delay:0.60s}.a-paint-gun .e8{animation-delay:0.70s}.a-paint-gun .e9{animation-delay:0.80s}.a-paint-gun .e10{animation-delay:0.90s}.a-paint-gun .e11{animation-delay:1.00s}.a-paint-gun .e12{animation-delay:1.10s}.a-paint-gun .e13{animation-delay:1.20s}.a-paint-gun .e14{animation-delay:1.30s}.a-paint-gun .e15{animation-delay:1.40s}.a-paint-gun .e16{animation-delay:1.50s}.a-paint-gun .e17{animation-delay:1.60s}.a-paint-gun .e18{animation-delay:1.70s}.a-paint-gun .e19{animation-delay:1.80s}.a-paint-gun .e20{animation-delay:1.90s}.a-paint-gun .e21{animation-delay:2.00s}.a-paint-gun .e22{animation-delay:2.10s}.a-paint-gun .e23{animation-delay:2.20s}.a-paint-gun .e24{animation-delay:2.30s}@keyframes lc-paint-gun-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-paint-gun *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 10v-.172a2 2 0 0 1 .586-1.414l.828-.828A2 2 0 0 0 13 6.172V3a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3.172a2 2 0 0 0 .586 1.414l.828.828A2 2 0 0 1 7 9.828V10"/>
+<path class="e2" pathLength="1" d="m12 14-.81 3.242a1 1 0 0 1-.97.758H7"/>
+<path class="e3" pathLength="1" d="M13 12h1"/>
+<path class="e4" pathLength="1" d="M18.01 10h.01"/>
+<path class="e5" pathLength="1" d="M18.01 14h.01"/>
+<path class="e6" pathLength="1" d="M22.01 12h.01"/>
+<path class="e7" pathLength="1" d="M22.01 16h.01"/>
+<path class="e8" pathLength="1" d="M22.01 8h.01"/>
+<path class="e9" pathLength="1" d="m4 14-1.845 7.379A.5.5 0 0 0 2.64 22h2.58a1 1 0 0 0 .97-.758L8 14"/>
+<rect class="e10" pathLength="1" x="2" y="10" width="11" height="4" rx="1"/>
+</svg>

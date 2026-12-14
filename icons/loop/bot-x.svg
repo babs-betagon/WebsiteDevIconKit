@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot-x a-bot-x">
+<style>.a-bot-x *{transform-box:view-box}.a-bot-x :is(.e2,.e3,.e6){transform-origin:18.5px 17px;animation:lc-bot-x-t 1.8s cubic-bezier(.6,0,.3,1.3) infinite}@keyframes lc-bot-x-t{0%{transform:rotate(0) scale(1)}40%{transform:rotate(90deg) scale(1.15)}60%,100%{transform:rotate(90deg) scale(1)}}@media (prefers-reduced-motion:reduce){.a-bot-x *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 8V4H8"/>
+<path class="e2" pathLength="1" d="M15 13v1.5"/>
+<path class="e3" pathLength="1" d="m18 17 4 4"/>
+<path class="e4" pathLength="1" d="M2 14h2"/>
+<path class="e5" pathLength="1" d="M20 13.5V10a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8"/>
+<path class="e6" pathLength="1" d="m22 17-4 4"/>
+<path class="e7" pathLength="1" d="M9 13v2"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-check a-clock-check">
+<style>.a-clock-check *{transform-box:view-box}.a-clock-check>*{transform-origin:12px 12px;animation:lc-clock-check-k 2.4s steps(12) infinite}@keyframes lc-clock-check-k{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-clock-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M21.95 13a10 10 0 1 0-8.685 8.92"/>
+<path class="e2" pathLength="1" d="M12 6v6l4 2"/>
+<path class="e3" pathLength="1" d="m16 19 2 2 4-4"/>
+</svg>

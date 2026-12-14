@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-dashed a-triangle-dashed">
+<style>.a-triangle-dashed *{transform-box:view-box}.a-triangle-dashed :is(.e2,.e4,.e5){transform-origin:18px 16.98px;animation:lc-triangle-dashed-p 1.6s ease-in-out infinite}@keyframes lc-triangle-dashed-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-triangle-dashed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.17 4.193a2 2 0 0 1 3.666.013"/>
+<path class="e2" pathLength="1" d="M14 21h2"/>
+<path class="e3" pathLength="1" d="m15.874 7.743 1 1.732"/>
+<path class="e4" pathLength="1" d="m18.849 12.952 1 1.732"/>
+<path class="e5" pathLength="1" d="M21.824 18.18a2 2 0 0 1-1.835 2.824"/>
+<path class="e6" pathLength="1" d="M4.024 21a2 2 0 0 1-1.839-2.839"/>
+<path class="e7" pathLength="1" d="m5.136 12.952-1 1.732"/>
+<path class="e8" pathLength="1" d="M8 21h2"/>
+<path class="e9" pathLength="1" d="m8.102 7.743-1 1.732"/>
+</svg>

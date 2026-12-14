@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-stethoscope a-stethoscope">
+<style>.a-stethoscope *{transform-box:view-box}.a-stethoscope>*{transform-origin:12px 22px;animation:lc-stethoscope-t 2s ease-in-out infinite}@keyframes lc-stethoscope-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-stethoscope *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 2v2"/>
+<path class="e2" pathLength="1" d="M5 2v2"/>
+<path class="e3" pathLength="1" d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/>
+<path class="e4" pathLength="1" d="M8 15a6 6 0 0 0 12 0v-3"/>
+<circle class="e5" pathLength="1" cx="20" cy="10" r="2"/>
+</svg>

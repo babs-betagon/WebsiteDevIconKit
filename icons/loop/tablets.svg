@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tablets a-tablets">
+<style>.a-tablets *{transform-box:view-box}.a-tablets>*{transform-origin:12px 22px;animation:lc-tablets-t 2s ease-in-out infinite}@keyframes lc-tablets-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-tablets *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="7" cy="7" r="5"/>
+<circle class="e2" pathLength="1" cx="17" cy="17" r="5"/>
+<path class="e3" pathLength="1" d="M12 17h10"/>
+<path class="e4" pathLength="1" d="m3.46 10.54 7.08-7.08"/>
+</svg>

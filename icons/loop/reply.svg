@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-reply a-reply">
+<style>.a-reply *{transform-box:view-box}.a-reply>*{transform-origin:12px 12px;animation:lc-reply-r 1.8s ease-in-out infinite}@keyframes lc-reply-r{0%,75%,100%{transform:rotate(0)}30%{transform:rotate(-18deg)}55%{transform:rotate(6deg)}}@media (prefers-reduced-motion:reduce){.a-reply *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M20 18v-2a4 4 0 0 0-4-4H4"/>
+<path class="e2" pathLength="1" d="m9 17-5-5 5-5"/>
+</svg>

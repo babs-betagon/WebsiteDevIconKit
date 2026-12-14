@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-broom-sparkles a-broom-sparkles">
+<style>.a-broom-sparkles *{transform-box:view-box}.a-broom-sparkles:hover :is(.e5,.e6){transform-origin:20px 17px;animation:lc-broom-sparkles-k 2s ease-in-out infinite}@keyframes lc-broom-sparkles-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-broom-sparkles *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 2v2"/>
+<path class="e2" pathLength="1" d="M12 3h-2"/>
+<path class="e3" pathLength="1" d="M13.5 10.5 22 2"/>
+<path class="e4" pathLength="1" d="M14.734 13.841a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.421-.314l-7.657 4.461A1 1 0 0 0 2.3 15.3l6.403 6.403a1 1 0 0 0 1.571-.204z"/>
+<path class="e5" pathLength="1" d="M20 15v4"/>
+<path class="e6" pathLength="1" d="M22 17h-4"/>
+<path class="e7" pathLength="1" d="M4 4v4"/>
+<path class="e8" pathLength="1" d="m5 18 2-2"/>
+<path class="e9" pathLength="1" d="M6 6H2"/>
+<path class="e10" pathLength="1" d="m7.699 10.7 5.602 5.601"/>
+</svg>

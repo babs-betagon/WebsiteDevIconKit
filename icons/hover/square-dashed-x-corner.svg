@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-dashed-x-corner a-square-dashed-x-corner">
+<style>.a-square-dashed-x-corner *{transform-box:view-box}.a-square-dashed-x-corner:hover :is(.e2,.e4){transform-origin:18.5px 18.5px;animation:lc-square-dashed-x-corner-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-square-dashed-x-corner:hover .e4{animation-delay:0.10s}@keyframes lc-square-dashed-x-corner-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-square-dashed-x-corner *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 3h1"/>
+<path class="e2" pathLength="1" d="m16 16 5 5"/>
+<path class="e3" pathLength="1" d="M19 3a2 2 0 0 1 2 2"/>
+<path class="e4" pathLength="1" d="m21 16-5 5"/>
+<path class="e5" pathLength="1" d="M21 9v1"/>
+<path class="e6" pathLength="1" d="M3 14v1"/>
+<path class="e7" pathLength="1" d="M3 9v1"/>
+<path class="e8" pathLength="1" d="M5 21a2 2 0 0 1-2-2"/>
+<path class="e9" pathLength="1" d="M5 3a2 2 0 0 0-2 2"/>
+<path class="e10" pathLength="1" d="M9 21h1"/>
+<path class="e11" pathLength="1" d="M9 3h1"/>
+</svg>

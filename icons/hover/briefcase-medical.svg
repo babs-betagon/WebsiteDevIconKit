@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-medical a-briefcase-medical">
+<style>.a-briefcase-medical *{transform-box:view-box}.a-briefcase-medical:hover :is(.e1,.e2,.e4){transform-origin:14px 13px;animation:lc-briefcase-medical-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-briefcase-medical:hover .e2{animation-delay:0.10s}.a-briefcase-medical:hover .e4{animation-delay:0.20s}@keyframes lc-briefcase-medical-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-briefcase-medical *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 11v4"/>
+<path class="e2" pathLength="1" d="M14 13h-4"/>
+<path class="e3" pathLength="1" d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+<path class="e4" pathLength="1" d="M18 6v14"/>
+<path class="e5" pathLength="1" d="M6 6v14"/>
+<rect class="e6" pathLength="1" width="20" height="14" x="2" y="6" rx="2"/>
+</svg>

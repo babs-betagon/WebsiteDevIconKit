@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database-arrow-down a-database-arrow-down">
+<style>.a-database-arrow-down *{transform-box:view-box}.a-database-arrow-down :is(.e1,.e2){animation:lc-database-arrow-down-n 1.6s ease-in-out infinite}@keyframes lc-database-arrow-down-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(0px,3px)}45%{transform:translate(0px,-0.8px)}58%{transform:translate(0px,0.4px)}}@media (prefers-reduced-motion:reduce){.a-database-arrow-down *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m16 19 3 3 3-3"/>
+<path class="e2" pathLength="1" d="M19 16v6"/>
+<path class="e3" pathLength="1" d="M21 12.536V5"/>
+<path class="e4" pathLength="1" d="M3 12a9 3 0 0 0 12.182 2.806"/>
+<path class="e5" pathLength="1" d="M3 5v14a9 3 0 0 0 10.318 2.968"/>
+<ellipse class="e6" pathLength="1" cx="12" cy="5" rx="9" ry="3"/>
+</svg>

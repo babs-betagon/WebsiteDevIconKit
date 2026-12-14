@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-ban a-globe-ban">
+<style>.a-globe-ban *{transform-box:view-box}.a-globe-ban:hover :is(.e4,.e5){stroke-dasharray:1 2;animation:lc-globe-ban-d 2s ease-out infinite both}.a-globe-ban:hover .e5{animation-delay:0.12s}@keyframes lc-globe-ban-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-globe-ban *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 22a14.48 14.48 0 0 1-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0 0 12 22"/>
+<path class="e2" pathLength="1" d="m15.172 3.172 5.656 5.656"/>
+<path class="e3" pathLength="1" d="M15.86 14a14.5 14.5 0 0 1-3.859 8 10 10 0 0 0 9.949-9"/>
+<path class="e4" pathLength="1" d="M2 12h10.5"/>
+<circle class="e5" pathLength="1" cx="18" cy="6" r="4"/>
+</svg>

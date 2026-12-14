@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-kanban-plus a-square-kanban-plus">
+<style>.a-square-kanban-plus *{transform-box:view-box}.a-square-kanban-plus:hover :is(.e3,.e4,.e5){transform-origin:18px 14px;animation:lc-square-kanban-plus-t 1.8s cubic-bezier(.6,0,.3,1.3) infinite}@keyframes lc-square-kanban-plus-t{0%{transform:rotate(0) scale(1)}40%{transform:rotate(90deg) scale(1.15)}60%,100%{transform:rotate(90deg) scale(1)}}@media (prefers-reduced-motion:reduce){.a-square-kanban-plus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 7v4"/>
+<path class="e2" pathLength="1" d="M12.354 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.354"/>
+<path class="e3" pathLength="1" d="M15 18h6"/>
+<path class="e4" pathLength="1" d="M16 7v4.536"/>
+<path class="e5" pathLength="1" d="M18 21v-6"/>
+<path class="e6" pathLength="1" d="M8 7v7"/>
+</svg>

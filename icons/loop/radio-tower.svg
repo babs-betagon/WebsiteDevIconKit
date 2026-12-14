@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-radio-tower a-radio-tower">
+<style>.a-radio-tower *{transform-box:view-box}.a-radio-tower>*{animation:lc-radio-tower-w 1.8s ease-out infinite both}.a-radio-tower .e2{animation-delay:0.15s}.a-radio-tower .e3{animation-delay:0.30s}.a-radio-tower .e4{animation-delay:0.45s}.a-radio-tower .e5{animation-delay:0.60s}.a-radio-tower .e6{animation-delay:0.75s}.a-radio-tower .e7{animation-delay:0.90s}.a-radio-tower .e8{animation-delay:1.05s}.a-radio-tower .e9{animation-delay:1.20s}.a-radio-tower .e10{animation-delay:1.35s}.a-radio-tower .e11{animation-delay:1.50s}.a-radio-tower .e12{animation-delay:1.65s}.a-radio-tower .e13{animation-delay:1.80s}.a-radio-tower .e14{animation-delay:1.95s}.a-radio-tower .e15{animation-delay:2.10s}.a-radio-tower .e16{animation-delay:2.25s}.a-radio-tower .e17{animation-delay:2.40s}.a-radio-tower .e18{animation-delay:2.55s}.a-radio-tower .e19{animation-delay:2.70s}.a-radio-tower .e20{animation-delay:2.85s}.a-radio-tower .e21{animation-delay:3.00s}.a-radio-tower .e22{animation-delay:3.15s}.a-radio-tower .e23{animation-delay:3.30s}.a-radio-tower .e24{animation-delay:3.45s}@keyframes lc-radio-tower-w{0%{opacity:.15}15%,60%{opacity:1}75%,100%{opacity:.15}}@media (prefers-reduced-motion:reduce){.a-radio-tower *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9"/>
+<path class="e2" pathLength="1" d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5"/>
+<circle class="e3" pathLength="1" cx="12" cy="9" r="2"/>
+<path class="e4" pathLength="1" d="M16.2 4.8c2 2 2.26 5.11.8 7.47"/>
+<path class="e5" pathLength="1" d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1"/>
+<path class="e6" pathLength="1" d="M9.5 18h5"/>
+<path class="e7" pathLength="1" d="m8 22 4-11 4 11"/>
+</svg>

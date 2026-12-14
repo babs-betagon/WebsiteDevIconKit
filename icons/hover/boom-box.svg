@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-boom-box a-boom-box">
+<style>.a-boom-box *{transform-box:view-box}.a-boom-box:hover>*{transform-origin:12px 22px;animation:lc-boom-box-b 2s ease-in infinite both}@keyframes lc-boom-box-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-boom-box *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 9V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/>
+<path class="e2" pathLength="1" d="M8 8v1"/>
+<path class="e3" pathLength="1" d="M12 8v1"/>
+<path class="e4" pathLength="1" d="M16 8v1"/>
+<rect class="e5" pathLength="1" width="20" height="12" x="2" y="9" rx="2"/>
+<circle class="e6" pathLength="1" cx="8" cy="15" r="2"/>
+<circle class="e7" pathLength="1" cx="16" cy="15" r="2"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-locate a-locate">
+<style>.a-locate *{transform-box:view-box}.a-locate:hover>*{animation:lc-locate-d 2s ease-out infinite both}@keyframes lc-locate-d{0%{transform:translateY(-5px);opacity:0}30%{transform:translateY(0);opacity:1}38%{transform:translateY(.8px)}46%,100%{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-locate *{animation:none!important}}</style>
+<line class="e1" pathLength="1" x1="2" x2="5" y1="12" y2="12"/>
+<line class="e2" pathLength="1" x1="19" x2="22" y1="12" y2="12"/>
+<line class="e3" pathLength="1" x1="12" x2="12" y1="2" y2="5"/>
+<line class="e4" pathLength="1" x1="12" x2="12" y1="19" y2="22"/>
+<circle class="e5" pathLength="1" cx="12" cy="12" r="7"/>
+</svg>

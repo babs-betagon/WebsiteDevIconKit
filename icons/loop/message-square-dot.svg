@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square-dot a-message-square-dot">
+<style>.a-message-square-dot *{transform-box:view-box}.a-message-square-dot :is(.e2){transform-origin:19px 6px;animation:lc-message-square-dot-p 1.6s ease-in-out infinite}@keyframes lc-message-square-dot-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-message-square-dot *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12.7 3H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H20a2 2 0 0 0 2-2v-4.7"/>
+<circle class="e2" pathLength="1" cx="19" cy="6" r="3"/>
+</svg>

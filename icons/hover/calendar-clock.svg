@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock a-calendar-clock">
+<style>.a-calendar-clock *{transform-box:view-box}.a-calendar-clock:hover :is(.e2,.e6){transform-origin:17px 17px;animation:lc-calendar-clock-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-calendar-clock-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-calendar-clock *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 2v3"/>
+<path class="e2" pathLength="1" d="M17 15.5v1.7l1 .625"/>
+<path class="e3" pathLength="1" d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935"/>
+<path class="e4" pathLength="1" d="M3 9h9.873"/>
+<path class="e5" pathLength="1" d="M8 2v3"/>
+<circle class="e6" pathLength="1" cx="17" cy="17" r="5"/>
+</svg>

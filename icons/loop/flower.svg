@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flower a-flower">
+<style>.a-flower *{transform-box:view-box}.a-flower>*{transform-origin:12px 12px;animation:lc-flower-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-flower-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-flower *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="3"/>
+<path class="e2" pathLength="1" d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5"/>
+<path class="e3" pathLength="1" d="M12 7.5V9"/>
+<path class="e4" pathLength="1" d="M7.5 12H9"/>
+<path class="e5" pathLength="1" d="M16.5 12H15"/>
+<path class="e6" pathLength="1" d="M12 16.5V15"/>
+<path class="e7" pathLength="1" d="m8 8 1.88 1.88"/>
+<path class="e8" pathLength="1" d="M14.12 9.88 16 8"/>
+<path class="e9" pathLength="1" d="m8 16 1.88-1.88"/>
+<path class="e10" pathLength="1" d="M14.12 14.12 16 16"/>
+</svg>

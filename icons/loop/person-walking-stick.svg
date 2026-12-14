@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-walking-stick a-person-walking-stick">
+<style>.a-person-walking-stick *{transform-box:view-box}.a-person-walking-stick :is(.e1,.e2,.e4){transform-origin:12px 14.5px;animation:lc-person-walking-stick-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-person-walking-stick .e2{animation-delay:0.10s}.a-person-walking-stick .e4{animation-delay:0.20s}@keyframes lc-person-walking-stick-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-person-walking-stick *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m15 21-1.774-4.119a2 2 0 0 0-.694-.85l-2.275-1.584a2 2 0 0 1-.74-2.317L11 8"/>
+<path class="e2" pathLength="1" d="M19 21v-9"/>
+<path class="e3" pathLength="1" d="m4 21 2.429-1.62a2 2 0 0 0 .788-1.031l.442-1.325"/>
+<path class="e4" pathLength="1" d="m5 12 1.16-2.32a2 2 0 0 1 1.046-.962l1.436-.575A2 2 0 0 1 9.385 8h2.379a2 2 0 0 1 1.789 1.106l1.036 2.071a2 2 0 0 0 1.303 1.046L19 13"/>
+<circle class="e5" pathLength="1" cx="12" cy="4" r="1" fill="currentColor"/>
+</svg>

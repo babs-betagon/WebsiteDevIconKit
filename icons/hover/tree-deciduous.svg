@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tree-deciduous a-tree-deciduous">
+<style>.a-tree-deciduous *{transform-box:view-box}.a-tree-deciduous:hover>*{transform-origin:12px 22px;animation:lc-tree-deciduous-s 2.8s ease-in-out infinite}@keyframes lc-tree-deciduous-s{0%,100%{transform:rotate(0)}30%{transform:rotate(-5deg)}70%{transform:rotate(4deg)}}@media (prefers-reduced-motion:reduce){.a-tree-deciduous *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M8 19a4 4 0 0 1-2.24-7.32A3.5 3.5 0 0 1 9 6.03V6a3 3 0 1 1 6 0v.04a3.5 3.5 0 0 1 3.24 5.65A4 4 0 0 1 16 19Z"/>
+<path class="e2" pathLength="1" d="M12 19v3"/>
+</svg>

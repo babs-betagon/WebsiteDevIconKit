@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-biohazard a-biohazard">
+<style>.a-biohazard *{transform-box:view-box}.a-biohazard>*{transform-origin:12px 12px;animation:lc-biohazard-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-biohazard-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-biohazard *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="11.9" r="2"/>
+<path class="e2" pathLength="1" d="M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6"/>
+<path class="e3" pathLength="1" d="m8.9 10.1 1.4.8"/>
+<path class="e4" pathLength="1" d="M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5"/>
+<path class="e5" pathLength="1" d="m15.1 10.1-1.4.8"/>
+<path class="e6" pathLength="1" d="M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2"/>
+<path class="e7" pathLength="1" d="M12 13.9v1.6"/>
+<path class="e8" pathLength="1" d="M13.5 5.4q-1.5-.3-3 0"/>
+<path class="e9" pathLength="1" d="M17 16.4c.7-.7 1.2-1.6 1.5-2.5"/>
+<path class="e10" pathLength="1" d="M5.5 13.9c.3.9.8 1.8 1.5 2.5"/>
+</svg>

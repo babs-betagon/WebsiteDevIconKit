@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-swimming a-person-swimming">
+<style>.a-person-swimming *{transform-box:view-box}.a-person-swimming:hover>*{animation:lc-person-swimming-h 1.6s ease-in-out infinite}@keyframes lc-person-swimming-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-person-swimming *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m11 10-4 5"/>
+<path class="e2" pathLength="1" d="M2 15q2.5 2 5 0t5 0 5 0 5 0"/>
+<path class="e3" pathLength="1" d="M2 20q2.5 2 5 0t5 0 5 0 5 0"/>
+<path class="e4" pathLength="1" d="M6 4s.17 4.706 5 6c.978.262 2.092.617 2.745 1C16.315 12.507 17 15 17 15"/>
+<circle class="e5" pathLength="1" cx="14.914" cy="6.414" r="1" fill="currentColor"/>
+</svg>

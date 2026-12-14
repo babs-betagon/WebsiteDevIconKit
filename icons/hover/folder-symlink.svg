@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-symlink a-folder-symlink">
+<style>.a-folder-symlink *{transform-box:view-box}.a-folder-symlink:hover>*{transform-origin:12px 20px;animation:lc-folder-symlink-l 2s ease-in-out infinite}@keyframes lc-folder-symlink-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-folder-symlink *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 9.35V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h7"/>
+<path class="e2" pathLength="1" d="m8 16 3-3-3-3"/>
+</svg>

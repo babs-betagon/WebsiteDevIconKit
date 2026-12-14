@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer a-timer">
+<style>.a-timer *{transform-box:view-box}.a-timer .e2{transform-origin:12px 14px;animation:lc-timer-h 2.4s linear infinite}.a-timer .e1{animation:lc-timer-b 2.4s ease-in-out infinite}@keyframes lc-timer-h{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@keyframes lc-timer-b{0%,10%,100%{transform:translateY(0)}5%{transform:translateY(.8px)}}@media (prefers-reduced-motion:reduce){.a-timer *{animation:none!important}}</style>
+<line class="e1" pathLength="1" x1="10" x2="14" y1="2" y2="2"/>
+<line class="e2" pathLength="1" x1="12" x2="15" y1="14" y2="11"/>
+<circle class="e3" pathLength="1" cx="12" cy="14" r="8"/>
+</svg>

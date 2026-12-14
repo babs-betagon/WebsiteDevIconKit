@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heater a-heater">
+<style>.a-heater *{transform-box:view-box}.a-heater>*{stroke-dasharray:1 2;animation:lc-heater-d 2.6s ease-in-out infinite both}.a-heater .e2{animation-delay:0.10s}.a-heater .e3{animation-delay:0.20s}.a-heater .e4{animation-delay:0.30s}.a-heater .e5{animation-delay:0.40s}.a-heater .e6{animation-delay:0.50s}.a-heater .e7{animation-delay:0.60s}.a-heater .e8{animation-delay:0.70s}.a-heater .e9{animation-delay:0.80s}.a-heater .e10{animation-delay:0.90s}.a-heater .e11{animation-delay:1.00s}.a-heater .e12{animation-delay:1.10s}.a-heater .e13{animation-delay:1.20s}.a-heater .e14{animation-delay:1.30s}.a-heater .e15{animation-delay:1.40s}.a-heater .e16{animation-delay:1.50s}.a-heater .e17{animation-delay:1.60s}.a-heater .e18{animation-delay:1.70s}.a-heater .e19{animation-delay:1.80s}.a-heater .e20{animation-delay:1.90s}.a-heater .e21{animation-delay:2.00s}.a-heater .e22{animation-delay:2.10s}.a-heater .e23{animation-delay:2.20s}.a-heater .e24{animation-delay:2.30s}@keyframes lc-heater-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-heater *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 8c2-3-2-3 0-6"/>
+<path class="e2" pathLength="1" d="M15.5 8c2-3-2-3 0-6"/>
+<path class="e3" pathLength="1" d="M6 10h.01"/>
+<path class="e4" pathLength="1" d="M6 14h.01"/>
+<path class="e5" pathLength="1" d="M10 16v-4"/>
+<path class="e6" pathLength="1" d="M14 16v-4"/>
+<path class="e7" pathLength="1" d="M18 16v-4"/>
+<path class="e8" pathLength="1" d="M20 6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/>
+<path class="e9" pathLength="1" d="M5 20v2"/>
+<path class="e10" pathLength="1" d="M19 20v2"/>
+</svg>

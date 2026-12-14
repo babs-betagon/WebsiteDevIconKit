@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun a-sun">
+<style>.a-sun *{transform-box:view-box}.a-sun:hover>:not(.e1){transform-origin:12px 12px;animation:lc-sun-r 3s linear infinite}.a-sun:hover .e1{transform-origin:12px 12px;animation:lc-sun-c 3s ease-in-out infinite}@keyframes lc-sun-r{0%{transform:rotate(0) scale(1)}50%{transform:rotate(45deg) scale(.75)}100%{transform:rotate(90deg) scale(1)}}@keyframes lc-sun-c{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}@media (prefers-reduced-motion:reduce){.a-sun *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="4"/>
+<path class="e2" pathLength="1" d="M12 2v2"/>
+<path class="e3" pathLength="1" d="M12 20v2"/>
+<path class="e4" pathLength="1" d="m4.93 4.93 1.41 1.41"/>
+<path class="e5" pathLength="1" d="m17.66 17.66 1.41 1.41"/>
+<path class="e6" pathLength="1" d="M2 12h2"/>
+<path class="e7" pathLength="1" d="M20 12h2"/>
+<path class="e8" pathLength="1" d="m6.34 17.66-1.41 1.41"/>
+<path class="e9" pathLength="1" d="m19.07 4.93-1.41 1.41"/>
+</svg>

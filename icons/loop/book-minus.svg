@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-minus a-book-minus">
+<style>.a-book-minus *{transform-box:view-box}.a-book-minus :is(.e2){transform-origin:12px 10px;animation:lc-book-minus-p 1.6s ease-in-out infinite}@keyframes lc-book-minus-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-book-minus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>
+<path class="e2" pathLength="1" d="M9 10h6"/>
+</svg>

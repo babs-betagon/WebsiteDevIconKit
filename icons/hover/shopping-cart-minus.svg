@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart-minus a-shopping-cart-minus">
+<style>.a-shopping-cart-minus *{transform-box:view-box}.a-shopping-cart-minus:hover :is(.e1,.e3,.e4){transform-origin:13.28px 9.5px;animation:lc-shopping-cart-minus-p 1.6s ease-in-out infinite}@keyframes lc-shopping-cart-minus-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-shopping-cart-minus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 5h6"/>
+<path class="e2" pathLength="1" d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/>
+<path class="e3" pathLength="1" d="M4.564 5H12"/>
+<path class="e4" pathLength="1" d="M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.514-3.113"/>
+<circle class="e5" pathLength="1" cx="18" cy="20" r="2"/>
+<circle class="e6" pathLength="1" cx="8" cy="20" r="2"/>
+</svg>

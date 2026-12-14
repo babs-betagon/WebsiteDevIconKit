@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-golf-ball a-golf-ball">
+<style>.a-golf-ball *{transform-box:view-box}.a-golf-ball>*{stroke-dasharray:1 2;animation:lc-golf-ball-d 2.6s ease-in-out infinite both}.a-golf-ball .e2{animation-delay:0.10s}.a-golf-ball .e3{animation-delay:0.20s}.a-golf-ball .e4{animation-delay:0.30s}.a-golf-ball .e5{animation-delay:0.40s}.a-golf-ball .e6{animation-delay:0.50s}.a-golf-ball .e7{animation-delay:0.60s}.a-golf-ball .e8{animation-delay:0.70s}.a-golf-ball .e9{animation-delay:0.80s}.a-golf-ball .e10{animation-delay:0.90s}.a-golf-ball .e11{animation-delay:1.00s}.a-golf-ball .e12{animation-delay:1.10s}.a-golf-ball .e13{animation-delay:1.20s}.a-golf-ball .e14{animation-delay:1.30s}.a-golf-ball .e15{animation-delay:1.40s}.a-golf-ball .e16{animation-delay:1.50s}.a-golf-ball .e17{animation-delay:1.60s}.a-golf-ball .e18{animation-delay:1.70s}.a-golf-ball .e19{animation-delay:1.80s}.a-golf-ball .e20{animation-delay:1.90s}.a-golf-ball .e21{animation-delay:2.00s}.a-golf-ball .e22{animation-delay:2.10s}.a-golf-ball .e23{animation-delay:2.20s}.a-golf-ball .e24{animation-delay:2.30s}@keyframes lc-golf-ball-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-golf-ball *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<path class="e2" pathLength="1" d="M10 16h.01"/>
+<path class="e3" pathLength="1" d="M13 13h.01"/>
+<path class="e4" pathLength="1" d="M14 17h.01"/>
+<path class="e5" pathLength="1" d="M16 10h.01"/>
+<path class="e6" pathLength="1" d="M17 14h.01"/>
+</svg>

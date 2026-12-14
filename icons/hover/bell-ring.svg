@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-ring a-bell-ring">
+<style>.a-bell-ring *{transform-box:view-box}.a-bell-ring:hover :is(.e2,.e4){transform-origin:12px 2px;animation:lc-bell-ring-s 1.8s ease-in-out infinite}@keyframes lc-bell-ring-s{0%{transform:rotate(0)}8%{transform:rotate(12deg)}20%{transform:rotate(-10deg)}32%{transform:rotate(7deg)}44%{transform:rotate(-4deg)}56%{transform:rotate(2deg)}66%,100%{transform:rotate(0)}}@media (prefers-reduced-motion:reduce){.a-bell-ring *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.268 21a2 2 0 0 0 3.464 0"/>
+<path class="e2" pathLength="1" d="M22 8c0-2.3-.8-4.3-2-6"/>
+<path class="e3" pathLength="1" d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/>
+<path class="e4" pathLength="1" d="M4 2C2.8 3.7 2 5.7 2 8"/>
+</svg>

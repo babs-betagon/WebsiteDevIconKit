@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-search a-map-pin-search">
+<style>.a-map-pin-search *{transform-box:view-box}.a-map-pin-search :is(.e2,.e4){transform-origin:18.5px 18.5px;animation:lc-map-pin-search-o 2s ease-in-out infinite}@keyframes lc-map-pin-search-o{0%{transform:rotate(0) translate(0) rotate(0)}15%{transform:rotate(0) translate(1.5px) rotate(0)}85%{transform:rotate(360deg) translate(1.5px) rotate(-360deg)}100%{transform:rotate(360deg) translate(0) rotate(-360deg)}}@media (prefers-reduced-motion:reduce){.a-map-pin-search *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12.248 21.969a1 1 0 0 1-.849-.17C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0q-.001.63-.112 1.262"/>
+<path class="e2" pathLength="1" d="m22 22-1.88-1.88"/>
+<circle class="e3" pathLength="1" cx="12" cy="10" r="3"/>
+<circle class="e4" pathLength="1" cx="18" cy="18" r="3"/>
+</svg>

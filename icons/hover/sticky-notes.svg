@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sticky-notes a-sticky-notes">
+<style>.a-sticky-notes *{transform-box:view-box}.a-sticky-notes:hover>*{transform-origin:12px 20px;animation:lc-sticky-notes-l 2s ease-in-out infinite}@keyframes lc-sticky-notes-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-sticky-notes *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 16 14v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z"/>
+<path class="e2" pathLength="1" d="M10 8v5a1 1 0 0 0 1 1h5"/>
+<path class="e3" pathLength="1" d="M8 4a2 2 0 0 1 2-2h6a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 22 8v6a2 2 0 0 1-2 2"/>
+<path class="e4" pathLength="1" d="M16 2v5a1 1 0 0 0 1 1h5"/>
+</svg>

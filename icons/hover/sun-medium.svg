@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-medium a-sun-medium">
+<style>.a-sun-medium *{transform-box:view-box}.a-sun-medium:hover :is(.e3,.e5,.e9){transform-origin:16.5px 16.5px;animation:lc-sun-medium-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-sun-medium:hover .e5{animation-delay:0.10s}.a-sun-medium:hover .e9{animation-delay:0.20s}@keyframes lc-sun-medium-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-sun-medium *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="4"/>
+<path class="e2" pathLength="1" d="M12 3v1"/>
+<path class="e3" pathLength="1" d="M12 20v1"/>
+<path class="e4" pathLength="1" d="M3 12h1"/>
+<path class="e5" pathLength="1" d="M20 12h1"/>
+<path class="e6" pathLength="1" d="m18.364 5.636-.707.707"/>
+<path class="e7" pathLength="1" d="m6.343 17.657-.707.707"/>
+<path class="e8" pathLength="1" d="m5.636 5.636.707.707"/>
+<path class="e9" pathLength="1" d="m17.657 17.657.707.707"/>
+</svg>

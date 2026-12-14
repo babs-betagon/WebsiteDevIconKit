@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer a-printer">
+<style>.a-printer *{transform-box:view-box}.a-printer:hover .e3{animation:lc-printer-p 2.2s ease-out infinite both}.a-printer:hover :is(.e1,.e2){animation:lc-printer-h 2.2s linear infinite}@keyframes lc-printer-p{0%,10%{transform:translateY(-6px);opacity:0}20%{opacity:1}65%,100%{transform:translateY(0);opacity:1}}@keyframes lc-printer-h{0%,60%,100%{transform:translateY(0)}15%,25%,35%,45%{transform:translateY(.4px)}20%,30%,40%,50%{transform:translateY(0)}}@media (prefers-reduced-motion:reduce){.a-printer *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+<path class="e2" pathLength="1" d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/>
+<rect class="e3" pathLength="1" x="6" y="14" width="12" height="8" rx="1"/>
+</svg>

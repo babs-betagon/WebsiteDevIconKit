@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-battery-low a-battery-low">
+<style>.a-battery-low *{transform-box:view-box}.a-battery-low :is(.e2){transform-origin:6px 12px;animation:lc-battery-low-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-battery-low-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-battery-low *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 14v-4"/>
+<path class="e2" pathLength="1" d="M6 14v-4"/>
+<rect class="e3" pathLength="1" x="2" y="6" width="16" height="12" rx="2"/>
+</svg>

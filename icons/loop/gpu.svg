@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gpu a-gpu">
+<style>.a-gpu *{transform-box:view-box}.a-gpu>*{stroke-dasharray:1 2;animation:lc-gpu-d 2.6s ease-in-out infinite both}.a-gpu .e2{animation-delay:0.10s}.a-gpu .e3{animation-delay:0.20s}.a-gpu .e4{animation-delay:0.30s}.a-gpu .e5{animation-delay:0.40s}.a-gpu .e6{animation-delay:0.50s}.a-gpu .e7{animation-delay:0.60s}.a-gpu .e8{animation-delay:0.70s}.a-gpu .e9{animation-delay:0.80s}.a-gpu .e10{animation-delay:0.90s}.a-gpu .e11{animation-delay:1.00s}.a-gpu .e12{animation-delay:1.10s}.a-gpu .e13{animation-delay:1.20s}.a-gpu .e14{animation-delay:1.30s}.a-gpu .e15{animation-delay:1.40s}.a-gpu .e16{animation-delay:1.50s}.a-gpu .e17{animation-delay:1.60s}.a-gpu .e18{animation-delay:1.70s}.a-gpu .e19{animation-delay:1.80s}.a-gpu .e20{animation-delay:1.90s}.a-gpu .e21{animation-delay:2.00s}.a-gpu .e22{animation-delay:2.10s}.a-gpu .e23{animation-delay:2.20s}.a-gpu .e24{animation-delay:2.30s}@keyframes lc-gpu-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-gpu *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 17h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H2"/>
+<path class="e2" pathLength="1" d="M2 21V3"/>
+<path class="e3" pathLength="1" d="M7 17v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-3"/>
+<circle class="e4" pathLength="1" cx="16" cy="11" r="2"/>
+<circle class="e5" pathLength="1" cx="8" cy="11" r="2"/>
+</svg>

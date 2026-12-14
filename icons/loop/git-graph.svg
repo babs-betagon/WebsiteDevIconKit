@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-graph a-git-graph">
+<style>.a-git-graph *{transform-box:view-box}.a-git-graph>*{transform-origin:12px 12px;animation:lc-git-graph-p 1.6s ease-in-out infinite}@keyframes lc-git-graph-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-git-graph *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="5" cy="6" r="3"/>
+<path class="e2" pathLength="1" d="M5 9v6"/>
+<circle class="e3" pathLength="1" cx="5" cy="18" r="3"/>
+<path class="e4" pathLength="1" d="M12 3v18"/>
+<circle class="e5" pathLength="1" cx="19" cy="6" r="3"/>
+<path class="e6" pathLength="1" d="M16 15.7A9 9 0 0 0 19 9"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench-off a-wrench-off">
+<style>.a-wrench-off *{transform-box:view-box}.a-wrench-off :is(.e2,.e3){stroke-dasharray:1 2;animation:lc-wrench-off-d 2s ease-out infinite both}.a-wrench-off .e3{animation-delay:0.12s}@keyframes lc-wrench-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-wrench-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.747 5.093a6 6 0 0 1 6.841-2.882c.438.12.54.662.219.984L14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-2.882 6.842"/>
+<path class="e2" pathLength="1" d="m13.5 13.5-7.88 7.88a1 1 0 0 1-2.999-3l7.88-7.88"/>
+<path class="e3" pathLength="1" d="m2 2 20 20"/>
+</svg>

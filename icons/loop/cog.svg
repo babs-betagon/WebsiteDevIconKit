@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cog a-cog">
+<style>.a-cog *{transform-box:view-box}.a-cog>*{transform-origin:12px 12px;animation:lc-cog-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-cog-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-cog *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 10.27 7 3.34"/>
+<path class="e2" pathLength="1" d="m11 13.73-4 6.93"/>
+<path class="e3" pathLength="1" d="M12 22v-2"/>
+<path class="e4" pathLength="1" d="M12 2v2"/>
+<path class="e5" pathLength="1" d="M14 12h8"/>
+<path class="e6" pathLength="1" d="m17 20.66-1-1.73"/>
+<path class="e7" pathLength="1" d="m17 3.34-1 1.73"/>
+<path class="e8" pathLength="1" d="M2 12h2"/>
+<path class="e9" pathLength="1" d="m20.66 17-1.73-1"/>
+<path class="e10" pathLength="1" d="m20.66 7-1.73 1"/>
+<path class="e11" pathLength="1" d="m3.34 17 1.73-1"/>
+<path class="e12" pathLength="1" d="m3.34 7 1.73 1"/>
+<circle class="e13" pathLength="1" cx="12" cy="12" r="2"/>
+<circle class="e14" pathLength="1" cx="12" cy="12" r="8"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-bookmark a-square-bookmark">
+<style>.a-square-bookmark *{transform-box:view-box}.a-square-bookmark>*{transform-origin:12px 20px;animation:lc-square-bookmark-l 2s ease-in-out infinite}@keyframes lc-square-bookmark-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-square-bookmark *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 3v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V3"/>
+<rect class="e2" pathLength="1" x="3" y="3" width="18" height="18" rx="2"/>
+</svg>

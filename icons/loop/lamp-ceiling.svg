@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lamp-ceiling a-lamp-ceiling">
+<style>.a-lamp-ceiling *{transform-box:view-box}.a-lamp-ceiling>*{transform-origin:12px 2px;animation:lc-lamp-ceiling-s 1.8s ease-in-out infinite}@keyframes lc-lamp-ceiling-s{0%{transform:rotate(0)}8%{transform:rotate(12deg)}20%{transform:rotate(-10deg)}32%{transform:rotate(7deg)}44%{transform:rotate(-4deg)}56%{transform:rotate(2deg)}66%,100%{transform:rotate(0)}}@media (prefers-reduced-motion:reduce){.a-lamp-ceiling *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v5"/>
+<path class="e2" pathLength="1" d="M14.829 15.998a3 3 0 1 1-5.658 0"/>
+<path class="e3" pathLength="1" d="M20.92 14.606A1 1 0 0 1 20 16H4a1 1 0 0 1-.92-1.394l3-7A1 1 0 0 1 7 7h10a1 1 0 0 1 .92.606z"/>
+</svg>

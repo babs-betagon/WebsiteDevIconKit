@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-speed-lines a-circle-speed-lines">
+<style>.a-circle-speed-lines *{transform-box:view-box}.a-circle-speed-lines:hover :is(.e4){stroke-dasharray:1 2;animation:lc-circle-speed-lines-d 2s ease-out infinite both}@keyframes lc-circle-speed-lines-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-circle-speed-lines *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M6 12H2"/>
+<path class="e2" pathLength="1" d="M7.338 17H4"/>
+<path class="e3" pathLength="1" d="M7.338 7H3.5"/>
+<circle class="e4" pathLength="1" cx="16" cy="12" r="6"/>
+</svg>

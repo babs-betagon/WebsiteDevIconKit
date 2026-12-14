@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-fading a-clock-fading">
+<style>.a-clock-fading *{transform-box:view-box}.a-clock-fading>*{transform-origin:12px 12px;animation:lc-clock-fading-k 2.4s steps(12) infinite}@keyframes lc-clock-fading-k{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-clock-fading *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2a10 10 0 0 1 7.38 16.75"/>
+<path class="e2" pathLength="1" d="M12 6v6l4 2"/>
+<path class="e3" pathLength="1" d="M2.5 8.875a10 10 0 0 0-.5 3"/>
+<path class="e4" pathLength="1" d="M2.83 16a10 10 0 0 0 2.43 3.4"/>
+<path class="e5" pathLength="1" d="M4.636 5.235a10 10 0 0 1 .891-.857"/>
+<path class="e6" pathLength="1" d="M8.644 21.42a10 10 0 0 0 7.631-.38"/>
+</svg>

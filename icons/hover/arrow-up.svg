@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up a-arrow-up">
+<style>.a-arrow-up *{transform-box:view-box}.a-arrow-up:hover>*{animation:lc-arrow-up-a 1.8s ease-in-out infinite}@keyframes lc-arrow-up-a{0%,15%{transform:translateY(0);opacity:1}45%{transform:translateY(-8px);opacity:0}46%{transform:translateY(7px);opacity:0}75%,100%{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-arrow-up *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m5 12 7-7 7 7"/>
+<path class="e2" pathLength="1" d="M12 19V5"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-question-mark a-circle-question-mark">
+<style>.a-circle-question-mark *{transform-box:view-box}.a-circle-question-mark :is(.e2,.e3){transform-origin:12px 12px;animation:lc-circle-question-mark-w 1.8s ease-in-out infinite}@keyframes lc-circle-question-mark-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-circle-question-mark *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<path class="e2" pathLength="1" d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/>
+<path class="e3" pathLength="1" d="M12 17h.01"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye-closed a-eye-closed">
+<style>.a-eye-closed *{transform-box:view-box}.a-eye-closed:hover>*{transform-origin:12px 12px;animation:lc-eye-closed-b 2.6s ease-in-out infinite}@keyframes lc-eye-closed-b{0%,40%,52%,100%{transform:scaleY(1)}46%{transform:scaleY(.1)}}@media (prefers-reduced-motion:reduce){.a-eye-closed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m15 18-.722-3.25"/>
+<path class="e2" pathLength="1" d="M2 8a10.645 10.645 0 0 0 20 0"/>
+<path class="e3" pathLength="1" d="m20 15-1.726-2.05"/>
+<path class="e4" pathLength="1" d="m4 15 1.726-2.05"/>
+<path class="e5" pathLength="1" d="m9 18 .722-3.25"/>
+</svg>

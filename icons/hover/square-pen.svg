@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-pen a-square-pen">
+<style>.a-square-pen *{transform-box:view-box}.a-square-pen:hover :is(.e2){transform-origin:3px 21px;animation:lc-square-pen-p 1.6s ease-in-out infinite}@keyframes lc-square-pen-p{0%,60%,100%{transform:translate(0,0) rotate(0)}15%,45%{transform:translate(1.5px,-1px) rotate(-4deg)}30%{transform:translate(3px,0) rotate(0)}}@media (prefers-reduced-motion:reduce){.a-square-pen *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+<path class="e2" pathLength="1" d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"/>
+</svg>

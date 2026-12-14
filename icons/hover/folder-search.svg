@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-search a-folder-search">
+<style>.a-folder-search *{transform-box:view-box}.a-folder-search:hover :is(.e2,.e3){transform-origin:17.5px 17.5px;animation:lc-folder-search-o 2s ease-in-out infinite}@keyframes lc-folder-search-o{0%{transform:rotate(0) translate(0) rotate(0)}15%{transform:rotate(0) translate(1.5px) rotate(0)}85%{transform:rotate(360deg) translate(1.5px) rotate(-360deg)}100%{transform:rotate(360deg) translate(0) rotate(-360deg)}}@media (prefers-reduced-motion:reduce){.a-folder-search *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v4.1"/>
+<path class="e2" pathLength="1" d="m21 21-1.9-1.9"/>
+<circle class="e3" pathLength="1" cx="17" cy="17" r="3"/>
+</svg>

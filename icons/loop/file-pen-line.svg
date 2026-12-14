@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-pen-line a-file-pen-line">
+<style>.a-file-pen-line *{transform-box:view-box}.a-file-pen-line>*{transform-origin:12px 20px;animation:lc-file-pen-line-l 2s ease-in-out infinite}@keyframes lc-file-pen-line-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-file-pen-line *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"/>
+<path class="e2" pathLength="1" d="M14.487 7.858A1 1 0 0 1 14 7V2"/>
+<path class="e3" pathLength="1" d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"/>
+<path class="e4" pathLength="1" d="M8 18h1"/>
+</svg>

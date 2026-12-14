@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-currency a-currency">
+<style>.a-currency *{transform-box:view-box}.a-currency>*{stroke-dasharray:1 2;animation:lc-currency-d 2.6s ease-in-out infinite both}.a-currency .e2{animation-delay:0.10s}.a-currency .e3{animation-delay:0.20s}.a-currency .e4{animation-delay:0.30s}.a-currency .e5{animation-delay:0.40s}.a-currency .e6{animation-delay:0.50s}.a-currency .e7{animation-delay:0.60s}.a-currency .e8{animation-delay:0.70s}.a-currency .e9{animation-delay:0.80s}.a-currency .e10{animation-delay:0.90s}.a-currency .e11{animation-delay:1.00s}.a-currency .e12{animation-delay:1.10s}.a-currency .e13{animation-delay:1.20s}.a-currency .e14{animation-delay:1.30s}.a-currency .e15{animation-delay:1.40s}.a-currency .e16{animation-delay:1.50s}.a-currency .e17{animation-delay:1.60s}.a-currency .e18{animation-delay:1.70s}.a-currency .e19{animation-delay:1.80s}.a-currency .e20{animation-delay:1.90s}.a-currency .e21{animation-delay:2.00s}.a-currency .e22{animation-delay:2.10s}.a-currency .e23{animation-delay:2.20s}.a-currency .e24{animation-delay:2.30s}@keyframes lc-currency-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-currency *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="8"/>
+<line class="e2" pathLength="1" x1="3" x2="6" y1="3" y2="6"/>
+<line class="e3" pathLength="1" x1="21" x2="18" y1="3" y2="6"/>
+<line class="e4" pathLength="1" x1="3" x2="6" y1="21" y2="18"/>
+<line class="e5" pathLength="1" x1="21" x2="18" y1="21" y2="18"/>
+</svg>

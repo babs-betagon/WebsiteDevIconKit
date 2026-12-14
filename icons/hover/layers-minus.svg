@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers-minus a-layers-minus">
+<style>.a-layers-minus *{transform-box:view-box}.a-layers-minus:hover :is(.e5){transform-origin:21.63px 12.5px;animation:lc-layers-minus-p 1.6s ease-in-out infinite}@keyframes lc-layers-minus-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-layers-minus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 .83.18 2 2 0 0 0 .83-.18l8.58-3.9a1 1 0 0 0 0-1.832z"/>
+<path class="e2" pathLength="1" d="M16 17h6"/>
+<path class="e3" pathLength="1" d="M2.003 11.995a1 1 0 0 0 .597.915l8.58 3.91a2 2 0 0 0 .83.18"/>
+<path class="e4" pathLength="1" d="M2.003 16.995a1 1 0 0 0 .597.915l8.58 3.91a2 2 0 0 0 .83.18 2 2 0 0 0 .83-.18l2.11-.96"/>
+<path class="e5" pathLength="1" d="M22.018 12.004a1 1 0 0 1-.598.916l-.177.08"/>
+</svg>

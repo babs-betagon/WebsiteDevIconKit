@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cassette-tape a-cassette-tape">
+<style>.a-cassette-tape *{transform-box:view-box}.a-cassette-tape:hover>*{transform-origin:12px 22px;animation:lc-cassette-tape-m 1s ease-in-out infinite}@keyframes lc-cassette-tape-m{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-6deg) translateY(-1px)}75%{transform:rotate(6deg) translateY(-1px)}}@media (prefers-reduced-motion:reduce){.a-cassette-tape *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="20" height="16" x="2" y="4" rx="2"/>
+<circle class="e2" pathLength="1" cx="8" cy="10" r="2"/>
+<path class="e3" pathLength="1" d="M8 12h8"/>
+<circle class="e4" pathLength="1" cx="16" cy="10" r="2"/>
+<path class="e5" pathLength="1" d="m6 20 .7-2.9A1.4 1.4 0 0 1 8.1 16h7.8a1.4 1.4 0 0 1 1.4 1l.7 3"/>
+</svg>

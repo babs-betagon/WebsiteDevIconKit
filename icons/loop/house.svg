@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house a-house">
+<style>.a-house *{transform-box:view-box}.a-house .e1{transform-origin:9px 16px;animation:lc-house-d 2.4s ease-in-out infinite}@keyframes lc-house-d{0%,20%,85%,100%{transform:scaleX(1)}40%,65%{transform:scaleX(.3)}}@media (prefers-reduced-motion:reduce){.a-house *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/>
+<path class="e2" pathLength="1" d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+</svg>

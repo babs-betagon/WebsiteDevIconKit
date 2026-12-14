@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tractor a-tractor">
+<style>.a-tractor *{transform-box:view-box}.a-tractor>*{animation:lc-tractor-c 2.6s ease-in-out infinite}@keyframes lc-tractor-c{0%,10%{transform:translateX(0);opacity:1}45%{transform:translateX(16px);opacity:0}46%{transform:translateX(-16px);opacity:0}80%,100%{transform:translateX(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-tractor *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m10 11 11 .9a1 1 0 0 1 .8 1.1l-.665 4.158a1 1 0 0 1-.988.842H20"/>
+<path class="e2" pathLength="1" d="M16 18h-5"/>
+<path class="e3" pathLength="1" d="M18 5a1 1 0 0 0-1 1v5.573"/>
+<path class="e4" pathLength="1" d="M3 4h8.129a1 1 0 0 1 .99.863L13 11.246"/>
+<path class="e5" pathLength="1" d="M4 11V4"/>
+<path class="e6" pathLength="1" d="M7 15h.01"/>
+<path class="e7" pathLength="1" d="M8 10.1V4"/>
+<circle class="e8" pathLength="1" cx="18" cy="18" r="2"/>
+<circle class="e9" pathLength="1" cx="7" cy="15" r="5"/>
+</svg>

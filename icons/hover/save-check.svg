@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-save-check a-save-check">
+<style>.a-save-check *{transform-box:view-box}.a-save-check:hover :is(.e2,.e3){stroke-dasharray:1 2;animation:lc-save-check-d 2s ease-out infinite both}.a-save-check:hover .e3{animation-delay:0.12s}@keyframes lc-save-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-save-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12.5 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.2a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4v4.35"/>
+<path class="e2" pathLength="1" d="m16 19 2 2 4-4"/>
+<path class="e3" pathLength="1" d="M17 15.13V14a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/>
+<path class="e4" pathLength="1" d="M7 3v4a1 1 0 0 0 1 1h7"/>
+</svg>

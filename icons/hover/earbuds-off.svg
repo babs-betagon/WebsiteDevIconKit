@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-earbuds-off a-earbuds-off">
+<style>.a-earbuds-off *{transform-box:view-box}.a-earbuds-off:hover :is(.e3,.e4){stroke-dasharray:1 2;animation:lc-earbuds-off-d 2s ease-out infinite both}.a-earbuds-off:hover .e4{animation-delay:0.12s}@keyframes lc-earbuds-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-earbuds-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 10v9a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.693A1 1 0 0 1 2 8.646V5.354a1 1 0 0 1 .25-.661 5 5 0 0 1 1.359-1.084"/>
+<path class="e2" pathLength="1" d="M14 14v5a2 2 90 0 0 4 0v-1"/>
+<path class="e3" pathLength="1" d="M18 12.343V11a5 5 90 0 0 3.75-1.693 1 1 90 0 0 .25-.661V5.354a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3a4 4 90 0 0-4 4v1.343"/>
+<path class="e4" pathLength="1" d="m2 2 20 20"/>
+</svg>

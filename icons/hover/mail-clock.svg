@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-clock a-mail-clock">
+<style>.a-mail-clock *{transform-box:view-box}.a-mail-clock:hover :is(.e5){transform-origin:17px 17px;animation:lc-mail-clock-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-mail-clock-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-mail-clock *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M17 15.5v1.7l1 .625"/>
+<path class="e2" pathLength="1" d="m22 7-2.244 1.43"/>
+<path class="e3" pathLength="1" d="M22 9.516V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.512"/>
+<path class="e4" pathLength="1" d="M9.62 11.848 2 7"/>
+<circle class="e5" pathLength="1" cx="17" cy="17" r="5"/>
+</svg>

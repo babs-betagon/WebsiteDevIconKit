@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link-interlocked a-link-interlocked">
+<style>.a-link-interlocked *{transform-box:view-box}.a-link-interlocked>*{transform-origin:12px 12px;animation:lc-link-interlocked-p 1.6s ease-in-out infinite}@keyframes lc-link-interlocked-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-link-interlocked *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 13a5 5 0 0 0 7.54.54l2-2a5 5 0 0 0-7.07-7.07l-.72.71"/>
+<path class="e2" pathLength="1" d="M14 11a5 5 0 0 0-7.54-.54l-2 2a5 5 0 0 0 7.07 7.07l.71-.71"/>
+</svg>

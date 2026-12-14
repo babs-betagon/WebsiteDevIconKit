@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer-reset a-timer-reset">
+<style>.a-timer-reset *{transform-box:view-box}.a-timer-reset:hover>*{transform-origin:12px 12px;animation:lc-timer-reset-k 2.4s steps(12) infinite}@keyframes lc-timer-reset-k{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-timer-reset *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2h4"/>
+<path class="e2" pathLength="1" d="M12 14v-4"/>
+<path class="e3" pathLength="1" d="M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6"/>
+<path class="e4" pathLength="1" d="M9 17H4v5"/>
+</svg>

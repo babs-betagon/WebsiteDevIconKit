@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hexagon a-hexagon">
+<style>.a-hexagon *{transform-box:view-box}.a-hexagon>*{transform-origin:12px 12px;animation:lc-hexagon-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-hexagon-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-hexagon *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16"/>
+</svg>

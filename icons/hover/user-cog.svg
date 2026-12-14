@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-cog a-user-cog">
+<style>.a-user-cog *{transform-box:view-box}.a-user-cog:hover :is(.e3,.e4,.e5,.e6,.e7,.e8,.e9,.e10){transform-origin:18px 15px;animation:lc-user-cog-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-user-cog-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-user-cog *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 15H6a4 4 0 0 0-4 4v2"/>
+<path class="e2" pathLength="1" d="m14.305 16.53.923-.382"/>
+<path class="e3" pathLength="1" d="m15.228 13.852-.923-.383"/>
+<path class="e4" pathLength="1" d="m16.852 12.228-.383-.923"/>
+<path class="e5" pathLength="1" d="m16.852 17.772-.383.924"/>
+<path class="e6" pathLength="1" d="m19.148 12.228.383-.923"/>
+<path class="e7" pathLength="1" d="m19.53 18.696-.382-.924"/>
+<path class="e8" pathLength="1" d="m20.772 13.852.924-.383"/>
+<path class="e9" pathLength="1" d="m20.772 16.148.924.383"/>
+<circle class="e10" pathLength="1" cx="18" cy="15" r="3"/>
+<circle class="e11" pathLength="1" cx="9" cy="7" r="4"/>
+</svg>

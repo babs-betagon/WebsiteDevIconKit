@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flashlight a-flashlight">
+<style>.a-flashlight *{transform-box:view-box}.a-flashlight:hover>*{animation:lc-flashlight-f 1.8s linear infinite}@keyframes lc-flashlight-f{0%,100%{opacity:1}8%{opacity:.15}14%{opacity:1}20%{opacity:.3}26%{opacity:1}}@media (prefers-reduced-motion:reduce){.a-flashlight *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 13v1"/>
+<path class="e2" pathLength="1" d="M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z"/>
+<path class="e3" pathLength="1" d="M6 6h12"/>
+</svg>

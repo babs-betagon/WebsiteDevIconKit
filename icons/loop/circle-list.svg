@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-list a-circle-list">
+<style>.a-circle-list *{transform-box:view-box}.a-circle-list :is(.e2,.e3){stroke-dasharray:1 2;animation:lc-circle-list-d 2s ease-out infinite both}.a-circle-list .e3{animation-delay:0.12s}@keyframes lc-circle-list-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-circle-list *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<path class="e2" pathLength="1" d="M12 12h4"/>
+<path class="e3" pathLength="1" d="M12 16h4"/>
+<path class="e4" pathLength="1" d="M12 8h4"/>
+<path class="e5" pathLength="1" d="M8 12h.01"/>
+<path class="e6" pathLength="1" d="M8 16h.01"/>
+<path class="e7" pathLength="1" d="M8 8h.01"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grip a-grip">
+<style>.a-grip *{transform-box:view-box}.a-grip:hover>*{stroke-dasharray:1 2;animation:lc-grip-d 2.6s ease-in-out infinite both}.a-grip:hover .e2{animation-delay:0.10s}.a-grip:hover .e3{animation-delay:0.20s}.a-grip:hover .e4{animation-delay:0.30s}.a-grip:hover .e5{animation-delay:0.40s}.a-grip:hover .e6{animation-delay:0.50s}.a-grip:hover .e7{animation-delay:0.60s}.a-grip:hover .e8{animation-delay:0.70s}.a-grip:hover .e9{animation-delay:0.80s}.a-grip:hover .e10{animation-delay:0.90s}.a-grip:hover .e11{animation-delay:1.00s}.a-grip:hover .e12{animation-delay:1.10s}.a-grip:hover .e13{animation-delay:1.20s}.a-grip:hover .e14{animation-delay:1.30s}.a-grip:hover .e15{animation-delay:1.40s}.a-grip:hover .e16{animation-delay:1.50s}.a-grip:hover .e17{animation-delay:1.60s}.a-grip:hover .e18{animation-delay:1.70s}.a-grip:hover .e19{animation-delay:1.80s}.a-grip:hover .e20{animation-delay:1.90s}.a-grip:hover .e21{animation-delay:2.00s}.a-grip:hover .e22{animation-delay:2.10s}.a-grip:hover .e23{animation-delay:2.20s}.a-grip:hover .e24{animation-delay:2.30s}@keyframes lc-grip-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-grip *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="5" r="1"/>
+<circle class="e2" pathLength="1" cx="19" cy="5" r="1"/>
+<circle class="e3" pathLength="1" cx="5" cy="5" r="1"/>
+<circle class="e4" pathLength="1" cx="12" cy="12" r="1"/>
+<circle class="e5" pathLength="1" cx="19" cy="12" r="1"/>
+<circle class="e6" pathLength="1" cx="5" cy="12" r="1"/>
+<circle class="e7" pathLength="1" cx="12" cy="19" r="1"/>
+<circle class="e8" pathLength="1" cx="19" cy="19" r="1"/>
+<circle class="e9" pathLength="1" cx="5" cy="19" r="1"/>
+</svg>

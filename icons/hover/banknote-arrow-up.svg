@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-banknote-arrow-up a-banknote-arrow-up">
+<style>.a-banknote-arrow-up *{transform-box:view-box}.a-banknote-arrow-up:hover :is(.e2,.e3,.e4){animation:lc-banknote-arrow-up-n 1.6s ease-in-out infinite}@keyframes lc-banknote-arrow-up-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(0px,-3px)}45%{transform:translate(0px,0.8px)}58%{transform:translate(0px,-0.4px)}}@media (prefers-reduced-motion:reduce){.a-banknote-arrow-up *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5"/>
+<path class="e2" pathLength="1" d="M18 12h.01"/>
+<path class="e3" pathLength="1" d="M19 22v-6"/>
+<path class="e4" pathLength="1" d="m22 19-3-3-3 3"/>
+<path class="e5" pathLength="1" d="M6 12h.01"/>
+<circle class="e6" pathLength="1" cx="12" cy="12" r="2"/>
+</svg>

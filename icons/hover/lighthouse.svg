@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lighthouse a-lighthouse">
+<style>.a-lighthouse *{transform-box:view-box}.a-lighthouse:hover>*{stroke-dasharray:1 2;animation:lc-lighthouse-d 2.6s ease-in-out infinite both}.a-lighthouse:hover .e2{animation-delay:0.10s}.a-lighthouse:hover .e3{animation-delay:0.20s}.a-lighthouse:hover .e4{animation-delay:0.30s}.a-lighthouse:hover .e5{animation-delay:0.40s}.a-lighthouse:hover .e6{animation-delay:0.50s}.a-lighthouse:hover .e7{animation-delay:0.60s}.a-lighthouse:hover .e8{animation-delay:0.70s}.a-lighthouse:hover .e9{animation-delay:0.80s}.a-lighthouse:hover .e10{animation-delay:0.90s}.a-lighthouse:hover .e11{animation-delay:1.00s}.a-lighthouse:hover .e12{animation-delay:1.10s}.a-lighthouse:hover .e13{animation-delay:1.20s}.a-lighthouse:hover .e14{animation-delay:1.30s}.a-lighthouse:hover .e15{animation-delay:1.40s}.a-lighthouse:hover .e16{animation-delay:1.50s}.a-lighthouse:hover .e17{animation-delay:1.60s}.a-lighthouse:hover .e18{animation-delay:1.70s}.a-lighthouse:hover .e19{animation-delay:1.80s}.a-lighthouse:hover .e20{animation-delay:1.90s}.a-lighthouse:hover .e21{animation-delay:2.00s}.a-lighthouse:hover .e22{animation-delay:2.10s}.a-lighthouse:hover .e23{animation-delay:2.20s}.a-lighthouse:hover .e24{animation-delay:2.30s}@keyframes lc-lighthouse-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-lighthouse *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 3V2"/>
+<path class="e2" pathLength="1" d="M16.066 16.865 7 22l2-11V6a3 3 0 0 1 6 0v5l2 11"/>
+<path class="e3" pathLength="1" d="m19.792 4.5.866-.5"/>
+<path class="e4" pathLength="1" d="m19.797 13.5.866.5"/>
+<path class="e5" pathLength="1" d="M21 9h1"/>
+<path class="e6" pathLength="1" d="M3 9H2"/>
+<path class="e7" pathLength="1" d="m4.203 13.5-.866.5"/>
+<path class="e8" pathLength="1" d="M4.208 4.5 3.342 4"/>
+<path class="e9" pathLength="1" d="M5.5 22h13"/>
+<path class="e10" pathLength="1" d="m7.932 16.875 7.377-4.178"/>
+<path class="e11" pathLength="1" d="M8 11h8"/>
+<path class="e12" pathLength="1" d="M8 7h8"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-egg-off a-egg-off">
+<style>.a-egg-off *{transform-box:view-box}.a-egg-off:hover :is(.e2,.e3){stroke-dasharray:1 2;animation:lc-egg-off-d 2s ease-out infinite both}.a-egg-off:hover .e3{animation-delay:0.12s}@keyframes lc-egg-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-egg-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m2 2 20 20"/>
+<path class="e2" pathLength="1" d="M20 14.347V14c0-6-4-12-8-12-1.078 0-2.157.436-3.157 1.19"/>
+<path class="e3" pathLength="1" d="M6.206 6.21C4.871 8.4 4 11.2 4 14a8 8 0 0 0 14.568 4.568"/>
+</svg>

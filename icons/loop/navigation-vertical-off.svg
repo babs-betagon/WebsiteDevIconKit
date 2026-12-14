@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-navigation-vertical-off a-navigation-vertical-off">
+<style>.a-navigation-vertical-off *{transform-box:view-box}.a-navigation-vertical-off :is(.e2,.e3){stroke-dasharray:1 2;animation:lc-navigation-vertical-off-d 2s ease-out infinite both}.a-navigation-vertical-off .e3{animation-delay:0.12s}@keyframes lc-navigation-vertical-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-navigation-vertical-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m10.26 4.6.81-1.98a1 1 0 0 1 1.86 0l3.25 7.9"/>
+<path class="e2" pathLength="1" d="m2 2 20 20"/>
+<path class="e3" pathLength="1" d="M20 19.97a1 1 0 0 1-1.43.93l-5.28-2.5a3 3 0 0 0-2.58 0l-5.28 2.5a1 1 0 0 1-1.36-1.28L8.61 8.61"/>
+</svg>

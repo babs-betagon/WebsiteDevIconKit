@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-sync a-cloud-sync">
+<style>.a-cloud-sync *{transform-box:view-box}.a-cloud-sync:hover :is(.e2,.e5){transform-origin:12px 16.5px;animation:lc-cloud-sync-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-cloud-sync-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-cloud-sync *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m17 18-1.535 1.605a5 5 0 0 1-8-1.5"/>
+<path class="e2" pathLength="1" d="M17 22v-4h-4"/>
+<path class="e3" pathLength="1" d="M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607"/>
+<path class="e4" pathLength="1" d="M7 10v4h4"/>
+<path class="e5" pathLength="1" d="m7 14 1.535-1.605a5 5 0 0 1 8 1.5"/>
+</svg>

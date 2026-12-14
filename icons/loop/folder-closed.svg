@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-closed a-folder-closed">
+<style>.a-folder-closed *{transform-box:view-box}.a-folder-closed :is(.e2){transform-origin:12px 10px;animation:lc-folder-closed-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-folder-closed-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-folder-closed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>
+<path class="e2" pathLength="1" d="M2 10h20"/>
+</svg>

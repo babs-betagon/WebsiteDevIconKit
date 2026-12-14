@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pyramid a-pyramid">
+<style>.a-pyramid *{transform-box:view-box}.a-pyramid>*{transform-origin:12px 20px;animation:lc-pyramid-l 2s ease-in-out infinite}@keyframes lc-pyramid-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-pyramid *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2.5 16.88a1 1 0 0 1-.32-1.43l9-13.02a1 1 0 0 1 1.64 0l9 13.01a1 1 0 0 1-.32 1.44l-8.51 4.86a2 2 0 0 1-1.98 0Z"/>
+<path class="e2" pathLength="1" d="M12 2v20"/>
+</svg>

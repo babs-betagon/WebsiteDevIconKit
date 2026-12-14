@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hand-grab a-hand-grab">
+<style>.a-hand-grab *{transform-box:view-box}.a-hand-grab:hover>*{transform-origin:12px 22px;animation:lc-hand-grab-w 1.8s ease-in-out infinite}@keyframes lc-hand-grab-w{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(12deg)}20%,40%{transform:rotate(-7deg)}}@media (prefers-reduced-motion:reduce){.a-hand-grab *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4"/>
+<path class="e2" pathLength="1" d="M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/>
+<path class="e3" pathLength="1" d="M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5"/>
+<path class="e4" pathLength="1" d="M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/>
+<path class="e5" pathLength="1" d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0"/>
+</svg>

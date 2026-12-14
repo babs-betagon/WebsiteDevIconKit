@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-martini a-martini">
+<style>.a-martini *{transform-box:view-box}.a-martini:hover>*{transform-origin:12px 22px;animation:lc-martini-t 2s ease-in-out infinite}@keyframes lc-martini-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-martini *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12 4.207 4.207A.707.707 0 0 1 4.707 3h14.586a.707.707 0 0 1 .5 1.207z"/>
+<path class="e2" pathLength="1" d="M12 12v10"/>
+<path class="e3" pathLength="1" d="M7 22h10"/>
+</svg>

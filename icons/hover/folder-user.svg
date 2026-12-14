@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-user a-folder-user">
+<style>.a-folder-user *{transform-box:view-box}.a-folder-user:hover :is(.e2,.e3){transform-origin:12px 22px;animation:lc-folder-user-m 1s ease-in-out infinite}@keyframes lc-folder-user-m{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-6deg) translateY(-1px)}75%{transform:rotate(6deg) translateY(-1px)}}@media (prefers-reduced-motion:reduce){.a-folder-user *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.255"/>
+<path class="e2" pathLength="1" d="M22 22a4 4 0 0 0-8 0"/>
+<circle class="e3" pathLength="1" cx="18" cy="15" r="3"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-haze a-haze">
+<style>.a-haze *{transform-box:view-box}.a-haze:hover>*{animation:lc-haze-d 3s ease-in-out infinite}@keyframes lc-haze-d{0%,100%{transform:translateX(0)}50%{transform:translateX(1.8px)}}@media (prefers-reduced-motion:reduce){.a-haze *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m5.2 6.2 1.4 1.4"/>
+<path class="e2" pathLength="1" d="M2 13h2"/>
+<path class="e3" pathLength="1" d="M20 13h2"/>
+<path class="e4" pathLength="1" d="m17.4 7.6 1.4-1.4"/>
+<path class="e5" pathLength="1" d="M22 17H2"/>
+<path class="e6" pathLength="1" d="M22 21H2"/>
+<path class="e7" pathLength="1" d="M16 13a4 4 0 0 0-8 0"/>
+<path class="e8" pathLength="1" d="M12 5V2.5"/>
+</svg>

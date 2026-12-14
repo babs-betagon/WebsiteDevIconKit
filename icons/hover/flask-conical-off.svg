@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flask-conical-off a-flask-conical-off">
+<style>.a-flask-conical-off *{transform-box:view-box}.a-flask-conical-off:hover :is(.e1,.e2,.e3,.e4,.e5){stroke-dasharray:1 2;animation:lc-flask-conical-off-d 2s ease-out infinite both}.a-flask-conical-off:hover .e2{animation-delay:0.12s}.a-flask-conical-off:hover .e3{animation-delay:0.24s}.a-flask-conical-off:hover .e4{animation-delay:0.36s}.a-flask-conical-off:hover .e5{animation-delay:0.48s}@keyframes lc-flask-conical-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-flask-conical-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2v2.343"/>
+<path class="e2" pathLength="1" d="M14 2v6.343"/>
+<path class="e3" pathLength="1" d="m2 2 20 20"/>
+<path class="e4" pathLength="1" d="M20 20a2 2 0 0 1-2 2H6a2 2 0 0 1-1.755-2.96l5.227-9.563"/>
+<path class="e5" pathLength="1" d="M6.453 15H15"/>
+<path class="e6" pathLength="1" d="M8.5 2h7"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-life-buoy a-life-buoy">
+<style>.a-life-buoy *{transform-box:view-box}.a-life-buoy>*{transform-origin:12px 12px;animation:lc-life-buoy-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-life-buoy-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-life-buoy *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<path class="e2" pathLength="1" d="m4.93 4.93 4.24 4.24"/>
+<path class="e3" pathLength="1" d="m14.83 9.17 4.24-4.24"/>
+<path class="e4" pathLength="1" d="m14.83 14.83 4.24 4.24"/>
+<path class="e5" pathLength="1" d="m9.17 14.83-4.24 4.24"/>
+<circle class="e6" pathLength="1" cx="12" cy="12" r="4"/>
+</svg>

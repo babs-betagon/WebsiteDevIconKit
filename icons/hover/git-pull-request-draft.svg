@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-pull-request-draft a-git-pull-request-draft">
+<style>.a-git-pull-request-draft *{transform-box:view-box}.a-git-pull-request-draft:hover :is(.e4){transform-origin:18px 10.5px;animation:lc-git-pull-request-draft-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-git-pull-request-draft-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-git-pull-request-draft *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="18" cy="18" r="3"/>
+<circle class="e2" pathLength="1" cx="6" cy="6" r="3"/>
+<path class="e3" pathLength="1" d="M18 6V5"/>
+<path class="e4" pathLength="1" d="M18 11v-1"/>
+<line class="e5" pathLength="1" x1="6" x2="6" y1="9" y2="21"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package a-package">
+<style>.a-package *{transform-box:view-box}.a-package:hover>*{transform-origin:12px 22px;animation:lc-package-p 2s ease-in infinite both}@keyframes lc-package-p{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-package *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/>
+<path class="e2" pathLength="1" d="M12 22V12"/>
+<polyline class="e3" pathLength="1" points="3.29 7 12 12 20.71 7"/>
+<path class="e4" pathLength="1" d="m7.5 4.27 9 5.15"/>
+</svg>

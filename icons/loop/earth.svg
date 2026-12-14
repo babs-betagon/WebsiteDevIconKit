@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-earth a-earth">
+<style>.a-earth *{transform-box:view-box}.a-earth>*{transform-origin:12px 12px;animation:lc-earth-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-earth-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-earth *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/>
+<path class="e2" pathLength="1" d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/>
+<path class="e3" pathLength="1" d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/>
+<circle class="e4" pathLength="1" cx="12" cy="12" r="10"/>
+</svg>

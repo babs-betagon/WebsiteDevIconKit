@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graph-path a-graph-path">
+<style>.a-graph-path *{transform-box:view-box}.a-graph-path>*{stroke-dasharray:1 2;animation:lc-graph-path-d 2.6s ease-in-out infinite both}.a-graph-path .e2{animation-delay:0.10s}.a-graph-path .e3{animation-delay:0.20s}.a-graph-path .e4{animation-delay:0.30s}.a-graph-path .e5{animation-delay:0.40s}.a-graph-path .e6{animation-delay:0.50s}.a-graph-path .e7{animation-delay:0.60s}.a-graph-path .e8{animation-delay:0.70s}.a-graph-path .e9{animation-delay:0.80s}.a-graph-path .e10{animation-delay:0.90s}.a-graph-path .e11{animation-delay:1.00s}.a-graph-path .e12{animation-delay:1.10s}.a-graph-path .e13{animation-delay:1.20s}.a-graph-path .e14{animation-delay:1.30s}.a-graph-path .e15{animation-delay:1.40s}.a-graph-path .e16{animation-delay:1.50s}.a-graph-path .e17{animation-delay:1.60s}.a-graph-path .e18{animation-delay:1.70s}.a-graph-path .e19{animation-delay:1.80s}.a-graph-path .e20{animation-delay:1.90s}.a-graph-path .e21{animation-delay:2.00s}.a-graph-path .e22{animation-delay:2.10s}.a-graph-path .e23{animation-delay:2.20s}.a-graph-path .e24{animation-delay:2.30s}@keyframes lc-graph-path-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-graph-path *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m10.628 11.163 3.744 2.674"/>
+<path class="e2" pathLength="1" d="m16.895 13.21 2.21-4.42"/>
+<path class="e3" pathLength="1" d="m5.163 15.372 2.674-3.744"/>
+<circle class="e4" pathLength="1" cx="16" cy="15" r="2"/>
+<circle class="e5" pathLength="1" cx="20" cy="7" r="2"/>
+<circle class="e6" pathLength="1" cx="4" cy="17" r="2"/>
+<circle class="e7" pathLength="1" cx="9" cy="10" r="2"/>
+</svg>

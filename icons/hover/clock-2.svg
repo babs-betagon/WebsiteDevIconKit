@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-2 a-clock-2">
+<style>.a-clock-2 *{transform-box:view-box}.a-clock-2:hover>*{transform-origin:12px 12px;animation:lc-clock-2-k 2.4s steps(12) infinite}@keyframes lc-clock-2-k{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-clock-2 *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<path class="e2" pathLength="1" d="M12 6v6l4-2"/>
+</svg>

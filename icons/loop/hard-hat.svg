@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hard-hat a-hard-hat">
+<style>.a-hard-hat *{transform-box:view-box}.a-hard-hat>*{transform-origin:12px 20px;animation:lc-hard-hat-l 2s ease-in-out infinite}@keyframes lc-hard-hat-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-hard-hat *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/>
+<path class="e2" pathLength="1" d="M14 6a6 6 0 0 1 6 6v3"/>
+<path class="e3" pathLength="1" d="M4 15v-3a6 6 0 0 1 6-6"/>
+<rect class="e4" pathLength="1" x="2" y="15" width="20" height="4" rx="1"/>
+</svg>

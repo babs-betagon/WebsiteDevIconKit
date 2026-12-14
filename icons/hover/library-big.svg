@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-library-big a-library-big">
+<style>.a-library-big *{transform-box:view-box}.a-library-big:hover>*{transform-origin:12px 20px;animation:lc-library-big-l 2s ease-in-out infinite}@keyframes lc-library-big-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-library-big *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="8" height="18" x="3" y="3" rx="1"/>
+<path class="e2" pathLength="1" d="M7 3v18"/>
+<path class="e3" pathLength="1" d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z"/>
+</svg>

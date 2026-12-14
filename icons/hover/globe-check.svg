@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-check a-globe-check">
+<style>.a-globe-check *{transform-box:view-box}.a-globe-check:hover :is(.e2){stroke-dasharray:1 2;animation:lc-globe-check-d 2s ease-out infinite both}@keyframes lc-globe-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-globe-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m15 6 2 2 4-4"/>
+<path class="e2" pathLength="1" d="M2 12h20A10 10 0 1 1 12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 4-10"/>
+</svg>

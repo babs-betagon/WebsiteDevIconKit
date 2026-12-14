@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-test-tube a-test-tube">
+<style>.a-test-tube *{transform-box:view-box}.a-test-tube:hover>*{transform-origin:12px 22px;animation:lc-test-tube-t 2s ease-in-out infinite}@keyframes lc-test-tube-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-test-tube *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2"/>
+<path class="e2" pathLength="1" d="M8.5 2h7"/>
+<path class="e3" pathLength="1" d="M14.5 16h-5"/>
+</svg>

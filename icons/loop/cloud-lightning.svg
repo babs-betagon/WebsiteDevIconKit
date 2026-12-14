@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-lightning a-cloud-lightning">
+<style>.a-cloud-lightning *{transform-box:view-box}.a-cloud-lightning .e2{animation:lc-cloud-lightning-z 1.8s linear infinite}.a-cloud-lightning .e1{animation:lc-cloud-lightning-r 1.8s linear infinite}@keyframes lc-cloud-lightning-z{0%,100%{opacity:1}6%{opacity:.1}12%{opacity:1}18%{opacity:.2}24%{opacity:1}}@keyframes lc-cloud-lightning-r{0%,30%,100%{transform:translate(0,0)}6%,18%{transform:translate(-.4px,0)}12%,24%{transform:translate(.4px,0)}}@media (prefers-reduced-motion:reduce){.a-cloud-lightning *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973"/>
+<path class="e2" pathLength="1" d="m13 12-3 5h4l-3 5"/>
+</svg>

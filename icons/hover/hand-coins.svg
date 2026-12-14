@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hand-coins a-hand-coins">
+<style>.a-hand-coins *{transform-box:view-box}.a-hand-coins:hover>*{transform-origin:12px 22px;animation:lc-hand-coins-w 1.8s ease-in-out infinite}@keyframes lc-hand-coins-w{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(12deg)}20%,40%{transform:rotate(-7deg)}}@media (prefers-reduced-motion:reduce){.a-hand-coins *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/>
+<path class="e2" pathLength="1" d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/>
+<path class="e3" pathLength="1" d="m2 16 6 6"/>
+<circle class="e4" pathLength="1" cx="16" cy="9" r="2.9"/>
+<circle class="e5" pathLength="1" cx="6" cy="5" r="3"/>
+</svg>

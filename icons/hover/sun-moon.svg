@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-moon a-sun-moon">
+<style>.a-sun-moon *{transform-box:view-box}.a-sun-moon:hover :is(.e3){transform-origin:14px 10px;animation:lc-sun-moon-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-sun-moon-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-sun-moon *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v2"/>
+<path class="e2" pathLength="1" d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"/>
+<path class="e3" pathLength="1" d="M16 12a4 4 0 0 0-4-4"/>
+<path class="e4" pathLength="1" d="m19 5-1.256 1.256"/>
+<path class="e5" pathLength="1" d="M20 12h2"/>
+</svg>

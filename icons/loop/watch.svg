@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-watch a-watch">
+<style>.a-watch *{transform-box:view-box}.a-watch>*{transform-origin:12px 12px;animation:lc-watch-r 1.6s ease-in-out infinite}@keyframes lc-watch-r{0%,35%,100%{transform:rotate(0)}5%,15%{transform:rotate(-12deg)}10%,20%{transform:rotate(12deg)}25%{transform:rotate(-8deg)}30%{transform:rotate(6deg)}}@media (prefers-reduced-motion:reduce){.a-watch *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 10v2.2l1.6 1"/>
+<path class="e2" pathLength="1" d="m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05"/>
+<path class="e3" pathLength="1" d="m7.88 16.36.8 4a2 2 0 0 0 2 1.61h2.72a2 2 0 0 0 2-1.61l.81-4.05"/>
+<circle class="e4" pathLength="1" cx="12" cy="12" r="6"/>
+</svg>

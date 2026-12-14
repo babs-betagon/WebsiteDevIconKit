@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image-sparkles a-image-sparkles">
+<style>.a-image-sparkles *{transform-box:view-box}.a-image-sparkles :is(.e1,.e2,.e3,.e4,.e5,.e6){transform-origin:12.5px 11.5px;animation:lc-image-sparkles-k 2s ease-in-out infinite}@keyframes lc-image-sparkles-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-image-sparkles *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13 3h2"/>
+<path class="e2" pathLength="1" d="M14 2v2"/>
+<path class="e3" pathLength="1" d="M18 6h4"/>
+<path class="e4" pathLength="1" d="M20 4v4"/>
+<path class="e5" pathLength="1" d="M21 11.873V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+<path class="e6" pathLength="1" d="m6 21 9.086-9.086a2 2 0 0 1 2.828 0L21 15"/>
+<circle class="e7" pathLength="1" cx="9" cy="9" r="2"/>
+</svg>

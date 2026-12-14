@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-alarm-clock-check a-alarm-clock-check">
+<style>.a-alarm-clock-check *{transform-box:view-box}.a-alarm-clock-check:hover :is(.e6){stroke-dasharray:1 2;animation:lc-alarm-clock-check-d 2s ease-out infinite both}@keyframes lc-alarm-clock-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-alarm-clock-check *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="13" r="8"/>
+<path class="e2" pathLength="1" d="M5 3 2 6"/>
+<path class="e3" pathLength="1" d="m22 6-3-3"/>
+<path class="e4" pathLength="1" d="M6.38 18.7 4 21"/>
+<path class="e5" pathLength="1" d="M17.64 18.67 20 21"/>
+<path class="e6" pathLength="1" d="m9 13 2 2 4-4"/>
+</svg>

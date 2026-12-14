@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-audio-lines-off a-audio-lines-off">
+<style>.a-audio-lines-off *{transform-box:view-box}.a-audio-lines-off :is(.e1,.e2,.e3,.e4,.e5,.e7){stroke-dasharray:1 2;animation:lc-audio-lines-off-d 2s ease-out infinite both}.a-audio-lines-off .e2{animation-delay:0.12s}.a-audio-lines-off .e3{animation-delay:0.24s}.a-audio-lines-off .e4{animation-delay:0.36s}.a-audio-lines-off .e5{animation-delay:0.48s}.a-audio-lines-off .e7{animation-delay:0.60s}@keyframes lc-audio-lines-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-audio-lines-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 10v11"/>
+<path class="e2" pathLength="1" d="M10 3v1.35"/>
+<path class="e3" pathLength="1" d="M14 14v1"/>
+<path class="e4" pathLength="1" d="M14 8v.35"/>
+<path class="e5" pathLength="1" d="M18 5v7.35"/>
+<path class="e6" pathLength="1" d="M2 10v3"/>
+<path class="e7" pathLength="1" d="m2 2 20 20"/>
+<path class="e8" pathLength="1" d="M22 10v3"/>
+<path class="e9" pathLength="1" d="M6 6v11"/>
+</svg>

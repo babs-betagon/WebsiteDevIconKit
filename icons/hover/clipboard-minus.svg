@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-minus a-clipboard-minus">
+<style>.a-clipboard-minus *{transform-box:view-box}.a-clipboard-minus:hover :is(.e3){transform-origin:12px 14px;animation:lc-clipboard-minus-p 1.6s ease-in-out infinite}@keyframes lc-clipboard-minus-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-clipboard-minus *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+<path class="e2" pathLength="1" d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+<path class="e3" pathLength="1" d="M9 14h6"/>
+</svg>

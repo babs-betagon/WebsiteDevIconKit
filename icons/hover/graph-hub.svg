@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graph-hub a-graph-hub">
+<style>.a-graph-hub *{transform-box:view-box}.a-graph-hub:hover>*{stroke-dasharray:1 2;animation:lc-graph-hub-d 2.6s ease-in-out infinite both}.a-graph-hub:hover .e2{animation-delay:0.10s}.a-graph-hub:hover .e3{animation-delay:0.20s}.a-graph-hub:hover .e4{animation-delay:0.30s}.a-graph-hub:hover .e5{animation-delay:0.40s}.a-graph-hub:hover .e6{animation-delay:0.50s}.a-graph-hub:hover .e7{animation-delay:0.60s}.a-graph-hub:hover .e8{animation-delay:0.70s}.a-graph-hub:hover .e9{animation-delay:0.80s}.a-graph-hub:hover .e10{animation-delay:0.90s}.a-graph-hub:hover .e11{animation-delay:1.00s}.a-graph-hub:hover .e12{animation-delay:1.10s}.a-graph-hub:hover .e13{animation-delay:1.20s}.a-graph-hub:hover .e14{animation-delay:1.30s}.a-graph-hub:hover .e15{animation-delay:1.40s}.a-graph-hub:hover .e16{animation-delay:1.50s}.a-graph-hub:hover .e17{animation-delay:1.60s}.a-graph-hub:hover .e18{animation-delay:1.70s}.a-graph-hub:hover .e19{animation-delay:1.80s}.a-graph-hub:hover .e20{animation-delay:1.90s}.a-graph-hub:hover .e21{animation-delay:2.00s}.a-graph-hub:hover .e22{animation-delay:2.10s}.a-graph-hub:hover .e23{animation-delay:2.20s}.a-graph-hub:hover .e24{animation-delay:2.30s}@keyframes lc-graph-hub-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-graph-hub *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="7" r="4"/>
+<circle class="e2" pathLength="1" cx="4" cy="19" r="2"/>
+<circle class="e3" pathLength="1" cx="12" cy="19" r="2"/>
+<circle class="e4" pathLength="1" cx="20" cy="19" r="2"/>
+<path class="e5" pathLength="1" d="M8 7a4 4 0 0 0-4 4v6"/>
+<path class="e6" pathLength="1" d="M12 11v6"/>
+<path class="e7" pathLength="1" d="M16 7a4 4 0 0 1 4 4v6"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image-off a-image-off">
+<style>.a-image-off *{transform-box:view-box}.a-image-off :is(.e4,.e5,.e6){stroke-dasharray:1 2;animation:lc-image-off-d 2s ease-out infinite both}.a-image-off .e5{animation-delay:0.12s}.a-image-off .e6{animation-delay:0.24s}@keyframes lc-image-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-image-off *{animation:none!important}}</style>
+<line class="e1" pathLength="1" x1="2" x2="22" y1="2" y2="22"/>
+<path class="e2" pathLength="1" d="M10.41 10.41a2 2 0 1 1-2.83-2.83"/>
+<line class="e3" pathLength="1" x1="13.5" x2="6" y1="13.5" y2="21"/>
+<line class="e4" pathLength="1" x1="18" x2="21" y1="12" y2="15"/>
+<path class="e5" pathLength="1" d="M3.59 3.59A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59"/>
+<path class="e6" pathLength="1" d="M21 15V5a2 2 0 0 0-2-2H9"/>
+</svg>

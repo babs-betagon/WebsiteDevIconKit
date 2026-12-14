@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-check a-mail-check">
+<style>.a-mail-check *{transform-box:view-box}.a-mail-check :is(.e3){stroke-dasharray:1 2;animation:lc-mail-check-d 2s ease-out infinite both}@keyframes lc-mail-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-mail-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"/>
+<path class="e2" pathLength="1" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+<path class="e3" pathLength="1" d="m16 19 2 2 4-4"/>
+</svg>

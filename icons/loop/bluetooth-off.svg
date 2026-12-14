@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bluetooth-off a-bluetooth-off">
+<style>.a-bluetooth-off *{transform-box:view-box}.a-bluetooth-off :is(.e2,.e3){stroke-dasharray:1 2;animation:lc-bluetooth-off-d 2s ease-out infinite both}.a-bluetooth-off .e3{animation-delay:0.12s}@keyframes lc-bluetooth-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-bluetooth-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m17 17-5 5V12l-5 5"/>
+<path class="e2" pathLength="1" d="m2 2 20 20"/>
+<path class="e3" pathLength="1" d="M14.5 9.5 17 7l-5-5v4.5"/>
+</svg>

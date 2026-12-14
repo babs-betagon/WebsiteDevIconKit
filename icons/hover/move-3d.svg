@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-3d a-move-3d">
+<style>.a-move-3d *{transform-box:view-box}.a-move-3d:hover>*{transform-origin:12px 12px;animation:lc-move-3d-p 1.6s ease-in-out infinite}@keyframes lc-move-3d-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-move-3d *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M5 3v16h16"/>
+<path class="e2" pathLength="1" d="m5 19 6-6"/>
+<path class="e3" pathLength="1" d="m2 6 3-3 3 3"/>
+<path class="e4" pathLength="1" d="m18 16 3 3-3 3"/>
+</svg>

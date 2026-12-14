@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-door-open a-door-open">
+<style>.a-door-open *{transform-box:view-box}.a-door-open:hover .e4{transform-origin:10px 12px;animation:lc-door-open-d 2.4s ease-in-out infinite}@keyframes lc-door-open-d{0%,15%,85%,100%{transform:scaleX(1)}40%,60%{transform:scaleX(-.35)}}@media (prefers-reduced-motion:reduce){.a-door-open *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 21H2"/>
+<path class="e2" pathLength="1" d="M10 3H7a2 2 0 0 0-2 2v16"/>
+<path class="e3" pathLength="1" d="M14 12h.01"/>
+<path class="e4" pathLength="1" d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z"/>
+<path class="e5" pathLength="1" d="M22 21h-3"/>
+</svg>

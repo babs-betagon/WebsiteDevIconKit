@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ambulance a-ambulance">
+<style>.a-ambulance *{transform-box:view-box}.a-ambulance>*{animation:lc-ambulance-c 2.6s ease-in-out infinite}@keyframes lc-ambulance-c{0%,10%{transform:translateX(0);opacity:1}45%{transform:translateX(16px);opacity:0}46%{transform:translateX(-16px);opacity:0}80%,100%{transform:translateX(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-ambulance *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 10H6"/>
+<path class="e2" pathLength="1" d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+<path class="e3" pathLength="1" d="M19 18h2a1 1 0 0 0 1-1v-3.28a1 1 0 0 0-.684-.948l-1.923-.641a1 1 0 0 1-.578-.502l-1.539-3.076A1 1 0 0 0 16.382 8H14"/>
+<path class="e4" pathLength="1" d="M8 8v4"/>
+<path class="e5" pathLength="1" d="M9 18h6"/>
+<circle class="e6" pathLength="1" cx="17" cy="18" r="2"/>
+<circle class="e7" pathLength="1" cx="7" cy="18" r="2"/>
+</svg>

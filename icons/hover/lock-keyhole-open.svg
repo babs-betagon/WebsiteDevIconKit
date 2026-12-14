@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock-keyhole-open a-lock-keyhole-open">
+<style>.a-lock-keyhole-open *{transform-box:view-box}.a-lock-keyhole-open:hover :is(.e2,.e3){transform-origin:12px 12px;animation:lc-lock-keyhole-open-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-lock-keyhole-open:hover .e3{animation-delay:0.10s}@keyframes lc-lock-keyhole-open-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-lock-keyhole-open *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="16" r="1"/>
+<rect class="e2" pathLength="1" width="18" height="12" x="3" y="10" rx="2"/>
+<path class="e3" pathLength="1" d="M7 10V7a5 5 0 0 1 9.33-2.5"/>
+</svg>

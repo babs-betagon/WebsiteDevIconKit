@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-arrow-up a-clock-arrow-up">
+<style>.a-clock-arrow-up *{transform-box:view-box}.a-clock-arrow-up>*{animation:lc-clock-arrow-up-n 1.6s ease-in-out infinite}@keyframes lc-clock-arrow-up-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(0px,-3px)}45%{transform:translate(0px,0.8px)}58%{transform:translate(0px,-0.4px)}}@media (prefers-reduced-motion:reduce){.a-clock-arrow-up *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 6v6l2.229 1.114"/>
+<path class="e2" pathLength="1" d="M18 15v6"/>
+<path class="e3" pathLength="1" d="m21 18-3-3-3 3"/>
+<path class="e4" pathLength="1" d="M21.92 13.265a10 10 0 1 0-8.073 8.565"/>
+</svg>

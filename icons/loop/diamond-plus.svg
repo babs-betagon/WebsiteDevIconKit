@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-diamond-plus a-diamond-plus">
+<style>.a-diamond-plus *{transform-box:view-box}.a-diamond-plus :is(.e3){transform-origin:12px 12px;animation:lc-diamond-plus-t 1.8s cubic-bezier(.6,0,.3,1.3) infinite}@keyframes lc-diamond-plus-t{0%{transform:rotate(0) scale(1)}40%{transform:rotate(90deg) scale(1.15)}60%,100%{transform:rotate(90deg) scale(1)}}@media (prefers-reduced-motion:reduce){.a-diamond-plus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 8v8"/>
+<path class="e2" pathLength="1" d="M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41L13.7 2.71a2.41 2.41 0 0 0-3.41 0z"/>
+<path class="e3" pathLength="1" d="M8 12h8"/>
+</svg>

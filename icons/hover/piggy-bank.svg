@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-piggy-bank a-piggy-bank">
+<style>.a-piggy-bank *{transform-box:view-box}.a-piggy-bank:hover>*{animation:lc-piggy-bank-h 1.6s ease-in-out infinite}@keyframes lc-piggy-bank-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-piggy-bank *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z"/>
+<path class="e2" pathLength="1" d="M16 10h.01"/>
+<path class="e3" pathLength="1" d="M2 8v1a2 2 0 0 0 2 2h1"/>
+</svg>

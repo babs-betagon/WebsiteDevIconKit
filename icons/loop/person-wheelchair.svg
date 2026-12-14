@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-wheelchair a-person-wheelchair">
+<style>.a-person-wheelchair *{transform-box:view-box}.a-person-wheelchair>*{animation:lc-person-wheelchair-h 1.6s ease-in-out infinite}@keyframes lc-person-wheelchair-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-person-wheelchair *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M5 13a5 5 0 0 0 8 6"/>
+<path class="e2" pathLength="1" d="M9 11h4"/>
+<path class="e3" pathLength="1" d="M9 8v6a1 1 0 0 0 1 1h5.256a1 1 0 0 1 .958.713l1.072 3.574a1 1 0 0 0 .958.713H19"/>
+<circle class="e4" pathLength="1" cx="9" cy="4" r="1" fill="currentColor"/>
+</svg>

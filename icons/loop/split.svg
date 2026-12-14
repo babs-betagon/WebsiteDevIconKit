@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-split a-split">
+<style>.a-split *{transform-box:view-box}.a-split>*{transform-origin:12px 12px;animation:lc-split-p 1.6s ease-in-out infinite}@keyframes lc-split-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-split *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 3h5v5"/>
+<path class="e2" pathLength="1" d="M8 3H3v5"/>
+<path class="e3" pathLength="1" d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3"/>
+<path class="e4" pathLength="1" d="m15 9 6-6"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-iteration-cw a-iteration-cw">
+<style>.a-iteration-cw *{transform-box:view-box}.a-iteration-cw:hover>*{transform-origin:12px 12px;animation:lc-iteration-cw-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-iteration-cw-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-iteration-cw *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 10a8 8 0 1 1 8 8H4"/>
+<path class="e2" pathLength="1" d="m8 22-4-4 4-4"/>
+</svg>

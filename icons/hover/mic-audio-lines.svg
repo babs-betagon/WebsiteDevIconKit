@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mic-audio-lines a-mic-audio-lines">
+<style>.a-mic-audio-lines *{transform-box:view-box}.a-mic-audio-lines:hover :is(.e4,.e6,.e8,.e9){stroke-dasharray:1 2;animation:lc-mic-audio-lines-d 2s ease-out infinite both}.a-mic-audio-lines:hover .e6{animation-delay:0.12s}.a-mic-audio-lines:hover .e8{animation-delay:0.24s}.a-mic-audio-lines:hover .e9{animation-delay:0.36s}@keyframes lc-mic-audio-lines-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-mic-audio-lines *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 3v2.341"/>
+<path class="e2" pathLength="1" d="M12 17v4"/>
+<path class="e3" pathLength="1" d="M14 5v.341"/>
+<path class="e4" pathLength="1" d="M18 5v13"/>
+<path class="e5" pathLength="1" d="M2 10v3"/>
+<path class="e6" pathLength="1" d="M22 10v3"/>
+<path class="e7" pathLength="1" d="M6 6v11"/>
+<path class="e8" pathLength="1" d="M9 21h6"/>
+<rect class="e9" pathLength="1" width="4" height="8" x="10" y="9" rx="2"/>
+</svg>

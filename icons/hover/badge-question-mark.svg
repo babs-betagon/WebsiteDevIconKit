@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-question-mark a-badge-question-mark">
+<style>.a-badge-question-mark *{transform-box:view-box}.a-badge-question-mark:hover :is(.e2,.e3){transform-origin:12px 12px;animation:lc-badge-question-mark-w 1.8s ease-in-out infinite}@keyframes lc-badge-question-mark-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-badge-question-mark *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/>
+<path class="e2" pathLength="1" d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/>
+<path class="e3" pathLength="1" d="M12 17h.01"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mailbox a-mailbox">
+<style>.a-mailbox *{transform-box:view-box}.a-mailbox:hover>*{transform-origin:12px 22px;animation:lc-mailbox-b 2s ease-in infinite both}@keyframes lc-mailbox-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-mailbox *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4z"/>
+<polyline class="e2" pathLength="1" points="15,9 18,9 18,11"/>
+<path class="e3" pathLength="1" d="M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2"/>
+<line class="e4" pathLength="1" x1="6" x2="7" y1="10" y2="10"/>
+</svg>

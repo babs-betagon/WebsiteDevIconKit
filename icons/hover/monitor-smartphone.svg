@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor-smartphone a-monitor-smartphone">
+<style>.a-monitor-smartphone *{transform-box:view-box}.a-monitor-smartphone:hover>*{transform-origin:12px 20px;animation:lc-monitor-smartphone-l 2s ease-in-out infinite}@keyframes lc-monitor-smartphone-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-monitor-smartphone *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 14v4"/>
+<path class="e2" pathLength="1" d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7"/>
+<path class="e3" pathLength="1" d="M7 18h4"/>
+<rect class="e4" pathLength="1" x="15" y="9" width="7" height="12" rx="2"/>
+</svg>

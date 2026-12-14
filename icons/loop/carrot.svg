@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-carrot a-carrot">
+<style>.a-carrot *{transform-box:view-box}.a-carrot>*{transform-origin:12px 22px;animation:lc-carrot-s 2.8s ease-in-out infinite}@keyframes lc-carrot-s{0%,100%{transform:rotate(0)}30%{transform:rotate(-5deg)}70%{transform:rotate(4deg)}}@media (prefers-reduced-motion:reduce){.a-carrot *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 16a1 1 0 0 0-7-7q-4 4-5.987 12.385a.5.5 0 0 0 .602.602Q11 20 15 16l-3-3"/>
+<path class="e2" pathLength="1" d="M15 9q4 4 7 0-3-4-7 0 4-4 0-7-4 3 0 7"/>
+<path class="e3" pathLength="1" d="m8 15-2.58-2.58"/>
+</svg>

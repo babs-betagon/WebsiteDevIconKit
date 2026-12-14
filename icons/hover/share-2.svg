@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2 a-share-2">
+<style>.a-share-2 *{transform-box:view-box}.a-share-2:hover .e2{transform-origin:6px 12px;animation:lc-share-2-s 2.2s ease-out infinite both}.a-share-2:hover :is(.e4,.e5){stroke-dasharray:1 2;animation:lc-share-2-l 2.2s ease-out infinite both}.a-share-2:hover .e1{transform-origin:18px 5px;animation:lc-share-2-p 2.2s ease-out infinite both}.a-share-2:hover .e3{transform-origin:18px 19px;animation:lc-share-2-p 2.2s ease-out infinite both}@keyframes lc-share-2-s{0%,30%,100%{transform:scale(1)}15%{transform:scale(1.25)}}@keyframes lc-share-2-l{0%,18%{stroke-dashoffset:1.02}42%,100%{stroke-dashoffset:0}}@keyframes lc-share-2-p{0%,40%{transform:scale(0)}52%{transform:scale(1.25)}62%,100%{transform:scale(1)}}@media (prefers-reduced-motion:reduce){.a-share-2 *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="18" cy="5" r="3"/>
+<circle class="e2" pathLength="1" cx="6" cy="12" r="3"/>
+<circle class="e3" pathLength="1" cx="18" cy="19" r="3"/>
+<line class="e4" pathLength="1" x1="8.59" x2="15.42" y1="13.51" y2="17.49"/>
+<line class="e5" pathLength="1" x1="15.41" x2="8.59" y1="6.51" y2="10.49"/>
+</svg>

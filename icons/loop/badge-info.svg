@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-info a-badge-info">
+<style>.a-badge-info *{transform-box:view-box}.a-badge-info :is(.e2){transform-origin:12px 14px;animation:lc-badge-info-w 1.8s ease-in-out infinite}@keyframes lc-badge-info-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-badge-info *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/>
+<line class="e2" pathLength="1" x1="12" x2="12" y1="16" y2="12"/>
+<line class="e3" pathLength="1" x1="12" x2="12.01" y1="8" y2="8"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brackets a-brackets">
+<style>.a-brackets *{transform-box:view-box}.a-brackets:hover>*{transform-origin:12px 12px;animation:lc-brackets-p 1.6s ease-in-out infinite}@keyframes lc-brackets-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-brackets *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 3h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-3"/>
+<path class="e2" pathLength="1" d="M8 21H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h3"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wind a-wind">
+<style>.a-wind *{transform-box:view-box}.a-wind:hover>*{stroke-dasharray:1 2;animation:lc-wind-g 2.4s ease-in-out infinite}.a-wind:hover .e2{animation-delay:.15s}.a-wind:hover .e3{animation-delay:.3s}@keyframes lc-wind-g{0%{stroke-dashoffset:0}40%{stroke-dashoffset:-1.02}41%{stroke-dashoffset:1.02}80%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-wind *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12.8 19.6A2 2 0 1 0 14 16H2"/>
+<path class="e2" pathLength="1" d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/>
+<path class="e3" pathLength="1" d="M9.8 4.4A2 2 0 1 1 11 8H2"/>
+</svg>

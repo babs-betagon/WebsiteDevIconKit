@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-boxes a-boxes">
+<style>.a-boxes *{transform-box:view-box}.a-boxes:hover>*{transform-origin:12px 22px;animation:lc-boxes-b 2s ease-in infinite both}@keyframes lc-boxes-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-boxes *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z"/>
+<path class="e2" pathLength="1" d="m7 16.5-4.74-2.85"/>
+<path class="e3" pathLength="1" d="m7 16.5 5-3"/>
+<path class="e4" pathLength="1" d="M7 16.5v5.17"/>
+<path class="e5" pathLength="1" d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z"/>
+<path class="e6" pathLength="1" d="m17 16.5-5-3"/>
+<path class="e7" pathLength="1" d="m17 16.5 4.74-2.85"/>
+<path class="e8" pathLength="1" d="M17 16.5v5.17"/>
+<path class="e9" pathLength="1" d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z"/>
+<path class="e10" pathLength="1" d="M12 8 7.26 5.15"/>
+<path class="e11" pathLength="1" d="m12 8 4.74-2.85"/>
+<path class="e12" pathLength="1" d="M12 13.5V8"/>
+</svg>

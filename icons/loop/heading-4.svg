@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heading-4 a-heading-4">
+<style>.a-heading-4 *{transform-box:view-box}.a-heading-4>*{stroke-dasharray:1 2;animation:lc-heading-4-d 2.4s ease-in-out infinite both}.a-heading-4 .e2{animation-delay:0.15s}.a-heading-4 .e3{animation-delay:0.30s}.a-heading-4 .e4{animation-delay:0.45s}.a-heading-4 .e5{animation-delay:0.60s}.a-heading-4 .e6{animation-delay:0.75s}.a-heading-4 .e7{animation-delay:0.90s}.a-heading-4 .e8{animation-delay:1.05s}.a-heading-4 .e9{animation-delay:1.20s}.a-heading-4 .e10{animation-delay:1.35s}.a-heading-4 .e11{animation-delay:1.50s}.a-heading-4 .e12{animation-delay:1.65s}.a-heading-4 .e13{animation-delay:1.80s}.a-heading-4 .e14{animation-delay:1.95s}.a-heading-4 .e15{animation-delay:2.10s}.a-heading-4 .e16{animation-delay:2.25s}.a-heading-4 .e17{animation-delay:2.40s}.a-heading-4 .e18{animation-delay:2.55s}.a-heading-4 .e19{animation-delay:2.70s}.a-heading-4 .e20{animation-delay:2.85s}.a-heading-4 .e21{animation-delay:3.00s}.a-heading-4 .e22{animation-delay:3.15s}.a-heading-4 .e23{animation-delay:3.30s}.a-heading-4 .e24{animation-delay:3.45s}@keyframes lc-heading-4-d{0%{stroke-dashoffset:1.02}45%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-heading-4 *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 18V6"/>
+<path class="e2" pathLength="1" d="M17 10v3a1 1 0 0 0 1 1h3"/>
+<path class="e3" pathLength="1" d="M21 10v8"/>
+<path class="e4" pathLength="1" d="M4 12h8"/>
+<path class="e5" pathLength="1" d="M4 18V6"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shrimp a-shrimp">
+<style>.a-shrimp *{transform-box:view-box}.a-shrimp:hover>*{animation:lc-shrimp-h 1.6s ease-in-out infinite}@keyframes lc-shrimp-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-shrimp *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2a3.28 3.28 0 0 0 3.227 1.798l6.17-.561A1 1 0 1 1 19.614 8H8.5a6.44 6.44 0 0 0-5.63 9.75A6.5 6.5 0 0 0 8.5 21c1.38 0 2-.5 2.5-1"/>
+<path class="e2" pathLength="1" d="M10 8a8.5 8.5 0 0 0 0 8"/>
+<path class="e3" pathLength="1" d="M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 0 1 0-5H12a7 7 0 0 0 7-7V8"/>
+<path class="e4" pathLength="1" d="M13 12h.01"/>
+<path class="e5" pathLength="1" d="M8 16c-2 0-4.5-4-4-6"/>
+</svg>

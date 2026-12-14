@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bird a-bird">
+<style>.a-bird *{transform-box:view-box}.a-bird:hover :is(.e1,.e2,.e3,.e6){animation:lc-bird-h 1.6s ease-in-out infinite}.a-bird:hover :is(.e4,.e5){transform-origin:12px 21px;animation:lc-bird-l 1.6s ease-in-out infinite}@keyframes lc-bird-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@keyframes lc-bird-l{0%,30%,60%,100%{transform:scaleY(1)}15%,45%{transform:scaleY(1.8)}}@media (prefers-reduced-motion:reduce){.a-bird *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 7h.01"/>
+<path class="e2" pathLength="1" d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/>
+<path class="e3" pathLength="1" d="m20 7 2 .5-2 .5"/>
+<path class="e4" pathLength="1" d="M10 18v3"/>
+<path class="e5" pathLength="1" d="M14 17.75V21"/>
+<path class="e6" pathLength="1" d="M7 18a6 6 0 0 0 3.84-10.61"/>
+</svg>

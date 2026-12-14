@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-fading-plus a-circle-fading-plus">
+<style>.a-circle-fading-plus *{transform-box:view-box}.a-circle-fading-plus:hover :is(.e2,.e3,.e7){transform-origin:12.14px 15px;animation:lc-circle-fading-plus-t 1.8s cubic-bezier(.6,0,.3,1.3) infinite}@keyframes lc-circle-fading-plus-t{0%{transform:rotate(0) scale(1)}40%{transform:rotate(90deg) scale(1.15)}60%,100%{transform:rotate(90deg) scale(1)}}@media (prefers-reduced-motion:reduce){.a-circle-fading-plus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2a10 10 0 0 1 7.38 16.75"/>
+<path class="e2" pathLength="1" d="M12 8v8"/>
+<path class="e3" pathLength="1" d="M16 12H8"/>
+<path class="e4" pathLength="1" d="M2.5 8.875a10 10 0 0 0-.5 3"/>
+<path class="e5" pathLength="1" d="M2.83 16a10 10 0 0 0 2.43 3.4"/>
+<path class="e6" pathLength="1" d="M4.636 5.235a10 10 0 0 1 .891-.857"/>
+<path class="e7" pathLength="1" d="M8.644 21.42a10 10 0 0 0 7.631-.38"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tent a-tent">
+<style>.a-tent *{transform-box:view-box}.a-tent .e3{transform-origin:12px 21px;animation:lc-tent-f 2s ease-in-out infinite}@keyframes lc-tent-f{0%,100%{transform:scaleX(1) skewX(0)}30%{transform:scaleX(.6) skewX(6deg)}60%{transform:scaleX(.9) skewX(-3deg)}}@media (prefers-reduced-motion:reduce){.a-tent *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3.5 21 14 3"/>
+<path class="e2" pathLength="1" d="M20.5 21 10 3"/>
+<path class="e3" pathLength="1" d="M15.5 21 12 15l-3.5 6"/>
+<path class="e4" pathLength="1" d="M2 21h20"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check-2 a-calendar-check-2">
+<style>.a-calendar-check-2 *{transform-box:view-box}.a-calendar-check-2 :is(.e2,.e7){transform-origin:19px 13px;animation:lc-calendar-check-2-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-calendar-check-2 .e7{animation-delay:0.10s}@keyframes lc-calendar-check-2-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-calendar-check-2 *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M19 3H5"/>
+<path class="e2" pathLength="1" d="M21 13V5"/>
+<path class="e3" pathLength="1" d="M21 5a2 2 0 0 0-2-2"/>
+<path class="e4" pathLength="1" d="M3 19a2 2 0 0 0 2 2"/>
+<path class="e5" pathLength="1" d="M3 5v14"/>
+<path class="e6" pathLength="1" d="M5 3a2 2 0 0 0-2 2"/>
+<path class="e7" pathLength="1" d="m16 19 2 2 4-4"/>
+<path class="e8" pathLength="1" d="M16 2v3"/>
+<path class="e9" pathLength="1" d="M3 9h18"/>
+<path class="e10" pathLength="1" d="M5 21h7.5"/>
+<path class="e11" pathLength="1" d="M8 2v3"/>
+</svg>

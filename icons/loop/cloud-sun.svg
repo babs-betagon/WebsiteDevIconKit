@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-sun a-cloud-sun">
+<style>.a-cloud-sun *{transform-box:view-box}.a-cloud-sun>*{animation:lc-cloud-sun-d 3s ease-in-out infinite}@keyframes lc-cloud-sun-d{0%,100%{transform:translateX(0)}50%{transform:translateX(1.8px)}}@media (prefers-reduced-motion:reduce){.a-cloud-sun *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v2"/>
+<path class="e2" pathLength="1" d="m4.93 4.93 1.41 1.41"/>
+<path class="e3" pathLength="1" d="M20 12h2"/>
+<path class="e4" pathLength="1" d="m19.07 4.93-1.41 1.41"/>
+<path class="e5" pathLength="1" d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/>
+<path class="e6" pathLength="1" d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6"/>
+</svg>

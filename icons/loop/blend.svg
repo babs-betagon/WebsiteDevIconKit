@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-blend a-blend">
+<style>.a-blend *{transform-box:view-box}.a-blend>*{transform-origin:12px 12px;animation:lc-blend-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-blend-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-blend *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="15" cy="9" r="7"/>
+<circle class="e2" pathLength="1" cx="9" cy="15" r="7"/>
+</svg>

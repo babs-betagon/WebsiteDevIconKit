@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-x a-mail-x">
+<style>.a-mail-x *{transform-box:view-box}.a-mail-x :is(.e3,.e4){transform-origin:19px 19px;animation:lc-mail-x-t 1.8s cubic-bezier(.6,0,.3,1.3) infinite}@keyframes lc-mail-x-t{0%{transform:rotate(0) scale(1)}40%{transform:rotate(90deg) scale(1.15)}60%,100%{transform:rotate(90deg) scale(1)}}@media (prefers-reduced-motion:reduce){.a-mail-x *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 12.532V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8.792"/>
+<path class="e2" pathLength="1" d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
+<path class="e3" pathLength="1" d="m16.5 16.5 5 5"/>
+<path class="e4" pathLength="1" d="m21.5 16.5-5 5"/>
+</svg>

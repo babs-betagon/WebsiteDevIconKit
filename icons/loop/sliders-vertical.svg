@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-vertical a-sliders-vertical">
+<style>.a-sliders-vertical *{transform-box:view-box}.a-sliders-vertical>*{transform-box:fill-box;transform-origin:50% 100%;animation:lc-sliders-vertical-b 2.2s cubic-bezier(.3,1.3,.5,1) infinite both}.a-sliders-vertical .e2{animation-delay:0.12s}.a-sliders-vertical .e3{animation-delay:0.24s}.a-sliders-vertical .e4{animation-delay:0.36s}.a-sliders-vertical .e5{animation-delay:0.48s}.a-sliders-vertical .e6{animation-delay:0.60s}.a-sliders-vertical .e7{animation-delay:0.72s}.a-sliders-vertical .e8{animation-delay:0.84s}.a-sliders-vertical .e9{animation-delay:0.96s}.a-sliders-vertical .e10{animation-delay:1.08s}.a-sliders-vertical .e11{animation-delay:1.20s}.a-sliders-vertical .e12{animation-delay:1.32s}.a-sliders-vertical .e13{animation-delay:1.44s}.a-sliders-vertical .e14{animation-delay:1.56s}.a-sliders-vertical .e15{animation-delay:1.68s}.a-sliders-vertical .e16{animation-delay:1.80s}.a-sliders-vertical .e17{animation-delay:1.92s}.a-sliders-vertical .e18{animation-delay:2.04s}.a-sliders-vertical .e19{animation-delay:2.16s}.a-sliders-vertical .e20{animation-delay:2.28s}.a-sliders-vertical .e21{animation-delay:2.40s}.a-sliders-vertical .e22{animation-delay:2.52s}.a-sliders-vertical .e23{animation-delay:2.64s}.a-sliders-vertical .e24{animation-delay:2.76s}@keyframes lc-sliders-vertical-b{0%{transform:scaleY(0)}35%,100%{transform:scaleY(1)}}@media (prefers-reduced-motion:reduce){.a-sliders-vertical *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 8h4"/>
+<path class="e2" pathLength="1" d="M12 21v-9"/>
+<path class="e3" pathLength="1" d="M12 8V3"/>
+<path class="e4" pathLength="1" d="M17 16h4"/>
+<path class="e5" pathLength="1" d="M19 12V3"/>
+<path class="e6" pathLength="1" d="M19 21v-5"/>
+<path class="e7" pathLength="1" d="M3 14h4"/>
+<path class="e8" pathLength="1" d="M5 10V3"/>
+<path class="e9" pathLength="1" d="M5 21v-7"/>
+</svg>

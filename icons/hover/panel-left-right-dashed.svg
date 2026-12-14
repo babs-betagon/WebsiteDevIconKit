@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panel-left-right-dashed a-panel-left-right-dashed">
+<style>.a-panel-left-right-dashed *{transform-box:view-box}.a-panel-left-right-dashed:hover :is(.e3){animation:lc-panel-left-right-dashed-n 1.6s ease-in-out infinite}@keyframes lc-panel-left-right-dashed-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(3px,0px)}45%{transform:translate(-0.8px,0px)}58%{transform:translate(0.4px,0px)}}@media (prefers-reduced-motion:reduce){.a-panel-left-right-dashed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 10V9"/>
+<path class="e2" pathLength="1" d="M15 15v-1"/>
+<path class="e3" pathLength="1" d="M15 21v-2"/>
+<path class="e4" pathLength="1" d="M15 5V3"/>
+<path class="e5" pathLength="1" d="M9 10V9"/>
+<path class="e6" pathLength="1" d="M9 15v-1"/>
+<path class="e7" pathLength="1" d="M9 21v-2"/>
+<path class="e8" pathLength="1" d="M9 5V3"/>
+<rect class="e9" pathLength="1" x="3" y="3" width="18" height="18" rx="2"/>
+</svg>

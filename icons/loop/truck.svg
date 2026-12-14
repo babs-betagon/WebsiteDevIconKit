@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-truck a-truck">
+<style>.a-truck *{transform-box:view-box}.a-truck>*{animation:lc-truck-c 3s ease-in-out infinite}@keyframes lc-truck-c{0%,10%{transform:translateX(0);opacity:1}45%{transform:translateX(16px);opacity:0}46%{transform:translateX(-16px);opacity:0}80%,100%{transform:translateX(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-truck *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+<path class="e2" pathLength="1" d="M15 18H9"/>
+<path class="e3" pathLength="1" d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+<circle class="e4" pathLength="1" cx="17" cy="18" r="2"/>
+<circle class="e5" pathLength="1" cx="7" cy="18" r="2"/>
+</svg>

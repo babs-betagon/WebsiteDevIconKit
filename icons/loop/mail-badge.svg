@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-badge a-mail-badge">
+<style>.a-mail-badge *{transform-box:view-box}.a-mail-badge>*{transform-origin:12px 22px;animation:lc-mail-badge-b 2s ease-in infinite both}@keyframes lc-mail-badge-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-mail-badge *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 7.7V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8.25"/>
+<path class="e2" pathLength="1" d="M12 12.996a1.94 1.94 0 0 1-1.03-.296L2 7"/>
+<path class="e3" pathLength="1" d="m20.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88"/>
+<circle class="e4" pathLength="1" cx="19" cy="14" r="3"/>
+</svg>

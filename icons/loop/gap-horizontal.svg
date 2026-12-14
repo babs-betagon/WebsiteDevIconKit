@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gap-horizontal a-gap-horizontal">
+<style>.a-gap-horizontal *{transform-box:view-box}.a-gap-horizontal>*{stroke-dasharray:1 2;animation:lc-gap-horizontal-d 2.6s ease-in-out infinite both}.a-gap-horizontal .e2{animation-delay:0.10s}.a-gap-horizontal .e3{animation-delay:0.20s}.a-gap-horizontal .e4{animation-delay:0.30s}.a-gap-horizontal .e5{animation-delay:0.40s}.a-gap-horizontal .e6{animation-delay:0.50s}.a-gap-horizontal .e7{animation-delay:0.60s}.a-gap-horizontal .e8{animation-delay:0.70s}.a-gap-horizontal .e9{animation-delay:0.80s}.a-gap-horizontal .e10{animation-delay:0.90s}.a-gap-horizontal .e11{animation-delay:1.00s}.a-gap-horizontal .e12{animation-delay:1.10s}.a-gap-horizontal .e13{animation-delay:1.20s}.a-gap-horizontal .e14{animation-delay:1.30s}.a-gap-horizontal .e15{animation-delay:1.40s}.a-gap-horizontal .e16{animation-delay:1.50s}.a-gap-horizontal .e17{animation-delay:1.60s}.a-gap-horizontal .e18{animation-delay:1.70s}.a-gap-horizontal .e19{animation-delay:1.80s}.a-gap-horizontal .e20{animation-delay:1.90s}.a-gap-horizontal .e21{animation-delay:2.00s}.a-gap-horizontal .e22{animation-delay:2.10s}.a-gap-horizontal .e23{animation-delay:2.20s}.a-gap-horizontal .e24{animation-delay:2.30s}@keyframes lc-gap-horizontal-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-gap-horizontal *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v2"/>
+<path class="e2" pathLength="1" d="M12 8v2"/>
+<path class="e3" pathLength="1" d="M12 14v2"/>
+<path class="e4" pathLength="1" d="M12 20v2"/>
+<path class="e5" pathLength="1" d="M21 3h-3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3"/>
+<path class="e6" pathLength="1" d="M3 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3"/>
+</svg>

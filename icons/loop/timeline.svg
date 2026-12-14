@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timeline a-timeline">
+<style>.a-timeline *{transform-box:view-box}.a-timeline>*{stroke-dasharray:1 2;animation:lc-timeline-d 2.6s ease-in-out infinite both}.a-timeline .e2{animation-delay:0.10s}.a-timeline .e3{animation-delay:0.20s}.a-timeline .e4{animation-delay:0.30s}.a-timeline .e5{animation-delay:0.40s}.a-timeline .e6{animation-delay:0.50s}.a-timeline .e7{animation-delay:0.60s}.a-timeline .e8{animation-delay:0.70s}.a-timeline .e9{animation-delay:0.80s}.a-timeline .e10{animation-delay:0.90s}.a-timeline .e11{animation-delay:1.00s}.a-timeline .e12{animation-delay:1.10s}.a-timeline .e13{animation-delay:1.20s}.a-timeline .e14{animation-delay:1.30s}.a-timeline .e15{animation-delay:1.40s}.a-timeline .e16{animation-delay:1.50s}.a-timeline .e17{animation-delay:1.60s}.a-timeline .e18{animation-delay:1.70s}.a-timeline .e19{animation-delay:1.80s}.a-timeline .e20{animation-delay:1.90s}.a-timeline .e21{animation-delay:2.00s}.a-timeline .e22{animation-delay:2.10s}.a-timeline .e23{animation-delay:2.20s}.a-timeline .e24{animation-delay:2.30s}@keyframes lc-timeline-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-timeline *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 12h.01"/>
+<path class="e2" pathLength="1" d="M4 16h.01"/>
+<path class="e3" pathLength="1" d="M4 20h.01"/>
+<path class="e4" pathLength="1" d="M4 4h.01"/>
+<path class="e5" pathLength="1" d="M4 8h.01"/>
+<path class="e6" pathLength="1" d="M9.414 13.414a2 2 0 0 0 1.414.586H19a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-8.172a2 2 0 0 0-1.414.586L8 12z"/>
+<path class="e7" pathLength="1" d="M9.414 21.414a2 2 0 0 0 1.414.586H19a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-8.172a2 2 0 0 0-1.414.586L8 20z"/>
+<path class="e8" pathLength="1" d="M9.414 5.414A2 2 0 0 0 10.828 6H19a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1h-8.172a2 2 0 0 0-1.414.586L8 4z"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-cycling a-person-cycling">
+<style>.a-person-cycling *{transform-box:view-box}.a-person-cycling>*{animation:lc-person-cycling-h 1.6s ease-in-out infinite}@keyframes lc-person-cycling-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-person-cycling *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17"/>
+<circle class="e2" pathLength="1" cx="16" cy="5" r="1" fill="currentColor"/>
+<circle class="e3" pathLength="1" cx="18.5" cy="17.5" r="3.5"/>
+<circle class="e4" pathLength="1" cx="5.5" cy="17.5" r="3.5"/>
+</svg>

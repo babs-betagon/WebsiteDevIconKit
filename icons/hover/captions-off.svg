@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-captions-off a-captions-off">
+<style>.a-captions-off *{transform-box:view-box}.a-captions-off:hover :is(.e3,.e4,.e5,.e6){stroke-dasharray:1 2;animation:lc-captions-off-d 2s ease-out infinite both}.a-captions-off:hover .e4{animation-delay:0.12s}.a-captions-off:hover .e5{animation-delay:0.24s}.a-captions-off:hover .e6{animation-delay:0.36s}@keyframes lc-captions-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-captions-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.5 5H19a2 2 0 0 1 2 2v8.5"/>
+<path class="e2" pathLength="1" d="M17 11h-.5"/>
+<path class="e3" pathLength="1" d="M19 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2"/>
+<path class="e4" pathLength="1" d="m2 2 20 20"/>
+<path class="e5" pathLength="1" d="M7 11h4"/>
+<path class="e6" pathLength="1" d="M7 15h2.5"/>
+</svg>

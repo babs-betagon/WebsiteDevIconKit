@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-hail a-cloud-hail">
+<style>.a-cloud-hail *{transform-box:view-box}.a-cloud-hail>*{animation:lc-cloud-hail-d 3s ease-in-out infinite}@keyframes lc-cloud-hail-d{0%,100%{transform:translateX(0)}50%{transform:translateX(1.8px)}}@media (prefers-reduced-motion:reduce){.a-cloud-hail *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
+<path class="e2" pathLength="1" d="M16 14v2"/>
+<path class="e3" pathLength="1" d="M8 14v2"/>
+<path class="e4" pathLength="1" d="M16 20h.01"/>
+<path class="e5" pathLength="1" d="M8 20h.01"/>
+<path class="e6" pathLength="1" d="M12 16v2"/>
+<path class="e7" pathLength="1" d="M12 22h.01"/>
+</svg>

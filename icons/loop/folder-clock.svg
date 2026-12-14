@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-clock a-folder-clock">
+<style>.a-folder-clock *{transform-box:view-box}.a-folder-clock :is(.e3){transform-origin:17px 17px;animation:lc-folder-clock-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-folder-clock-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-folder-clock *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M17 15.5v1.7l1 .625"/>
+<path class="e2" pathLength="1" d="M8.512 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.516"/>
+<circle class="e3" pathLength="1" cx="17" cy="17" r="5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand a-wand">
+<style>.a-wand *{transform-box:view-box}.a-wand>*{transform-origin:12px 12px;animation:lc-wand-k 2s ease-in-out infinite}@keyframes lc-wand-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-wand *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 4V2"/>
+<path class="e2" pathLength="1" d="M15 16v-2"/>
+<path class="e3" pathLength="1" d="M8 9h2"/>
+<path class="e4" pathLength="1" d="M20 9h2"/>
+<path class="e5" pathLength="1" d="M17.8 11.8 19 13"/>
+<path class="e6" pathLength="1" d="M15 9h.01"/>
+<path class="e7" pathLength="1" d="M17.8 6.2 19 5"/>
+<path class="e8" pathLength="1" d="m3 21 9-9"/>
+<path class="e9" pathLength="1" d="M12.2 6.2 11 5"/>
+</svg>

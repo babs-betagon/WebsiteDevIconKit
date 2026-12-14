@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift a-gift">
+<style>.a-gift *{transform-box:view-box}.a-gift:hover :is(.e3,.e4){transform-origin:3px 11px;animation:lc-gift-l 2.2s ease-in-out infinite}@keyframes lc-gift-l{0%,15%{transform:translateY(0) rotate(0)}35%,55%{transform:translateY(-4px) rotate(-12deg)}70%{transform:translateY(0) rotate(0)}76%{transform:translateY(-.8px) rotate(0)}82%,100%{transform:translateY(0) rotate(0)}}@media (prefers-reduced-motion:reduce){.a-gift *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 7v14"/>
+<path class="e2" pathLength="1" d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/>
+<path class="e3" pathLength="1" d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"/>
+<rect class="e4" pathLength="1" x="3" y="7" width="18" height="4" rx="1"/>
+</svg>

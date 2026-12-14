@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap a-zap">
+<style>.a-zap *{transform-box:view-box}.a-zap>*{transform-origin:12px 12px;animation:lc-zap-z 1.8s linear infinite}@keyframes lc-zap-z{0%,100%{opacity:1;transform:scale(1)}8%{opacity:.15}14%{opacity:1;transform:scale(1.12)}20%{opacity:.3}26%{opacity:1}40%{transform:scale(1)}}@media (prefers-reduced-motion:reduce){.a-zap *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"/>
+</svg>

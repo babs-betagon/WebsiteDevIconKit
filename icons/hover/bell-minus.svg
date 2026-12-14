@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-minus a-bell-minus">
+<style>.a-bell-minus *{transform-box:view-box}.a-bell-minus:hover :is(.e2,.e3){transform-origin:12px 9.5px;animation:lc-bell-minus-p 1.6s ease-in-out infinite}@keyframes lc-bell-minus-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-bell-minus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.268 21a2 2 0 0 0 3.464 0"/>
+<path class="e2" pathLength="1" d="M15 8h6"/>
+<path class="e3" pathLength="1" d="M16.243 3.757A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673A9.4 9.4 0 0 1 18.667 12"/>
+</svg>

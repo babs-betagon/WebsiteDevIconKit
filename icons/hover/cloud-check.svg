@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-check a-cloud-check">
+<style>.a-cloud-check *{transform-box:view-box}.a-cloud-check:hover :is(.e2){stroke-dasharray:1 2;animation:lc-cloud-check-d 2s ease-out infinite both}@keyframes lc-cloud-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-cloud-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m17 15-5.5 5.5L9 18"/>
+<path class="e2" pathLength="1" d="M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327"/>
+</svg>

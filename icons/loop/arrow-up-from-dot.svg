@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-from-dot a-arrow-up-from-dot">
+<style>.a-arrow-up-from-dot *{transform-box:view-box}.a-arrow-up-from-dot :is(.e3){transform-origin:12px 21px;animation:lc-arrow-up-from-dot-p 1.6s ease-in-out infinite}@keyframes lc-arrow-up-from-dot-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-arrow-up-from-dot *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m5 9 7-7 7 7"/>
+<path class="e2" pathLength="1" d="M12 16V2"/>
+<circle class="e3" pathLength="1" cx="12" cy="21" r="1"/>
+</svg>

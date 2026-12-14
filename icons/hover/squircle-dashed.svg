@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-squircle-dashed a-squircle-dashed">
+<style>.a-squircle-dashed *{transform-box:view-box}.a-squircle-dashed:hover :is(.e2,.e3,.e5){transform-origin:15.62px 15.62px;animation:lc-squircle-dashed-p 1.6s ease-in-out infinite}@keyframes lc-squircle-dashed-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-squircle-dashed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13.77 3.043a34 34 0 0 0-3.54 0"/>
+<path class="e2" pathLength="1" d="M13.771 20.956a33 33 0 0 1-3.541.001"/>
+<path class="e3" pathLength="1" d="M20.18 17.74c-.51 1.15-1.29 1.93-2.439 2.44"/>
+<path class="e4" pathLength="1" d="M20.18 6.259c-.51-1.148-1.291-1.929-2.44-2.438"/>
+<path class="e5" pathLength="1" d="M20.957 10.23a33 33 0 0 1 0 3.54"/>
+<path class="e6" pathLength="1" d="M3.043 10.23a34 34 0 0 0 .001 3.541"/>
+<path class="e7" pathLength="1" d="M6.26 20.179c-1.15-.508-1.93-1.29-2.44-2.438"/>
+<path class="e8" pathLength="1" d="M6.26 3.82c-1.149.51-1.93 1.291-2.44 2.44"/>
+</svg>

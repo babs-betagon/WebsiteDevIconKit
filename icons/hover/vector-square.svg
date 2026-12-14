@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-vector-square a-vector-square">
+<style>.a-vector-square *{transform-box:view-box}.a-vector-square:hover>*{transform-origin:12px 20px;animation:lc-vector-square-l 2s ease-in-out infinite}@keyframes lc-vector-square-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-vector-square *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M17.055 4.533a24 24 0 0 0-10.11 0"/>
+<path class="e2" pathLength="1" d="M19.467 17.055a24 24 0 0 0 0-10.11"/>
+<path class="e3" pathLength="1" d="M4.533 6.945a24 24 0 0 0 0 10.11"/>
+<path class="e4" pathLength="1" d="M6.945 19.467a24 24 0 0 0 10.11 0"/>
+<circle class="e5" pathLength="1" cx="19" cy="19" r="2"/>
+<circle class="e6" pathLength="1" cx="19" cy="5" r="2"/>
+<circle class="e7" pathLength="1" cx="5" cy="19" r="2"/>
+<circle class="e8" pathLength="1" cx="5" cy="5" r="2"/>
+</svg>

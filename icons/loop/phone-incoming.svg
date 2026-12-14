@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-incoming a-phone-incoming">
+<style>.a-phone-incoming *{transform-box:view-box}.a-phone-incoming :is(.e1,.e2){transform-origin:19px 5px;animation:lc-phone-incoming-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-phone-incoming .e2{animation-delay:0.10s}@keyframes lc-phone-incoming-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-phone-incoming *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 2v6h6"/>
+<path class="e2" pathLength="1" d="m22 2-6 6"/>
+<path class="e3" pathLength="1" d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-notebook-dot a-notebook-dot">
+<style>.a-notebook-dot *{transform-box:view-box}.a-notebook-dot :is(.e1){transform-origin:16px 16.88px;animation:lc-notebook-dot-p 1.6s ease-in-out infinite}@keyframes lc-notebook-dot-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-notebook-dot *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 11.75V22"/>
+<path class="e2" pathLength="1" d="M2 10h4"/>
+<path class="e3" pathLength="1" d="M2 14h4"/>
+<path class="e4" pathLength="1" d="M2 18h4"/>
+<path class="e5" pathLength="1" d="M2 6h4"/>
+<path class="e6" pathLength="1" d="M20 11.75V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h5.65"/>
+<circle class="e7" pathLength="1" cx="18" cy="5" r="3"/>
+</svg>

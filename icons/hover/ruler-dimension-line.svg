@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ruler-dimension-line a-ruler-dimension-line">
+<style>.a-ruler-dimension-line *{transform-box:view-box}.a-ruler-dimension-line:hover>*{stroke-dasharray:1 2;animation:lc-ruler-dimension-line-d 2.6s ease-in-out infinite both}.a-ruler-dimension-line:hover .e2{animation-delay:0.10s}.a-ruler-dimension-line:hover .e3{animation-delay:0.20s}.a-ruler-dimension-line:hover .e4{animation-delay:0.30s}.a-ruler-dimension-line:hover .e5{animation-delay:0.40s}.a-ruler-dimension-line:hover .e6{animation-delay:0.50s}.a-ruler-dimension-line:hover .e7{animation-delay:0.60s}.a-ruler-dimension-line:hover .e8{animation-delay:0.70s}.a-ruler-dimension-line:hover .e9{animation-delay:0.80s}.a-ruler-dimension-line:hover .e10{animation-delay:0.90s}.a-ruler-dimension-line:hover .e11{animation-delay:1.00s}.a-ruler-dimension-line:hover .e12{animation-delay:1.10s}.a-ruler-dimension-line:hover .e13{animation-delay:1.20s}.a-ruler-dimension-line:hover .e14{animation-delay:1.30s}.a-ruler-dimension-line:hover .e15{animation-delay:1.40s}.a-ruler-dimension-line:hover .e16{animation-delay:1.50s}.a-ruler-dimension-line:hover .e17{animation-delay:1.60s}.a-ruler-dimension-line:hover .e18{animation-delay:1.70s}.a-ruler-dimension-line:hover .e19{animation-delay:1.80s}.a-ruler-dimension-line:hover .e20{animation-delay:1.90s}.a-ruler-dimension-line:hover .e21{animation-delay:2.00s}.a-ruler-dimension-line:hover .e22{animation-delay:2.10s}.a-ruler-dimension-line:hover .e23{animation-delay:2.20s}.a-ruler-dimension-line:hover .e24{animation-delay:2.30s}@keyframes lc-ruler-dimension-line-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-ruler-dimension-line *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 15v-3"/>
+<path class="e2" pathLength="1" d="M14 15v-3"/>
+<path class="e3" pathLength="1" d="M18 15v-3"/>
+<path class="e4" pathLength="1" d="M2 8V4"/>
+<path class="e5" pathLength="1" d="M22 6H2"/>
+<path class="e6" pathLength="1" d="M22 8V4"/>
+<path class="e7" pathLength="1" d="M6 15v-3"/>
+<rect class="e8" pathLength="1" x="2" y="12" width="20" height="8" rx="2"/>
+</svg>

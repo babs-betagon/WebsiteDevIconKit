@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-unplug a-unplug">
+<style>.a-unplug *{transform-box:view-box}.a-unplug>*{stroke-dasharray:1 2;animation:lc-unplug-d 2.6s ease-in-out infinite both}.a-unplug .e2{animation-delay:0.10s}.a-unplug .e3{animation-delay:0.20s}.a-unplug .e4{animation-delay:0.30s}.a-unplug .e5{animation-delay:0.40s}.a-unplug .e6{animation-delay:0.50s}.a-unplug .e7{animation-delay:0.60s}.a-unplug .e8{animation-delay:0.70s}.a-unplug .e9{animation-delay:0.80s}.a-unplug .e10{animation-delay:0.90s}.a-unplug .e11{animation-delay:1.00s}.a-unplug .e12{animation-delay:1.10s}.a-unplug .e13{animation-delay:1.20s}.a-unplug .e14{animation-delay:1.30s}.a-unplug .e15{animation-delay:1.40s}.a-unplug .e16{animation-delay:1.50s}.a-unplug .e17{animation-delay:1.60s}.a-unplug .e18{animation-delay:1.70s}.a-unplug .e19{animation-delay:1.80s}.a-unplug .e20{animation-delay:1.90s}.a-unplug .e21{animation-delay:2.00s}.a-unplug .e22{animation-delay:2.10s}.a-unplug .e23{animation-delay:2.20s}.a-unplug .e24{animation-delay:2.30s}@keyframes lc-unplug-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-unplug *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m19 5 3-3"/>
+<path class="e2" pathLength="1" d="m2 22 3-3"/>
+<path class="e3" pathLength="1" d="M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z"/>
+<path class="e4" pathLength="1" d="M7.5 13.5 10 11"/>
+<path class="e5" pathLength="1" d="M10.5 16.5 13 14"/>
+<path class="e6" pathLength="1" d="m12 6 6 6 2.3-2.3a2.4 2.4 0 0 0 0-3.4l-2.6-2.6a2.4 2.4 0 0 0-3.4 0Z"/>
+</svg>

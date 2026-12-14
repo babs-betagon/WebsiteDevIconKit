@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-coins a-coins">
+<style>.a-coins *{transform-box:view-box}.a-coins>*{transform-origin:12px 22px;animation:lc-coins-b 2s ease-in infinite both}@keyframes lc-coins-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-coins *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13.744 17.736a6 6 0 1 1-7.48-7.48"/>
+<path class="e2" pathLength="1" d="M15 6h1v4"/>
+<path class="e3" pathLength="1" d="m6.134 14.768.866-.5 2 3.464"/>
+<circle class="e4" pathLength="1" cx="16" cy="8" r="6"/>
+</svg>

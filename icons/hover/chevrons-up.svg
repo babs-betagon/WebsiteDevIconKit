@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up a-chevrons-up">
+<style>.a-chevrons-up *{transform-box:view-box}.a-chevrons-up:hover>*{animation:lc-chevrons-up-n 1.6s ease-in-out infinite}@keyframes lc-chevrons-up-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(0px,-3px)}45%{transform:translate(0px,0.8px)}58%{transform:translate(0px,-0.4px)}}@media (prefers-reduced-motion:reduce){.a-chevrons-up *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m17 11-5-5-5 5"/>
+<path class="e2" pathLength="1" d="m17 18-5-5-5 5"/>
+</svg>

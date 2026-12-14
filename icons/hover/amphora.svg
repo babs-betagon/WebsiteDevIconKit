@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-amphora a-amphora">
+<style>.a-amphora *{transform-box:view-box}.a-amphora:hover>*{stroke-dasharray:1 2;animation:lc-amphora-d 2.6s ease-in-out infinite both}.a-amphora:hover .e2{animation-delay:0.10s}.a-amphora:hover .e3{animation-delay:0.20s}.a-amphora:hover .e4{animation-delay:0.30s}.a-amphora:hover .e5{animation-delay:0.40s}.a-amphora:hover .e6{animation-delay:0.50s}.a-amphora:hover .e7{animation-delay:0.60s}.a-amphora:hover .e8{animation-delay:0.70s}.a-amphora:hover .e9{animation-delay:0.80s}.a-amphora:hover .e10{animation-delay:0.90s}.a-amphora:hover .e11{animation-delay:1.00s}.a-amphora:hover .e12{animation-delay:1.10s}.a-amphora:hover .e13{animation-delay:1.20s}.a-amphora:hover .e14{animation-delay:1.30s}.a-amphora:hover .e15{animation-delay:1.40s}.a-amphora:hover .e16{animation-delay:1.50s}.a-amphora:hover .e17{animation-delay:1.60s}.a-amphora:hover .e18{animation-delay:1.70s}.a-amphora:hover .e19{animation-delay:1.80s}.a-amphora:hover .e20{animation-delay:1.90s}.a-amphora:hover .e21{animation-delay:2.00s}.a-amphora:hover .e22{animation-delay:2.10s}.a-amphora:hover .e23{animation-delay:2.20s}.a-amphora:hover .e24{animation-delay:2.30s}@keyframes lc-amphora-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-amphora *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8"/>
+<path class="e2" pathLength="1" d="M10 5H8a2 2 0 0 0 0 4h.68"/>
+<path class="e3" pathLength="1" d="M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8"/>
+<path class="e4" pathLength="1" d="M14 5h2a2 2 0 0 1 0 4h-.68"/>
+<path class="e5" pathLength="1" d="M18 22H6"/>
+<path class="e6" pathLength="1" d="M9 2h6"/>
+</svg>

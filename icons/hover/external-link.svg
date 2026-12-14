@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link a-external-link">
+<style>.a-external-link *{transform-box:view-box}.a-external-link:hover>*{transform-origin:12px 12px;animation:lc-external-link-p 1.6s ease-in-out infinite}@keyframes lc-external-link-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-external-link *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 3h6v6"/>
+<path class="e2" pathLength="1" d="M10 14 21 3"/>
+<path class="e3" pathLength="1" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image-upscale a-image-upscale">
+<style>.a-image-upscale *{transform-box:view-box}.a-image-upscale:hover>*{transform-origin:12px 20px;animation:lc-image-upscale-l 2s ease-in-out infinite}@keyframes lc-image-upscale-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-image-upscale *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 3h5v5"/>
+<path class="e2" pathLength="1" d="M17 21h2a2 2 0 0 0 2-2"/>
+<path class="e3" pathLength="1" d="M21 12v3"/>
+<path class="e4" pathLength="1" d="m21 3-5 5"/>
+<path class="e5" pathLength="1" d="M3 7V5a2 2 0 0 1 2-2"/>
+<path class="e6" pathLength="1" d="m5 21 4.144-4.144a1.21 1.21 0 0 1 1.712 0L13 19"/>
+<path class="e7" pathLength="1" d="M9 3h3"/>
+<rect class="e8" pathLength="1" x="3" y="11" width="10" height="10" rx="1"/>
+</svg>

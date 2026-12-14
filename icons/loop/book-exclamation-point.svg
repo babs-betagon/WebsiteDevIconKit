@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-exclamation-point a-book-exclamation-point">
+<style>.a-book-exclamation-point *{transform-box:view-box}.a-book-exclamation-point :is(.e1){transform-origin:12.01px 13px;animation:lc-book-exclamation-point-w 1.8s ease-in-out infinite}@keyframes lc-book-exclamation-point-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-book-exclamation-point *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 13h.01"/>
+<path class="e2" pathLength="1" d="M12 6v3"/>
+<path class="e3" pathLength="1" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>
+</svg>

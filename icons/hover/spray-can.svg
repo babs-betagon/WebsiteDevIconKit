@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-spray-can a-spray-can">
+<style>.a-spray-can *{transform-box:view-box}.a-spray-can:hover>*{transform-origin:12px 22px;animation:lc-spray-can-w 1.8s ease-in-out infinite}@keyframes lc-spray-can-w{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(12deg)}20%,40%{transform:rotate(-7deg)}}@media (prefers-reduced-motion:reduce){.a-spray-can *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m12 19 8-3"/>
+<path class="e2" pathLength="1" d="M14 6h-2"/>
+<path class="e3" pathLength="1" d="M18 8.172V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.172"/>
+<path class="e4" pathLength="1" d="m20 11-8 3"/>
+<path class="e5" pathLength="1" d="M20 20a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3z"/>
+<path class="e6" pathLength="1" d="M4 10h.01"/>
+<path class="e7" pathLength="1" d="M4 2h.01"/>
+<path class="e8" pathLength="1" d="M4 6h.01"/>
+<path class="e9" pathLength="1" d="M8 4h.01"/>
+<path class="e10" pathLength="1" d="M8 8h.01"/>
+</svg>

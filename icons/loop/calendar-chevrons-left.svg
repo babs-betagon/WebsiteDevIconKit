@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-chevrons-left a-calendar-chevrons-left">
+<style>.a-calendar-chevrons-left *{transform-box:view-box}.a-calendar-chevrons-left :is(.e1,.e3,.e4,.e5){animation:lc-calendar-chevrons-left-n 1.6s ease-in-out infinite}@keyframes lc-calendar-chevrons-left-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(-3px,0px)}45%{transform:translate(0.8px,0px)}58%{transform:translate(-0.4px,0px)}}@media (prefers-reduced-motion:reduce){.a-calendar-chevrons-left *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m11 21-3-3 3-3"/>
+<path class="e2" pathLength="1" d="M16 2v3"/>
+<path class="e3" pathLength="1" d="M21 9H3"/>
+<path class="e4" pathLength="1" d="M3 11.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+<path class="e5" pathLength="1" d="m5 21-3-3 3-3"/>
+<path class="e6" pathLength="1" d="M8 2v3"/>
+</svg>

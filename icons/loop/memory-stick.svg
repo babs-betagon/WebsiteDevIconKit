@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-memory-stick a-memory-stick">
+<style>.a-memory-stick *{transform-box:view-box}.a-memory-stick>*{transform-origin:12px 12px;animation:lc-memory-stick-p 1.6s ease-in-out infinite}@keyframes lc-memory-stick-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-memory-stick *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12v-2"/>
+<path class="e2" pathLength="1" d="M12 18v-2"/>
+<path class="e3" pathLength="1" d="M16 12v-2"/>
+<path class="e4" pathLength="1" d="M16 18v-2"/>
+<path class="e5" pathLength="1" d="M2 11h1.5"/>
+<path class="e6" pathLength="1" d="M20 18v-2"/>
+<path class="e7" pathLength="1" d="M20.5 11H22"/>
+<path class="e8" pathLength="1" d="M4 18v-2"/>
+<path class="e9" pathLength="1" d="M8 12v-2"/>
+<path class="e10" pathLength="1" d="M8 18v-2"/>
+<rect class="e11" pathLength="1" x="2" y="6" width="20" height="10" rx="2"/>
+</svg>

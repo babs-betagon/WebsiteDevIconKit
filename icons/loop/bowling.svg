@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bowling a-bowling">
+<style>.a-bowling *{transform-box:view-box}.a-bowling>*{stroke-dasharray:1 2;animation:lc-bowling-d 2.6s ease-in-out infinite both}.a-bowling .e2{animation-delay:0.10s}.a-bowling .e3{animation-delay:0.20s}.a-bowling .e4{animation-delay:0.30s}.a-bowling .e5{animation-delay:0.40s}.a-bowling .e6{animation-delay:0.50s}.a-bowling .e7{animation-delay:0.60s}.a-bowling .e8{animation-delay:0.70s}.a-bowling .e9{animation-delay:0.80s}.a-bowling .e10{animation-delay:0.90s}.a-bowling .e11{animation-delay:1.00s}.a-bowling .e12{animation-delay:1.10s}.a-bowling .e13{animation-delay:1.20s}.a-bowling .e14{animation-delay:1.30s}.a-bowling .e15{animation-delay:1.40s}.a-bowling .e16{animation-delay:1.50s}.a-bowling .e17{animation-delay:1.60s}.a-bowling .e18{animation-delay:1.70s}.a-bowling .e19{animation-delay:1.80s}.a-bowling .e20{animation-delay:1.90s}.a-bowling .e21{animation-delay:2.00s}.a-bowling .e22{animation-delay:2.10s}.a-bowling .e23{animation-delay:2.20s}.a-bowling .e24{animation-delay:2.30s}@keyframes lc-bowling-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-bowling *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 14h.01"/>
+<path class="e2" pathLength="1" d="M11.09 6.07a8 8 0 1 0 .32 15.81"/>
+<path class="e3" pathLength="1" d="M15 5c0 1.5 1 2 1 4s-2 4-2 7c0 3.057 1.11 4.945 1.633 5.666a.85.85 0 0 0 .696.334h3.257a.85.85 0 0 0 .68-.315C20.812 20.98 22 19.084 22 16c0-3-2-5-2-7s1-2.5 1-4a3 3 0 0 0-6 0"/>
+<path class="e4" pathLength="1" d="M16 9h4"/>
+<path class="e5" pathLength="1" d="M6 13h.01"/>
+<path class="e6" pathLength="1" d="M9 10h.01"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tower-control a-tower-control">
+<style>.a-tower-control *{transform-box:view-box}.a-tower-control>*{stroke-dasharray:1 2;animation:lc-tower-control-d 2.6s ease-in-out infinite both}.a-tower-control .e2{animation-delay:0.10s}.a-tower-control .e3{animation-delay:0.20s}.a-tower-control .e4{animation-delay:0.30s}.a-tower-control .e5{animation-delay:0.40s}.a-tower-control .e6{animation-delay:0.50s}.a-tower-control .e7{animation-delay:0.60s}.a-tower-control .e8{animation-delay:0.70s}.a-tower-control .e9{animation-delay:0.80s}.a-tower-control .e10{animation-delay:0.90s}.a-tower-control .e11{animation-delay:1.00s}.a-tower-control .e12{animation-delay:1.10s}.a-tower-control .e13{animation-delay:1.20s}.a-tower-control .e14{animation-delay:1.30s}.a-tower-control .e15{animation-delay:1.40s}.a-tower-control .e16{animation-delay:1.50s}.a-tower-control .e17{animation-delay:1.60s}.a-tower-control .e18{animation-delay:1.70s}.a-tower-control .e19{animation-delay:1.80s}.a-tower-control .e20{animation-delay:1.90s}.a-tower-control .e21{animation-delay:2.00s}.a-tower-control .e22{animation-delay:2.10s}.a-tower-control .e23{animation-delay:2.20s}.a-tower-control .e24{animation-delay:2.30s}@keyframes lc-tower-control-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-tower-control *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M18.2 12.27 20 6H4l1.8 6.27a1 1 0 0 0 .95.73h10.5a1 1 0 0 0 .96-.73Z"/>
+<path class="e2" pathLength="1" d="M8 13v9"/>
+<path class="e3" pathLength="1" d="M16 22v-9"/>
+<path class="e4" pathLength="1" d="m9 6 1 7"/>
+<path class="e5" pathLength="1" d="m15 6-1 7"/>
+<path class="e6" pathLength="1" d="M12 6V2"/>
+<path class="e7" pathLength="1" d="M13 2h-2"/>
+</svg>

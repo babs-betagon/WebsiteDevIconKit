@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye-dashed a-eye-dashed">
+<style>.a-eye-dashed *{transform-box:view-box}.a-eye-dashed :is(.e1,.e4,.e6){transform-origin:16.47px 14.85px;animation:lc-eye-dashed-p 1.6s ease-in-out infinite}@keyframes lc-eye-dashed-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-eye-dashed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13.054 18.946a11 11 0 0 1-2.11 0"/>
+<path class="e2" pathLength="1" d="M13.054 5.054a11 11 0 0 0-2.11-.001"/>
+<path class="e3" pathLength="1" d="M17.072 6.274a11 11 0 0 1 1.753 1.173"/>
+<path class="e4" pathLength="1" d="M18.825 16.552a11 11 0 0 1-1.753 1.174"/>
+<path class="e5" pathLength="1" d="M2.514 13.303a11 11 0 0 1-.452-.954 1 1 0 0 1 0-.697 11 11 0 0 1 .45-.955"/>
+<path class="e6" pathLength="1" d="M21.485 10.697a11 11 0 0 1 .453.955 1 1 0 0 1 0 .697 11 11 0 0 1-.453.954"/>
+<path class="e7" pathLength="1" d="M5.173 7.448a11 11 0 0 1 1.753-1.174"/>
+<path class="e8" pathLength="1" d="M6.926 17.726a11 11 0 0 1-1.753-1.174"/>
+<circle class="e9" pathLength="1" cx="12" cy="12" r="3"/>
+</svg>

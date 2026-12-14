@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-leaf a-leaf">
+<style>.a-leaf *{transform-box:view-box}.a-leaf:hover>*{transform-origin:2px 21px;animation:lc-leaf-s 2.4s ease-in-out infinite}@keyframes lc-leaf-s{0%,100%{transform:rotate(0)}30%{transform:rotate(-8deg)}65%{transform:rotate(5deg)}}@media (prefers-reduced-motion:reduce){.a-leaf *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20"/>
+<path class="e2" pathLength="1" d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13"/>
+</svg>

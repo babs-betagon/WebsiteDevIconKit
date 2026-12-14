@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-theater a-theater">
+<style>.a-theater *{transform-box:view-box}.a-theater>*{stroke-dasharray:1 2;animation:lc-theater-d 2.6s ease-in-out infinite both}.a-theater .e2{animation-delay:0.10s}.a-theater .e3{animation-delay:0.20s}.a-theater .e4{animation-delay:0.30s}.a-theater .e5{animation-delay:0.40s}.a-theater .e6{animation-delay:0.50s}.a-theater .e7{animation-delay:0.60s}.a-theater .e8{animation-delay:0.70s}.a-theater .e9{animation-delay:0.80s}.a-theater .e10{animation-delay:0.90s}.a-theater .e11{animation-delay:1.00s}.a-theater .e12{animation-delay:1.10s}.a-theater .e13{animation-delay:1.20s}.a-theater .e14{animation-delay:1.30s}.a-theater .e15{animation-delay:1.40s}.a-theater .e16{animation-delay:1.50s}.a-theater .e17{animation-delay:1.60s}.a-theater .e18{animation-delay:1.70s}.a-theater .e19{animation-delay:1.80s}.a-theater .e20{animation-delay:1.90s}.a-theater .e21{animation-delay:2.00s}.a-theater .e22{animation-delay:2.10s}.a-theater .e23{animation-delay:2.20s}.a-theater .e24{animation-delay:2.30s}@keyframes lc-theater-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-theater *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 10s3-3 3-8"/>
+<path class="e2" pathLength="1" d="M22 10s-3-3-3-8"/>
+<path class="e3" pathLength="1" d="M10 2c0 4.4-3.6 8-8 8"/>
+<path class="e4" pathLength="1" d="M14 2c0 4.4 3.6 8 8 8"/>
+<path class="e5" pathLength="1" d="M2 10s2 2 2 5"/>
+<path class="e6" pathLength="1" d="M22 10s-2 2-2 5"/>
+<path class="e7" pathLength="1" d="M8 15h8"/>
+<path class="e8" pathLength="1" d="M2 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1"/>
+<path class="e9" pathLength="1" d="M14 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1"/>
+</svg>

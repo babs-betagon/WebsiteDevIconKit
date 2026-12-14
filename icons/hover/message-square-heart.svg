@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square-heart a-message-square-heart">
+<style>.a-message-square-heart *{transform-box:view-box}.a-message-square-heart:hover :is(.e2){transform-origin:12px 11px;animation:lc-message-square-heart-h 1.3s ease-in-out infinite}@keyframes lc-message-square-heart-h{0%{transform:scale(1)}12%{transform:scale(1.16)}22%{transform:scale(.96)}32%{transform:scale(1.1)}46%,100%{transform:scale(1)}}@media (prefers-reduced-motion:reduce){.a-message-square-heart *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/>
+<path class="e2" pathLength="1" d="M7.5 9.5c0 .687.265 1.383.697 1.844l3.009 3.264a1.14 1.14 0 0 0 .407.314 1 1 0 0 0 .783-.004 1.14 1.14 0 0 0 .398-.31l3.008-3.264A2.77 2.77 0 0 0 16.5 9.5 2.5 2.5 0 0 0 12 8a2.5 2.5 0 0 0-4.5 1.5"/>
+</svg>

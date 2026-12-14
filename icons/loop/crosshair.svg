@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crosshair a-crosshair">
+<style>.a-crosshair *{transform-box:view-box}.a-crosshair>*{stroke-dasharray:1 2;animation:lc-crosshair-d 2.6s ease-in-out infinite both}.a-crosshair .e2{animation-delay:0.10s}.a-crosshair .e3{animation-delay:0.20s}.a-crosshair .e4{animation-delay:0.30s}.a-crosshair .e5{animation-delay:0.40s}.a-crosshair .e6{animation-delay:0.50s}.a-crosshair .e7{animation-delay:0.60s}.a-crosshair .e8{animation-delay:0.70s}.a-crosshair .e9{animation-delay:0.80s}.a-crosshair .e10{animation-delay:0.90s}.a-crosshair .e11{animation-delay:1.00s}.a-crosshair .e12{animation-delay:1.10s}.a-crosshair .e13{animation-delay:1.20s}.a-crosshair .e14{animation-delay:1.30s}.a-crosshair .e15{animation-delay:1.40s}.a-crosshair .e16{animation-delay:1.50s}.a-crosshair .e17{animation-delay:1.60s}.a-crosshair .e18{animation-delay:1.70s}.a-crosshair .e19{animation-delay:1.80s}.a-crosshair .e20{animation-delay:1.90s}.a-crosshair .e21{animation-delay:2.00s}.a-crosshair .e22{animation-delay:2.10s}.a-crosshair .e23{animation-delay:2.20s}.a-crosshair .e24{animation-delay:2.30s}@keyframes lc-crosshair-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-crosshair *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<line class="e2" pathLength="1" x1="22" x2="18" y1="12" y2="12"/>
+<line class="e3" pathLength="1" x1="6" x2="2" y1="12" y2="12"/>
+<line class="e4" pathLength="1" x1="12" x2="12" y1="6" y2="2"/>
+<line class="e5" pathLength="1" x1="12" x2="12" y1="22" y2="18"/>
+</svg>

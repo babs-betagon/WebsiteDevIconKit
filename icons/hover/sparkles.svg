@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles a-sparkles">
+<style>.a-sparkles *{transform-box:view-box}.a-sparkles:hover .e1{transform-origin:12px 12px;animation:lc-sparkles-a 2s ease-in-out infinite}.a-sparkles:hover :is(.e2,.e3){transform-origin:20px 4px;animation:lc-sparkles-b 2s ease-in-out .3s infinite both}.a-sparkles:hover .e4{transform-origin:4px 20px;animation:lc-sparkles-b 2s ease-in-out .6s infinite both}@keyframes lc-sparkles-a{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.7) rotate(-20deg)}60%{transform:scale(1.1) rotate(10deg)}}@keyframes lc-sparkles-b{0%,60%,100%{transform:scale(1)}30%{transform:scale(0)}}@media (prefers-reduced-motion:reduce){.a-sparkles *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/>
+<path class="e2" pathLength="1" d="M20 2v4"/>
+<path class="e3" pathLength="1" d="M22 4h-4"/>
+<circle class="e4" pathLength="1" cx="4" cy="20" r="2"/>
+</svg>

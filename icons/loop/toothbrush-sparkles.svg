@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-toothbrush-sparkles a-toothbrush-sparkles">
+<style>.a-toothbrush-sparkles *{transform-box:view-box}.a-toothbrush-sparkles :is(.e3,.e5,.e6){transform-origin:18.29px 15px;animation:lc-toothbrush-sparkles-k 2s ease-in-out infinite}@keyframes lc-toothbrush-sparkles-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-toothbrush-sparkles *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 3H8"/>
+<path class="e2" pathLength="1" d="M14.586 11.414 22 4"/>
+<path class="e3" pathLength="1" d="M15 11a8 8 0 0 1-.429.4"/>
+<path class="e4" pathLength="1" d="m2 22 7-7c1.857-1.857 3.714-1.99 5.571-3.6l-1.985-1.986A2 2 0 0 1 14 6a2 2 0 0 1 2-2 2 2 0 0 1 3.262-1.552l2.152 2.138"/>
+<path class="e5" pathLength="1" d="M20 15v4"/>
+<path class="e6" pathLength="1" d="M22 17h-4"/>
+<path class="e7" pathLength="1" d="M4 5v4"/>
+<path class="e8" pathLength="1" d="M6 7H2"/>
+<path class="e9" pathLength="1" d="M9 2v2"/>
+</svg>

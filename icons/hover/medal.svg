@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-medal a-medal">
+<style>.a-medal *{transform-box:view-box}.a-medal:hover>*{transform-origin:12px 12px;animation:lc-medal-k 2s ease-in-out infinite}@keyframes lc-medal-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-medal *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/>
+<path class="e2" pathLength="1" d="M11 12 5.12 2.2"/>
+<path class="e3" pathLength="1" d="m13 12 5.88-9.8"/>
+<path class="e4" pathLength="1" d="M8 7h8"/>
+<circle class="e5" pathLength="1" cx="12" cy="17" r="5"/>
+<path class="e6" pathLength="1" d="M12 18v-2h-.5"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-cw-clock a-rotate-cw-clock">
+<style>.a-rotate-cw-clock *{transform-box:view-box}.a-rotate-cw-clock :is(.e3){transform-origin:12px 12px;animation:lc-rotate-cw-clock-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-rotate-cw-clock-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-rotate-cw-clock *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 7v5l4 2"/>
+<path class="e2" pathLength="1" d="M16 8h5V3"/>
+<path class="e3" pathLength="1" d="m21 8-2.3-2.3A9.7 9.7 0 0 0 12 3a9 9 0 1 0 9 9"/>
+</svg>

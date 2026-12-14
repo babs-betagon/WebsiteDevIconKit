@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-search a-calendar-search">
+<style>.a-calendar-search *{transform-box:view-box}.a-calendar-search :is(.e3,.e6){transform-origin:18.5px 17.5px;animation:lc-calendar-search-o 2s ease-in-out infinite}@keyframes lc-calendar-search-o{0%{transform:rotate(0) translate(0) rotate(0)}15%{transform:rotate(0) translate(1.5px) rotate(0)}85%{transform:rotate(360deg) translate(1.5px) rotate(-360deg)}100%{transform:rotate(360deg) translate(0) rotate(-360deg)}}@media (prefers-reduced-motion:reduce){.a-calendar-search *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 2v3"/>
+<path class="e2" pathLength="1" d="M21 10.69V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.25"/>
+<path class="e3" pathLength="1" d="m22 21-1.875-1.875"/>
+<path class="e4" pathLength="1" d="M3 9h18"/>
+<path class="e5" pathLength="1" d="M8 2v3"/>
+<circle class="e6" pathLength="1" cx="18" cy="17" r="3"/>
+</svg>

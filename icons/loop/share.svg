@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share a-share">
+<style>.a-share *{transform-box:view-box}.a-share>*{transform-origin:12px 12px;animation:lc-share-p 1.6s ease-in-out infinite}@keyframes lc-share-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-share *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v13"/>
+<path class="e2" pathLength="1" d="m16 6-4-4-4 4"/>
+<path class="e3" pathLength="1" d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sandwich a-sandwich">
+<style>.a-sandwich *{transform-box:view-box}.a-sandwich>*{transform-origin:12px 22px;animation:lc-sandwich-t 2s ease-in-out infinite}@keyframes lc-sandwich-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-sandwich *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m2.37 11.223 8.372-6.777a2 2 0 0 1 2.516 0l8.371 6.777"/>
+<path class="e2" pathLength="1" d="M21 15a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-5.25"/>
+<path class="e3" pathLength="1" d="M3 15a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h9"/>
+<path class="e4" pathLength="1" d="m6.67 15 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2"/>
+<rect class="e5" pathLength="1" width="20" height="4" x="2" y="11" rx="1"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-bottom-dashed-scissors a-square-bottom-dashed-scissors">
+<style>.a-square-bottom-dashed-scissors *{transform-box:view-box}.a-square-bottom-dashed-scissors>*{transform-origin:12px 20px;animation:lc-square-bottom-dashed-scissors-l 2s ease-in-out infinite}@keyframes lc-square-bottom-dashed-scissors-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-square-bottom-dashed-scissors *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 21h1"/>
+<path class="e2" pathLength="1" d="m17 17-2.18-2.18"/>
+<path class="e3" pathLength="1" d="M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2"/>
+<path class="e4" pathLength="1" d="M9 21h1"/>
+<path class="e5" pathLength="1" d="M9.56 14.44 17 7"/>
+<path class="e6" pathLength="1" d="M9.56 9.56 12 12"/>
+<circle class="e7" pathLength="1" cx="8.5" cy="15.5" r="1.5"/>
+<circle class="e8" pathLength="1" cx="8.5" cy="8.5" r="1.5"/>
+</svg>

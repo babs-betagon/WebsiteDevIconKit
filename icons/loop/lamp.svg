@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lamp a-lamp">
+<style>.a-lamp *{transform-box:view-box}.a-lamp .e2{animation:lc-lamp-g 2.4s linear infinite}.a-lamp .e1{animation:lc-lamp-c 2.4s ease-in-out infinite}@keyframes lc-lamp-g{0%,100%{opacity:.25}10%,22%{opacity:1}16%{opacity:.4}30%,85%{opacity:1}}@keyframes lc-lamp-c{0%,100%{transform:translateY(0)}6%{transform:translateY(.8px)}12%{transform:translateY(0)}}@media (prefers-reduced-motion:reduce){.a-lamp *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12v6"/>
+<path class="e2" pathLength="1" d="M4.077 10.615A1 1 0 0 0 5 12h14a1 1 0 0 0 .923-1.385l-3.077-7.384A2 2 0 0 0 15 2H9a2 2 0 0 0-1.846 1.23Z"/>
+<path class="e3" pathLength="1" d="M8 20a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1z"/>
+</svg>

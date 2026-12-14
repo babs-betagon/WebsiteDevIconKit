@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check a-badge-check">
+<style>.a-badge-check *{transform-box:view-box}.a-badge-check :is(.e2){stroke-dasharray:1 2;animation:lc-badge-check-d 2s ease-out infinite both}@keyframes lc-badge-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-badge-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/>
+<path class="e2" pathLength="1" d="m16 9-5.5 5.5L8 12"/>
+</svg>

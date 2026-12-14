@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-line-style a-line-style">
+<style>.a-line-style *{transform-box:view-box}.a-line-style:hover>*{stroke-dasharray:1 2;animation:lc-line-style-d 2.6s ease-in-out infinite both}.a-line-style:hover .e2{animation-delay:0.10s}.a-line-style:hover .e3{animation-delay:0.20s}.a-line-style:hover .e4{animation-delay:0.30s}.a-line-style:hover .e5{animation-delay:0.40s}.a-line-style:hover .e6{animation-delay:0.50s}.a-line-style:hover .e7{animation-delay:0.60s}.a-line-style:hover .e8{animation-delay:0.70s}.a-line-style:hover .e9{animation-delay:0.80s}.a-line-style:hover .e10{animation-delay:0.90s}.a-line-style:hover .e11{animation-delay:1.00s}.a-line-style:hover .e12{animation-delay:1.10s}.a-line-style:hover .e13{animation-delay:1.20s}.a-line-style:hover .e14{animation-delay:1.30s}.a-line-style:hover .e15{animation-delay:1.40s}.a-line-style:hover .e16{animation-delay:1.50s}.a-line-style:hover .e17{animation-delay:1.60s}.a-line-style:hover .e18{animation-delay:1.70s}.a-line-style:hover .e19{animation-delay:1.80s}.a-line-style:hover .e20{animation-delay:1.90s}.a-line-style:hover .e21{animation-delay:2.00s}.a-line-style:hover .e22{animation-delay:2.10s}.a-line-style:hover .e23{animation-delay:2.20s}.a-line-style:hover .e24{animation-delay:2.30s}@keyframes lc-line-style-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-line-style *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 5h2"/>
+<path class="e2" pathLength="1" d="M15 12h6"/>
+<path class="e3" pathLength="1" d="M19 5h2"/>
+<path class="e4" pathLength="1" d="M3 12h6"/>
+<path class="e5" pathLength="1" d="M3 19h18"/>
+<path class="e6" pathLength="1" d="M3 5h2"/>
+</svg>

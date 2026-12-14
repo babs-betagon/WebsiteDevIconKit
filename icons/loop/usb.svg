@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-usb a-usb">
+<style>.a-usb *{transform-box:view-box}.a-usb>*{stroke-dasharray:1 2;animation:lc-usb-d 2.6s ease-in-out infinite both}.a-usb .e2{animation-delay:0.10s}.a-usb .e3{animation-delay:0.20s}.a-usb .e4{animation-delay:0.30s}.a-usb .e5{animation-delay:0.40s}.a-usb .e6{animation-delay:0.50s}.a-usb .e7{animation-delay:0.60s}.a-usb .e8{animation-delay:0.70s}.a-usb .e9{animation-delay:0.80s}.a-usb .e10{animation-delay:0.90s}.a-usb .e11{animation-delay:1.00s}.a-usb .e12{animation-delay:1.10s}.a-usb .e13{animation-delay:1.20s}.a-usb .e14{animation-delay:1.30s}.a-usb .e15{animation-delay:1.40s}.a-usb .e16{animation-delay:1.50s}.a-usb .e17{animation-delay:1.60s}.a-usb .e18{animation-delay:1.70s}.a-usb .e19{animation-delay:1.80s}.a-usb .e20{animation-delay:1.90s}.a-usb .e21{animation-delay:2.00s}.a-usb .e22{animation-delay:2.10s}.a-usb .e23{animation-delay:2.20s}.a-usb .e24{animation-delay:2.30s}@keyframes lc-usb-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-usb *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="10" cy="7" r="1"/>
+<circle class="e2" pathLength="1" cx="4" cy="20" r="1"/>
+<path class="e3" pathLength="1" d="M4.7 19.3 19 5"/>
+<path class="e4" pathLength="1" d="m21 3-3 1 2 2Z"/>
+<path class="e5" pathLength="1" d="M9.26 7.68 5 12l2 5"/>
+<path class="e6" pathLength="1" d="m10 14 5 2 3.5-3.5"/>
+<path class="e7" pathLength="1" d="m18 12 1-1 1 1-1 1Z"/>
+</svg>

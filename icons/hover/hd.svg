@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hd a-hd">
+<style>.a-hd *{transform-box:view-box}.a-hd:hover>*{stroke-dasharray:1 2;animation:lc-hd-d 2.6s ease-in-out infinite both}.a-hd:hover .e2{animation-delay:0.10s}.a-hd:hover .e3{animation-delay:0.20s}.a-hd:hover .e4{animation-delay:0.30s}.a-hd:hover .e5{animation-delay:0.40s}.a-hd:hover .e6{animation-delay:0.50s}.a-hd:hover .e7{animation-delay:0.60s}.a-hd:hover .e8{animation-delay:0.70s}.a-hd:hover .e9{animation-delay:0.80s}.a-hd:hover .e10{animation-delay:0.90s}.a-hd:hover .e11{animation-delay:1.00s}.a-hd:hover .e12{animation-delay:1.10s}.a-hd:hover .e13{animation-delay:1.20s}.a-hd:hover .e14{animation-delay:1.30s}.a-hd:hover .e15{animation-delay:1.40s}.a-hd:hover .e16{animation-delay:1.50s}.a-hd:hover .e17{animation-delay:1.60s}.a-hd:hover .e18{animation-delay:1.70s}.a-hd:hover .e19{animation-delay:1.80s}.a-hd:hover .e20{animation-delay:1.90s}.a-hd:hover .e21{animation-delay:2.00s}.a-hd:hover .e22{animation-delay:2.10s}.a-hd:hover .e23{animation-delay:2.20s}.a-hd:hover .e24{animation-delay:2.30s}@keyframes lc-hd-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-hd *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 12H6"/>
+<path class="e2" pathLength="1" d="M10 15V9"/>
+<path class="e3" pathLength="1" d="M14 14.5a.5.5 0 0 0 .5.5h1a2.5 2.5 0 0 0 2.5-2.5v-1A2.5 2.5 0 0 0 15.5 9h-1a.5.5 0 0 0-.5.5z"/>
+<path class="e4" pathLength="1" d="M6 15V9"/>
+<rect class="e5" pathLength="1" x="2" y="5" width="20" height="14" rx="2"/>
+</svg>

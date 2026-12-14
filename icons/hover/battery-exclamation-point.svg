@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-battery-exclamation-point a-battery-exclamation-point">
+<style>.a-battery-exclamation-point *{transform-box:view-box}.a-battery-exclamation-point:hover :is(.e1,.e2,.e3){transform-origin:14px 12px;animation:lc-battery-exclamation-point-w 1.8s ease-in-out infinite}@keyframes lc-battery-exclamation-point-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-battery-exclamation-point *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 16h.01"/>
+<path class="e2" pathLength="1" d="M10 8v4"/>
+<path class="e3" pathLength="1" d="M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2"/>
+<path class="e4" pathLength="1" d="M22 14v-4"/>
+<path class="e5" pathLength="1" d="M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2"/>
+</svg>

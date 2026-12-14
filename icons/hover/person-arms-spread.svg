@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-arms-spread a-person-arms-spread">
+<style>.a-person-arms-spread *{transform-box:view-box}.a-person-arms-spread:hover :is(.e2){transform-origin:12px 17.5px;animation:lc-person-arms-spread-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-person-arms-spread-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-person-arms-spread *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 8v6"/>
+<path class="e2" pathLength="1" d="m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21"/>
+<path class="e3" pathLength="1" d="M5 6s3.5 2 7 2 7-2 7-2"/>
+<circle class="e4" pathLength="1" cx="12" cy="4" r="1" fill="currentColor"/>
+</svg>

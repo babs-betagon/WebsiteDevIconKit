@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-jacket a-jacket">
+<style>.a-jacket *{transform-box:view-box}.a-jacket:hover>*{stroke-dasharray:1 2;animation:lc-jacket-d 2.6s ease-in-out infinite both}.a-jacket:hover .e2{animation-delay:0.10s}.a-jacket:hover .e3{animation-delay:0.20s}.a-jacket:hover .e4{animation-delay:0.30s}.a-jacket:hover .e5{animation-delay:0.40s}.a-jacket:hover .e6{animation-delay:0.50s}.a-jacket:hover .e7{animation-delay:0.60s}.a-jacket:hover .e8{animation-delay:0.70s}.a-jacket:hover .e9{animation-delay:0.80s}.a-jacket:hover .e10{animation-delay:0.90s}.a-jacket:hover .e11{animation-delay:1.00s}.a-jacket:hover .e12{animation-delay:1.10s}.a-jacket:hover .e13{animation-delay:1.20s}.a-jacket:hover .e14{animation-delay:1.30s}.a-jacket:hover .e15{animation-delay:1.40s}.a-jacket:hover .e16{animation-delay:1.50s}.a-jacket:hover .e17{animation-delay:1.60s}.a-jacket:hover .e18{animation-delay:1.70s}.a-jacket:hover .e19{animation-delay:1.80s}.a-jacket:hover .e20{animation-delay:1.90s}.a-jacket:hover .e21{animation-delay:2.00s}.a-jacket:hover .e22{animation-delay:2.10s}.a-jacket:hover .e23{animation-delay:2.20s}.a-jacket:hover .e24{animation-delay:2.30s}@keyframes lc-jacket-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-jacket *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 2a3 3 0 0 0-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 0 0-3-3"/>
+<path class="e2" pathLength="1" d="M12 12v10"/>
+<path class="e3" pathLength="1" d="M18 10v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10"/>
+<path class="e4" pathLength="1" d="M18 17h-2"/>
+<path class="e5" pathLength="1" d="M18 20h3a1 1 0 0 0 1-1V9a7 7 0 0 0-7-7H9a7 7 0 0 0-7 7v10a1 1 0 0 0 1 1h3"/>
+<path class="e6" pathLength="1" d="M6 17h2"/>
+</svg>

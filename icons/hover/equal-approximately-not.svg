@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-equal-approximately-not a-equal-approximately-not">
+<style>.a-equal-approximately-not *{transform-box:view-box}.a-equal-approximately-not:hover :is(.e3){transform-origin:12px 12px;animation:lc-equal-approximately-not-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-equal-approximately-not-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-equal-approximately-not *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M5 15a6.5 6.5 0 0 1 7 0 6.5 6.5 0 0 0 7 0"/>
+<path class="e2" pathLength="1" d="M5 9a6.5 6.5 0 0 1 7 0 6.5 6.5 0 0 0 7 0"/>
+<line class="e3" pathLength="1" x1="19" x2="5" y1="5" y2="19"/>
+</svg>

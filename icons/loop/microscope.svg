@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-microscope a-microscope">
+<style>.a-microscope *{transform-box:view-box}.a-microscope>*{transform-origin:12px 12px;animation:lc-microscope-o 2s ease-in-out infinite}@keyframes lc-microscope-o{0%{transform:rotate(0) translate(0) rotate(0)}15%{transform:rotate(0) translate(1.5px) rotate(0)}85%{transform:rotate(360deg) translate(1.5px) rotate(-360deg)}100%{transform:rotate(360deg) translate(0) rotate(-360deg)}}@media (prefers-reduced-motion:reduce){.a-microscope *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M6 18h8"/>
+<path class="e2" pathLength="1" d="M3 22h18"/>
+<path class="e3" pathLength="1" d="M14 22a7 7 0 1 0 0-14h-1"/>
+<path class="e4" pathLength="1" d="M9 14h2"/>
+<path class="e5" pathLength="1" d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/>
+<path class="e6" pathLength="1" d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/>
+</svg>

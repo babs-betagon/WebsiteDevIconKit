@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flame-kindling a-flame-kindling">
+<style>.a-flame-kindling *{transform-box:view-box}.a-flame-kindling>*{animation:lc-flame-kindling-f 1.8s linear infinite}@keyframes lc-flame-kindling-f{0%,100%{opacity:1}8%{opacity:.15}14%{opacity:1}20%{opacity:.3}26%{opacity:1}}@media (prefers-reduced-motion:reduce){.a-flame-kindling *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2"/>
+<path class="e2" pathLength="1" d="m5 22 14-4"/>
+<path class="e3" pathLength="1" d="m5 18 14 4"/>
+</svg>

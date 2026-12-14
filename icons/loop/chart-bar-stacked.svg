@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-bar-stacked a-chart-bar-stacked">
+<style>.a-chart-bar-stacked *{transform-box:view-box}.a-chart-bar-stacked :is(.e1,.e4){transform-origin:11.5px 15px;animation:lc-chart-bar-stacked-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-chart-bar-stacked .e4{animation-delay:0.10s}@keyframes lc-chart-bar-stacked-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-chart-bar-stacked *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 13v4"/>
+<path class="e2" pathLength="1" d="M15 5v4"/>
+<path class="e3" pathLength="1" d="M3 3v16a2 2 0 0 0 2 2h16"/>
+<rect class="e4" pathLength="1" x="7" y="13" width="9" height="4" rx="1"/>
+<rect class="e5" pathLength="1" x="7" y="5" width="12" height="4" rx="1"/>
+</svg>

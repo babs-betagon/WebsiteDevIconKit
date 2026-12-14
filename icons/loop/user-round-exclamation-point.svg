@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-exclamation-point a-user-round-exclamation-point">
+<style>.a-user-round-exclamation-point *{transform-box:view-box}.a-user-round-exclamation-point :is(.e1,.e2){transform-origin:19.99px 17px;animation:lc-user-round-exclamation-point-w 1.8s ease-in-out infinite}@keyframes lc-user-round-exclamation-point-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-user-round-exclamation-point *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M19.99 13v4"/>
+<path class="e2" pathLength="1" d="M19.99 21H20"/>
+<path class="e3" pathLength="1" d="M4 21a8 8 0 0 1 11.99-6.934"/>
+<circle class="e4" pathLength="1" cx="12" cy="8" r="5"/>
+</svg>

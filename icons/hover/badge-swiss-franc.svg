@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-swiss-franc a-badge-swiss-franc">
+<style>.a-badge-swiss-franc *{transform-box:view-box}.a-badge-swiss-franc:hover :is(.e2,.e3,.e4){transform-origin:12px 12.5px;animation:lc-badge-swiss-franc-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-badge-swiss-franc:hover .e3{animation-delay:0.10s}.a-badge-swiss-franc:hover .e4{animation-delay:0.20s}@keyframes lc-badge-swiss-franc-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-badge-swiss-franc *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/>
+<path class="e2" pathLength="1" d="M11 17V8h4"/>
+<path class="e3" pathLength="1" d="M11 12h3"/>
+<path class="e4" pathLength="1" d="M9 16h4"/>
+</svg>

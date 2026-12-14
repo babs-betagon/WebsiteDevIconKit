@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-keyboard-music a-keyboard-music">
+<style>.a-keyboard-music *{transform-box:view-box}.a-keyboard-music :is(.e7,.e8,.e9){transform-origin:12px 22px;animation:lc-keyboard-music-m 1s ease-in-out infinite}@keyframes lc-keyboard-music-m{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-6deg) translateY(-1px)}75%{transform:rotate(6deg) translateY(-1px)}}@media (prefers-reduced-motion:reduce){.a-keyboard-music *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="20" height="16" x="2" y="4" rx="2"/>
+<path class="e2" pathLength="1" d="M6 8h4"/>
+<path class="e3" pathLength="1" d="M14 8h.01"/>
+<path class="e4" pathLength="1" d="M18 8h.01"/>
+<path class="e5" pathLength="1" d="M2 12h20"/>
+<path class="e6" pathLength="1" d="M6 12v4"/>
+<path class="e7" pathLength="1" d="M10 12v4"/>
+<path class="e8" pathLength="1" d="M14 12v4"/>
+<path class="e9" pathLength="1" d="M18 12v4"/>
+</svg>

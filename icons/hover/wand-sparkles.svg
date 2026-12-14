@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-sparkles a-wand-sparkles">
+<style>.a-wand-sparkles *{transform-box:view-box}.a-wand-sparkles:hover :is(.e8){transform-origin:10px 3px;animation:lc-wand-sparkles-k 2s ease-in-out infinite}@keyframes lc-wand-sparkles-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-wand-sparkles *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/>
+<path class="e2" pathLength="1" d="m14 7 3 3"/>
+<path class="e3" pathLength="1" d="M5 6v4"/>
+<path class="e4" pathLength="1" d="M19 14v4"/>
+<path class="e5" pathLength="1" d="M10 2v2"/>
+<path class="e6" pathLength="1" d="M7 8H3"/>
+<path class="e7" pathLength="1" d="M21 16h-4"/>
+<path class="e8" pathLength="1" d="M11 3H9"/>
+</svg>

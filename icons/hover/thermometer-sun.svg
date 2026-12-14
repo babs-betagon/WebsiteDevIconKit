@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-thermometer-sun a-thermometer-sun">
+<style>.a-thermometer-sun *{transform-box:view-box}.a-thermometer-sun:hover>*{transform-origin:12px 22px;animation:lc-thermometer-sun-t 2s ease-in-out infinite}@keyframes lc-thermometer-sun-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-thermometer-sun *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2v2"/>
+<path class="e2" pathLength="1" d="M12 8a4 4 0 0 0-1.645 7.647"/>
+<path class="e3" pathLength="1" d="M2 12h2"/>
+<path class="e4" pathLength="1" d="M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/>
+<path class="e5" pathLength="1" d="m4.93 4.93 1.41 1.41"/>
+<path class="e6" pathLength="1" d="m6.34 17.66-1.41 1.41"/>
+</svg>

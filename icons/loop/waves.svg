@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-waves a-waves">
+<style>.a-waves *{transform-box:view-box}.a-waves>*{animation:lc-waves-w 2s ease-in-out infinite}.a-waves .e1{animation-delay:-.33s}.a-waves .e2{animation-delay:-.66s}@keyframes lc-waves-w{0%,100%{transform:translateX(0)}50%{transform:translateX(-2px)}}@media (prefers-reduced-motion:reduce){.a-waves *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 12q2.5 2 5 0t5 0 5 0 5 0"/>
+<path class="e2" pathLength="1" d="M2 19q2.5 2 5 0t5 0 5 0 5 0"/>
+<path class="e3" pathLength="1" d="M2 5q2.5 2 5 0t5 0 5 0 5 0"/>
+</svg>

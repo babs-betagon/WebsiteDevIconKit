@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ice-cream-cone a-ice-cream-cone">
+<style>.a-ice-cream-cone *{transform-box:view-box}.a-ice-cream-cone:hover>*{transform-origin:12px 22px;animation:lc-ice-cream-cone-t 2s ease-in-out infinite}@keyframes lc-ice-cream-cone-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-ice-cream-cone *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"/>
+<path class="e2" pathLength="1" d="M17 7A5 5 0 0 0 7 7"/>
+<path class="e3" pathLength="1" d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"/>
+</svg>

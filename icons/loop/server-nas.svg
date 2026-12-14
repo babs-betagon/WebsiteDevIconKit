@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server-nas a-server-nas">
+<style>.a-server-nas *{transform-box:view-box}.a-server-nas>*{transform-origin:12px 20px;animation:lc-server-nas-l 2s ease-in-out infinite}@keyframes lc-server-nas-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-server-nas *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 16V8"/>
+<path class="e2" pathLength="1" d="M14 16V8"/>
+<path class="e3" pathLength="1" d="M18 16V8"/>
+<path class="e4" pathLength="1" d="M6 12h.01"/>
+<path class="e5" pathLength="1" d="M6 16h.01"/>
+<rect class="e6" pathLength="1" x="2" y="4" width="20" height="16" rx="2"/>
+</svg>

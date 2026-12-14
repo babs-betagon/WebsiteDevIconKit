@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-candlestick a-chart-candlestick">
+<style>.a-chart-candlestick *{transform-box:view-box}.a-chart-candlestick>*{transform-box:fill-box;transform-origin:50% 100%;animation:lc-chart-candlestick-b 2.2s cubic-bezier(.3,1.3,.5,1) infinite both}.a-chart-candlestick .e2{animation-delay:0.12s}.a-chart-candlestick .e3{animation-delay:0.24s}.a-chart-candlestick .e4{animation-delay:0.36s}.a-chart-candlestick .e5{animation-delay:0.48s}.a-chart-candlestick .e6{animation-delay:0.60s}.a-chart-candlestick .e7{animation-delay:0.72s}.a-chart-candlestick .e8{animation-delay:0.84s}.a-chart-candlestick .e9{animation-delay:0.96s}.a-chart-candlestick .e10{animation-delay:1.08s}.a-chart-candlestick .e11{animation-delay:1.20s}.a-chart-candlestick .e12{animation-delay:1.32s}.a-chart-candlestick .e13{animation-delay:1.44s}.a-chart-candlestick .e14{animation-delay:1.56s}.a-chart-candlestick .e15{animation-delay:1.68s}.a-chart-candlestick .e16{animation-delay:1.80s}.a-chart-candlestick .e17{animation-delay:1.92s}.a-chart-candlestick .e18{animation-delay:2.04s}.a-chart-candlestick .e19{animation-delay:2.16s}.a-chart-candlestick .e20{animation-delay:2.28s}.a-chart-candlestick .e21{animation-delay:2.40s}.a-chart-candlestick .e22{animation-delay:2.52s}.a-chart-candlestick .e23{animation-delay:2.64s}.a-chart-candlestick .e24{animation-delay:2.76s}@keyframes lc-chart-candlestick-b{0%{transform:scaleY(0)}35%,100%{transform:scaleY(1)}}@media (prefers-reduced-motion:reduce){.a-chart-candlestick *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M9 5v4"/>
+<rect class="e2" pathLength="1" width="4" height="6" x="7" y="9" rx="1"/>
+<path class="e3" pathLength="1" d="M9 15v2"/>
+<path class="e4" pathLength="1" d="M17 3v2"/>
+<rect class="e5" pathLength="1" width="4" height="8" x="15" y="5" rx="1"/>
+<path class="e6" pathLength="1" d="M17 13v3"/>
+<path class="e7" pathLength="1" d="M3 3v16a2 2 0 0 0 2 2h16"/>
+</svg>

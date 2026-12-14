@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-venetian-mask a-venetian-mask">
+<style>.a-venetian-mask *{transform-box:view-box}.a-venetian-mask>*{animation:lc-venetian-mask-h 1.6s ease-in-out infinite}@keyframes lc-venetian-mask-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-venetian-mask *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M18 11c-1.5 0-2.5.5-3 2"/>
+<path class="e2" pathLength="1" d="M4 6a2 2 0 0 0-2 2v4a5 5 0 0 0 5 5 8 8 0 0 1 5 2 8 8 0 0 1 5-2 5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3a8 8 0 0 0-5 2 8 8 0 0 0-5-2z"/>
+<path class="e3" pathLength="1" d="M6 11c1.5 0 2.5.5 3 2"/>
+</svg>

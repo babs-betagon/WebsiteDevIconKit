@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-branch a-git-branch">
+<style>.a-git-branch *{transform-box:view-box}.a-git-branch:hover .e1{stroke-dasharray:1 2;animation:lc-git-branch-d 2.4s ease-out infinite both}.a-git-branch:hover .e2{transform-origin:18px 6px;animation:lc-git-branch-p 2.4s ease-out infinite both}@keyframes lc-git-branch-d{0%{stroke-dashoffset:1.02}45%,100%{stroke-dashoffset:0}}@keyframes lc-git-branch-p{0%,40%{transform:scale(0)}52%{transform:scale(1.25)}62%,100%{transform:scale(1)}}@media (prefers-reduced-motion:reduce){.a-git-branch *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M15 6a9 9 0 0 0-9 9V3"/>
+<circle class="e2" pathLength="1" cx="18" cy="6" r="3"/>
+<circle class="e3" pathLength="1" cx="6" cy="18" r="3"/>
+</svg>

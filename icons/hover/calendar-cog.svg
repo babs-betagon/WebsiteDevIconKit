@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-cog a-calendar-cog">
+<style>.a-calendar-cog *{transform-box:view-box}.a-calendar-cog:hover :is(.e1,.e2,.e4,.e5,.e6,.e7,.e8,.e9,.e13){transform-origin:18px 18px;animation:lc-calendar-cog-s 1.6s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-calendar-cog-s{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-calendar-cog *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m15.228 16.852-.923-.383"/>
+<path class="e2" pathLength="1" d="m15.228 19.148-.923.383"/>
+<path class="e3" pathLength="1" d="M16 2v3"/>
+<path class="e4" pathLength="1" d="m16.47 14.305.382.923"/>
+<path class="e5" pathLength="1" d="m16.852 20.772-.383.924"/>
+<path class="e6" pathLength="1" d="m19.148 15.228.383-.923"/>
+<path class="e7" pathLength="1" d="m19.53 21.696-.382-.924"/>
+<path class="e8" pathLength="1" d="m20.773 16.852.924-.383"/>
+<path class="e9" pathLength="1" d="m20.773 19.148.924.383"/>
+<path class="e10" pathLength="1" d="M21 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.5"/>
+<path class="e11" pathLength="1" d="M3 9h18"/>
+<path class="e12" pathLength="1" d="M8 2v3"/>
+<circle class="e13" pathLength="1" cx="18" cy="18" r="3"/>
+</svg>

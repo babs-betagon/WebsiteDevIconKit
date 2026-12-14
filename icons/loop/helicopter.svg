@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-helicopter a-helicopter">
+<style>.a-helicopter *{transform-box:view-box}.a-helicopter>*{stroke-dasharray:1 2;animation:lc-helicopter-d 2.6s ease-in-out infinite both}.a-helicopter .e2{animation-delay:0.10s}.a-helicopter .e3{animation-delay:0.20s}.a-helicopter .e4{animation-delay:0.30s}.a-helicopter .e5{animation-delay:0.40s}.a-helicopter .e6{animation-delay:0.50s}.a-helicopter .e7{animation-delay:0.60s}.a-helicopter .e8{animation-delay:0.70s}.a-helicopter .e9{animation-delay:0.80s}.a-helicopter .e10{animation-delay:0.90s}.a-helicopter .e11{animation-delay:1.00s}.a-helicopter .e12{animation-delay:1.10s}.a-helicopter .e13{animation-delay:1.20s}.a-helicopter .e14{animation-delay:1.30s}.a-helicopter .e15{animation-delay:1.40s}.a-helicopter .e16{animation-delay:1.50s}.a-helicopter .e17{animation-delay:1.60s}.a-helicopter .e18{animation-delay:1.70s}.a-helicopter .e19{animation-delay:1.80s}.a-helicopter .e20{animation-delay:1.90s}.a-helicopter .e21{animation-delay:2.00s}.a-helicopter .e22{animation-delay:2.10s}.a-helicopter .e23{animation-delay:2.20s}.a-helicopter .e24{animation-delay:2.30s}@keyframes lc-helicopter-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-helicopter *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11 17v4"/>
+<path class="e2" pathLength="1" d="M14 3v8a2 2 0 0 0 2 2h5.865"/>
+<path class="e3" pathLength="1" d="M17 17v4"/>
+<path class="e4" pathLength="1" d="M18 17a4 4 0 0 0 4-4 8 6 0 0 0-8-6 6 5 0 0 0-6 5v3a2 2 0 0 0 2 2z"/>
+<path class="e5" pathLength="1" d="M2 10v5"/>
+<path class="e6" pathLength="1" d="M6 3h16"/>
+<path class="e7" pathLength="1" d="M7 21h14"/>
+<path class="e8" pathLength="1" d="M8 13H2"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-minus a-user-minus">
+<style>.a-user-minus *{transform-box:view-box}.a-user-minus :is(.e3){transform-origin:19px 11px;animation:lc-user-minus-p 1.6s ease-in-out infinite}@keyframes lc-user-minus-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-user-minus *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+<circle class="e2" pathLength="1" cx="9" cy="7" r="4"/>
+<line class="e3" pathLength="1" x1="22" x2="16" y1="11" y2="11"/>
+</svg>

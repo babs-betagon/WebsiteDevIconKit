@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-arrow-left a-user-round-arrow-left">
+<style>.a-user-round-arrow-left *{transform-box:view-box}.a-user-round-arrow-left:hover>*{animation:lc-user-round-arrow-left-n 1.6s ease-in-out infinite}@keyframes lc-user-round-arrow-left-n{0%,70%,100%{transform:translate(0,0)}30%{transform:translate(-3px,0px)}45%{transform:translate(0.8px,0px)}58%{transform:translate(-0.4px,0px)}}@media (prefers-reduced-motion:reduce){.a-user-round-arrow-left *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m19 16-3 3"/>
+<path class="e2" pathLength="1" d="M2 21a8 8 0 0 1 12.664-6.5"/>
+<path class="e3" pathLength="1" d="M22 19h-6l3 3"/>
+<circle class="e4" pathLength="1" cx="10" cy="8" r="5"/>
+</svg>

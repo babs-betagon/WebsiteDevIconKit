@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-train-high-speed a-train-high-speed">
+<style>.a-train-high-speed *{transform-box:view-box}.a-train-high-speed>*{animation:lc-train-high-speed-c 2.6s ease-in-out infinite}@keyframes lc-train-high-speed-c{0%,10%{transform:translateX(0);opacity:1}45%{transform:translateX(16px);opacity:0}46%{transform:translateX(-16px);opacity:0}80%,100%{transform:translateX(0);opacity:1}}@media (prefers-reduced-motion:reduce){.a-train-high-speed *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 21h20"/>
+<path class="e2" pathLength="1" d="M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2"/>
+<path class="e3" pathLength="1" d="M2 9h3a1 1 0 0 1 0 4H2"/>
+<path class="e4" pathLength="1" d="M9 4c0 4 3 7 11 7"/>
+</svg>

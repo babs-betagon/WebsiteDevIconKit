@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hand-metal a-hand-metal">
+<style>.a-hand-metal *{transform-box:view-box}.a-hand-metal>*{transform-origin:12px 22px;animation:lc-hand-metal-w 1.8s ease-in-out infinite}@keyframes lc-hand-metal-w{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(12deg)}20%,40%{transform:rotate(-7deg)}}@media (prefers-reduced-motion:reduce){.a-hand-metal *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M18 12.5V10a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4"/>
+<path class="e2" pathLength="1" d="M14 11V9a2 2 0 1 0-4 0v2"/>
+<path class="e3" pathLength="1" d="M10 10.5V5a2 2 0 1 0-4 0v9"/>
+<path class="e4" pathLength="1" d="m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5"/>
+</svg>

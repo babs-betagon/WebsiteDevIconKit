@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-code-corner a-file-code-corner">
+<style>.a-file-code-corner *{transform-box:view-box}.a-file-code-corner :is(.e4){transform-origin:10.5px 19px;animation:lc-file-code-corner-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}@keyframes lc-file-code-corner-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-file-code-corner *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35"/>
+<path class="e2" pathLength="1" d="M14 2v5a1 1 0 0 0 1 1h5"/>
+<path class="e3" pathLength="1" d="m5 16-3 3 3 3"/>
+<path class="e4" pathLength="1" d="m9 22 3-3-3-3"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-faucet a-faucet">
+<style>.a-faucet *{transform-box:view-box}.a-faucet>*{stroke-dasharray:1 2;animation:lc-faucet-d 2.6s ease-in-out infinite both}.a-faucet .e2{animation-delay:0.10s}.a-faucet .e3{animation-delay:0.20s}.a-faucet .e4{animation-delay:0.30s}.a-faucet .e5{animation-delay:0.40s}.a-faucet .e6{animation-delay:0.50s}.a-faucet .e7{animation-delay:0.60s}.a-faucet .e8{animation-delay:0.70s}.a-faucet .e9{animation-delay:0.80s}.a-faucet .e10{animation-delay:0.90s}.a-faucet .e11{animation-delay:1.00s}.a-faucet .e12{animation-delay:1.10s}.a-faucet .e13{animation-delay:1.20s}.a-faucet .e14{animation-delay:1.30s}.a-faucet .e15{animation-delay:1.40s}.a-faucet .e16{animation-delay:1.50s}.a-faucet .e17{animation-delay:1.60s}.a-faucet .e18{animation-delay:1.70s}.a-faucet .e19{animation-delay:1.80s}.a-faucet .e20{animation-delay:1.90s}.a-faucet .e21{animation-delay:2.00s}.a-faucet .e22{animation-delay:2.10s}.a-faucet .e23{animation-delay:2.20s}.a-faucet .e24{animation-delay:2.30s}@keyframes lc-faucet-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-faucet *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10.083 5.428 5.57 4.083a2 2 0 1 0 .001 3.834l4.512-1.345"/>
+<path class="e2" pathLength="1" d="M12 8v3"/>
+<path class="e3" pathLength="1" d="m13.917 5.428 4.511-1.345a2 2 0 1 1 0 3.834l-4.51-1.345"/>
+<path class="e4" pathLength="1" d="M18 17v-4.006"/>
+<path class="e5" pathLength="1" d="M22 11v8"/>
+<path class="e6" pathLength="1" d="M22 12h-3a1 1 0 0 0-1 .994h-2.539a4 4 0 0 0-6.915-.012L7 13a5 5 0 0 0-5 5v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1a1 1 0 0 1 .995-1l1.552.018a4 4 0 0 0 6.907 0L18 17a1 1 0 0 0 1 1h3"/>
+<circle class="e7" pathLength="1" cx="12" cy="6" r="2"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-perfume-bottle a-perfume-bottle">
+<style>.a-perfume-bottle *{transform-box:view-box}.a-perfume-bottle>*{transform-origin:12px 22px;animation:lc-perfume-bottle-t 2s ease-in-out infinite}@keyframes lc-perfume-bottle-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-perfume-bottle *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M5 22h6.072"/>
+<path class="e2" pathLength="1" d="M15 5c8-1 8.328 7.676 5 9.536"/>
+<path class="e3" pathLength="1" d="M15.802 10.308C14.776 9.465 14 8.496 14 7"/>
+<path class="e4" pathLength="1" d="M2 2h.01"/>
+<path class="e5" pathLength="1" d="M2 7h.01"/>
+<path class="e6" pathLength="1" d="M5 4.5h.01"/>
+<path class="e7" pathLength="1" d="M8.127 22A8 8 0 0 1 4 15a3 3 0 0 1 .879-2.121C6.879 10.879 10 10 10 7"/>
+<circle class="e8" pathLength="1" cx="18" cy="18" r="4"/>
+<rect class="e9" pathLength="1" x="9" y="2" width="6" height="5" rx="1"/>
+</svg>

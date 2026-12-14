@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flask-round a-flask-round">
+<style>.a-flask-round *{transform-box:view-box}.a-flask-round>*{transform-origin:12px 22px;animation:lc-flask-round-t 2s ease-in-out infinite}@keyframes lc-flask-round-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-flask-round *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2v6.292a7 7 0 1 0 4 0V2"/>
+<path class="e2" pathLength="1" d="M5 15h14"/>
+<path class="e3" pathLength="1" d="M8.5 2h7"/>
+</svg>

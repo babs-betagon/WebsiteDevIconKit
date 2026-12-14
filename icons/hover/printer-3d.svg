@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer-3d a-printer-3d">
+<style>.a-printer-3d *{transform-box:view-box}.a-printer-3d:hover>*{transform-origin:12px 20px;animation:lc-printer-3d-l 2s ease-in-out infinite}@keyframes lc-printer-3d-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-printer-3d *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 11v1"/>
+<path class="e2" pathLength="1" d="M12 8h8"/>
+<path class="e3" pathLength="1" d="M15 20v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/>
+<path class="e4" pathLength="1" d="M4 20h16"/>
+<path class="e5" pathLength="1" d="M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18"/>
+<path class="e6" pathLength="1" d="M4 8h4"/>
+<path class="e7" pathLength="1" d="M8.635 10.093A2 2 0 0 1 8 8.631V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-.293.707l-1 1a1 1 0 0 1-1.414 0z"/>
+</svg>

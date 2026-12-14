@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-bounce a-circle-bounce">
+<style>.a-circle-bounce *{transform-box:view-box}.a-circle-bounce>*{transform-origin:12px 20px;animation:lc-circle-bounce-l 2s ease-in-out infinite}@keyframes lc-circle-bounce-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-circle-bounce *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 13c2.5.5 5 4 5 8 0-2.16 1.813-7.536 6-11.293"/>
+<circle class="e2" pathLength="1" cx="19" cy="6" r="3"/>
+</svg>

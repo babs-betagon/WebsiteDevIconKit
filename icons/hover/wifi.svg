@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wifi a-wifi">
+<style>.a-wifi *{transform-box:view-box}.a-wifi:hover>*{animation:lc-wifi-w 1.8s ease-out infinite both}.a-wifi:hover .e4{animation-delay:.15s}.a-wifi:hover .e3{animation-delay:.3s}.a-wifi:hover .e2{animation-delay:.45s}@keyframes lc-wifi-w{0%{opacity:.15}15%,60%{opacity:1}75%,100%{opacity:.15}}@media (prefers-reduced-motion:reduce){.a-wifi *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 20h.01"/>
+<path class="e2" pathLength="1" d="M2 8.82a15 15 0 0 1 20 0"/>
+<path class="e3" pathLength="1" d="M5 12.859a10 10 0 0 1 14 0"/>
+<path class="e4" pathLength="1" d="M8.5 16.429a5 5 0 0 1 7 0"/>
+</svg>

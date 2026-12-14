@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-height a-person-height">
+<style>.a-person-height *{transform-box:view-box}.a-person-height>*{animation:lc-person-height-h 1.6s ease-in-out infinite}@keyframes lc-person-height-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-person-height *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m11 21-.578-1.734A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.422 5.266L5 21"/>
+<path class="e2" pathLength="1" d="M21 12h-4"/>
+<path class="e3" pathLength="1" d="M21 16h-2"/>
+<path class="e4" pathLength="1" d="M21 20h-4"/>
+<path class="e5" pathLength="1" d="M21 4h-4"/>
+<path class="e6" pathLength="1" d="M21 8h-2"/>
+<path class="e7" pathLength="1" d="M3 13s2.415-5 5-5 5 5 5 5"/>
+<path class="e8" pathLength="1" d="M8 8v6"/>
+<circle class="e9" pathLength="1" cx="8" cy="4" r="1" fill="currentColor"/>
+</svg>

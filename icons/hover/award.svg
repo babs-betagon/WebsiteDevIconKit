@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award a-award">
+<style>.a-award *{transform-box:view-box}.a-award:hover>*{transform-origin:12px 12px;animation:lc-award-k 2s ease-in-out infinite}@keyframes lc-award-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-award *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/>
+<circle class="e2" pathLength="1" cx="12" cy="8" r="6"/>
+</svg>

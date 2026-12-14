@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-sparkles a-search-sparkles">
+<style>.a-search-sparkles *{transform-box:view-box}.a-search-sparkles:hover :is(.e1,.e2,.e3,.e4,.e6){transform-origin:12px 10.5px;animation:lc-search-sparkles-k 2s ease-in-out infinite}@keyframes lc-search-sparkles-k{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(.75) rotate(-15deg)}60%{transform:scale(1.1) rotate(8deg)}}@media (prefers-reduced-motion:reduce){.a-search-sparkles *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 3h2"/>
+<path class="e2" pathLength="1" d="M15 2v2"/>
+<path class="e3" pathLength="1" d="M18.419 14A8 8 0 1 1 10 3.062"/>
+<path class="e4" pathLength="1" d="M19 6v4"/>
+<path class="e5" pathLength="1" d="m21 21-4.34-4.34"/>
+<path class="e6" pathLength="1" d="M21 8h-4"/>
+</svg>

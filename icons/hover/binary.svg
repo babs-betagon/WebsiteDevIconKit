@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-binary a-binary">
+<style>.a-binary *{transform-box:view-box}.a-binary:hover>*{transform-origin:12px 12px;animation:lc-binary-p 1.6s ease-in-out infinite}@keyframes lc-binary-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-binary *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" x="14" y="14" width="4" height="6" rx="2"/>
+<rect class="e2" pathLength="1" x="6" y="4" width="4" height="6" rx="2"/>
+<path class="e3" pathLength="1" d="M6 20h4"/>
+<path class="e4" pathLength="1" d="M14 10h4"/>
+<path class="e5" pathLength="1" d="M6 14h2v6"/>
+<path class="e6" pathLength="1" d="M14 4h2v6"/>
+</svg>

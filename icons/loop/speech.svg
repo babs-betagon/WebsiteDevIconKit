@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech a-speech">
+<style>.a-speech *{transform-box:view-box}.a-speech>*{transform-origin:12px 22px;animation:lc-speech-m 1s ease-in-out infinite}@keyframes lc-speech-m{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-6deg) translateY(-1px)}75%{transform:rotate(6deg) translateY(-1px)}}@media (prefers-reduced-motion:reduce){.a-speech *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.8 5.8 0 0 1 .029 2.758L2 20"/>
+<path class="e2" pathLength="1" d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"/>
+<path class="e3" pathLength="1" d="M17 15a3.5 3.5 0 0 0-.025-4.975"/>
+</svg>

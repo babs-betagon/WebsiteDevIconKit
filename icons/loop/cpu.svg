@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu a-cpu">
+<style>.a-cpu *{transform-box:view-box}.a-cpu>:nth-child(-n+12){animation:lc-cpu-p 1.6s linear infinite}.a-cpu>:nth-child(2n){animation-delay:-.8s}.a-cpu .e14{transform-origin:12px 12px;animation:lc-cpu-c 1.6s ease-in-out infinite}@keyframes lc-cpu-p{0%,100%{opacity:1}50%{opacity:.25}}@keyframes lc-cpu-c{0%,100%{transform:scale(1)}50%{transform:scale(.85)}}@media (prefers-reduced-motion:reduce){.a-cpu *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 20v2"/>
+<path class="e2" pathLength="1" d="M12 2v2"/>
+<path class="e3" pathLength="1" d="M17 20v2"/>
+<path class="e4" pathLength="1" d="M17 2v2"/>
+<path class="e5" pathLength="1" d="M2 12h2"/>
+<path class="e6" pathLength="1" d="M2 17h2"/>
+<path class="e7" pathLength="1" d="M2 7h2"/>
+<path class="e8" pathLength="1" d="M20 12h2"/>
+<path class="e9" pathLength="1" d="M20 17h2"/>
+<path class="e10" pathLength="1" d="M20 7h2"/>
+<path class="e11" pathLength="1" d="M7 20v2"/>
+<path class="e12" pathLength="1" d="M7 2v2"/>
+<rect class="e13" pathLength="1" x="4" y="4" width="16" height="16" rx="2"/>
+<rect class="e14" pathLength="1" x="8" y="8" width="8" height="8" rx="1"/>
+</svg>

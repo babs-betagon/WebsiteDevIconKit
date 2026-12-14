@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shapes a-shapes">
+<style>.a-shapes *{transform-box:view-box}.a-shapes:hover>*{transform-origin:12px 12px;animation:lc-shapes-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-shapes-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-shapes *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z"/>
+<rect class="e2" pathLength="1" x="3" y="14" width="7" height="7" rx="1"/>
+<circle class="e3" pathLength="1" cx="17.5" cy="17.5" r="3.5"/>
+</svg>

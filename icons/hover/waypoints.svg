@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-waypoints a-waypoints">
+<style>.a-waypoints *{transform-box:view-box}.a-waypoints:hover>*{stroke-dasharray:1 2;animation:lc-waypoints-d 2.6s ease-in-out infinite both}.a-waypoints:hover .e2{animation-delay:0.10s}.a-waypoints:hover .e3{animation-delay:0.20s}.a-waypoints:hover .e4{animation-delay:0.30s}.a-waypoints:hover .e5{animation-delay:0.40s}.a-waypoints:hover .e6{animation-delay:0.50s}.a-waypoints:hover .e7{animation-delay:0.60s}.a-waypoints:hover .e8{animation-delay:0.70s}.a-waypoints:hover .e9{animation-delay:0.80s}.a-waypoints:hover .e10{animation-delay:0.90s}.a-waypoints:hover .e11{animation-delay:1.00s}.a-waypoints:hover .e12{animation-delay:1.10s}.a-waypoints:hover .e13{animation-delay:1.20s}.a-waypoints:hover .e14{animation-delay:1.30s}.a-waypoints:hover .e15{animation-delay:1.40s}.a-waypoints:hover .e16{animation-delay:1.50s}.a-waypoints:hover .e17{animation-delay:1.60s}.a-waypoints:hover .e18{animation-delay:1.70s}.a-waypoints:hover .e19{animation-delay:1.80s}.a-waypoints:hover .e20{animation-delay:1.90s}.a-waypoints:hover .e21{animation-delay:2.00s}.a-waypoints:hover .e22{animation-delay:2.10s}.a-waypoints:hover .e23{animation-delay:2.20s}.a-waypoints:hover .e24{animation-delay:2.30s}@keyframes lc-waypoints-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-waypoints *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="m10.586 5.414-5.172 5.172"/>
+<path class="e2" pathLength="1" d="m18.586 13.414-5.172 5.172"/>
+<path class="e3" pathLength="1" d="M6 12h12"/>
+<circle class="e4" pathLength="1" cx="12" cy="20" r="2"/>
+<circle class="e5" pathLength="1" cx="12" cy="4" r="2"/>
+<circle class="e6" pathLength="1" cx="20" cy="12" r="2"/>
+<circle class="e7" pathLength="1" cx="4" cy="12" r="2"/>
+</svg>

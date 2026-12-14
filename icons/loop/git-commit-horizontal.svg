@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-commit-horizontal a-git-commit-horizontal">
+<style>.a-git-commit-horizontal *{transform-box:view-box}.a-git-commit-horizontal>*{transform-origin:12px 12px;animation:lc-git-commit-horizontal-p 1.6s ease-in-out infinite}@keyframes lc-git-commit-horizontal-p{0%,50%,100%{transform:scale(1)}25%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.a-git-commit-horizontal *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="3"/>
+<line class="e2" pathLength="1" x1="3" x2="9" y1="12" y2="12"/>
+<line class="e3" pathLength="1" x1="15" x2="21" y1="12" y2="12"/>
+</svg>

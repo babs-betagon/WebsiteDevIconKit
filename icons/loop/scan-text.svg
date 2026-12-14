@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-text a-scan-text">
+<style>.a-scan-text *{transform-box:view-box}.a-scan-text :is(.e6,.e7){stroke-dasharray:1 2;animation:lc-scan-text-d 2s ease-out infinite both}.a-scan-text .e7{animation-delay:0.12s}@keyframes lc-scan-text-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-scan-text *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3 7V5a2 2 0 0 1 2-2h2"/>
+<path class="e2" pathLength="1" d="M17 3h2a2 2 0 0 1 2 2v2"/>
+<path class="e3" pathLength="1" d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+<path class="e4" pathLength="1" d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+<path class="e5" pathLength="1" d="M7 8h8"/>
+<path class="e6" pathLength="1" d="M7 12h10"/>
+<path class="e7" pathLength="1" d="M7 16h6"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot-off a-bot-off">
+<style>.a-bot-off *{transform-box:view-box}.a-bot-off:hover :is(.e1,.e4,.e5,.e7){stroke-dasharray:1 2;animation:lc-bot-off-d 2s ease-out infinite both}.a-bot-off:hover .e4{animation-delay:0.12s}.a-bot-off:hover .e5{animation-delay:0.24s}.a-bot-off:hover .e7{animation-delay:0.36s}@keyframes lc-bot-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-bot-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M13.67 8H18a2 2 0 0 1 2 2v4.33"/>
+<path class="e2" pathLength="1" d="M2 14h2"/>
+<path class="e3" pathLength="1" d="M20 14h2"/>
+<path class="e4" pathLength="1" d="M22 22 2 2"/>
+<path class="e5" pathLength="1" d="M8 8H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 1.414-.586"/>
+<path class="e6" pathLength="1" d="M9 13v2"/>
+<path class="e7" pathLength="1" d="M9.67 4H12v2.33"/>
+</svg>

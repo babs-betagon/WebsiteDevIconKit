@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-face-expressionless a-face-expressionless">
+<style>.a-face-expressionless *{transform-box:view-box}.a-face-expressionless>*{animation:lc-face-expressionless-h 1.6s ease-in-out infinite}@keyframes lc-face-expressionless-h{0%,30%,60%,100%{transform:translateY(0)}15%,45%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){.a-face-expressionless *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 10h2"/>
+<path class="e2" pathLength="1" d="M8 10h2"/>
+<path class="e3" pathLength="1" d="M8 16h8"/>
+<circle class="e4" pathLength="1" cx="12" cy="12" r="10"/>
+</svg>

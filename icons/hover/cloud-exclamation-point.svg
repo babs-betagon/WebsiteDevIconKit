@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-exclamation-point a-cloud-exclamation-point">
+<style>.a-cloud-exclamation-point *{transform-box:view-box}.a-cloud-exclamation-point:hover>*{animation:lc-cloud-exclamation-point-d 3s ease-in-out infinite}@keyframes lc-cloud-exclamation-point-d{0%,100%{transform:translateX(0)}50%{transform:translateX(1.8px)}}@media (prefers-reduced-motion:reduce){.a-cloud-exclamation-point *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12v4"/>
+<path class="e2" pathLength="1" d="M12 20h.01"/>
+<path class="e3" pathLength="1" d="M8.128 16.949A7 7 0 1 1 15.71 8h1.79a1 1 0 0 1 0 9h-1.642"/>
+</svg>

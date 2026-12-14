@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-router a-router">
+<style>.a-router *{transform-box:view-box}.a-router:hover>*{stroke-dasharray:1 2;animation:lc-router-d 2.6s ease-in-out infinite both}.a-router:hover .e2{animation-delay:0.10s}.a-router:hover .e3{animation-delay:0.20s}.a-router:hover .e4{animation-delay:0.30s}.a-router:hover .e5{animation-delay:0.40s}.a-router:hover .e6{animation-delay:0.50s}.a-router:hover .e7{animation-delay:0.60s}.a-router:hover .e8{animation-delay:0.70s}.a-router:hover .e9{animation-delay:0.80s}.a-router:hover .e10{animation-delay:0.90s}.a-router:hover .e11{animation-delay:1.00s}.a-router:hover .e12{animation-delay:1.10s}.a-router:hover .e13{animation-delay:1.20s}.a-router:hover .e14{animation-delay:1.30s}.a-router:hover .e15{animation-delay:1.40s}.a-router:hover .e16{animation-delay:1.50s}.a-router:hover .e17{animation-delay:1.60s}.a-router:hover .e18{animation-delay:1.70s}.a-router:hover .e19{animation-delay:1.80s}.a-router:hover .e20{animation-delay:1.90s}.a-router:hover .e21{animation-delay:2.00s}.a-router:hover .e22{animation-delay:2.10s}.a-router:hover .e23{animation-delay:2.20s}.a-router:hover .e24{animation-delay:2.30s}@keyframes lc-router-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-router *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="20" height="8" x="2" y="14" rx="2"/>
+<path class="e2" pathLength="1" d="M6.01 18H6"/>
+<path class="e3" pathLength="1" d="M10.01 18H10"/>
+<path class="e4" pathLength="1" d="M15 10v4"/>
+<path class="e5" pathLength="1" d="M17.84 7.17a4 4 0 0 0-5.66 0"/>
+<path class="e6" pathLength="1" d="M20.66 4.34a8 8 0 0 0-11.31 0"/>
+</svg>

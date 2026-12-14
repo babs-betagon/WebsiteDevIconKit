@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag a-shopping-bag">
+<style>.a-shopping-bag *{transform-box:view-box}.a-shopping-bag:hover>*{transform-origin:12px 22px;animation:lc-shopping-bag-b 2s ease-in infinite both}@keyframes lc-shopping-bag-b{0%{transform:translateY(-5px) scale(1,1);opacity:0}30%{transform:translateY(0) scale(1,1);opacity:1}38%{transform:translateY(0) scale(1.06,.94)}48%,100%{transform:translateY(0) scale(1,1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-shopping-bag *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M16 10a4 4 0 0 1-8 0"/>
+<path class="e2" pathLength="1" d="M3.103 6.034h17.794"/>
+<path class="e3" pathLength="1" d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/>
+</svg>

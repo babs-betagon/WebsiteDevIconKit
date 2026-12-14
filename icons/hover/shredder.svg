@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shredder a-shredder">
+<style>.a-shredder *{transform-box:view-box}.a-shredder:hover>*{transform-origin:12px 12px;animation:lc-shredder-w 1.8s ease-in-out infinite}@keyframes lc-shredder-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-shredder *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 13V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5"/>
+<path class="e2" pathLength="1" d="M14 2v5a1 1 0 0 0 1 1h5"/>
+<path class="e3" pathLength="1" d="M10 22v-5"/>
+<path class="e4" pathLength="1" d="M14 19v-2"/>
+<path class="e5" pathLength="1" d="M18 20v-3"/>
+<path class="e6" pathLength="1" d="M2 13h20"/>
+<path class="e7" pathLength="1" d="M6 20v-3"/>
+</svg>

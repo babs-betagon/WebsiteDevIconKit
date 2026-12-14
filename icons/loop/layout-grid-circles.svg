@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid-circles a-layout-grid-circles">
+<style>.a-layout-grid-circles *{transform-box:view-box}.a-layout-grid-circles>*{transform-origin:12px 20px;animation:lc-layout-grid-circles-l 2s ease-in-out infinite}@keyframes lc-layout-grid-circles-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-layout-grid-circles *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="17.5" cy="17.5" r="3.5"/>
+<circle class="e2" pathLength="1" cx="17.5" cy="6.5" r="3.5"/>
+<circle class="e3" pathLength="1" cx="6.5" cy="17.5" r="3.5"/>
+<circle class="e4" pathLength="1" cx="6.5" cy="6.5" r="3.5"/>
+</svg>

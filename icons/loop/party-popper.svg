@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-party-popper a-party-popper">
+<style>.a-party-popper *{transform-box:view-box}.a-party-popper>*{stroke-dasharray:1 2;animation:lc-party-popper-d 2.6s ease-in-out infinite both}.a-party-popper .e2{animation-delay:0.10s}.a-party-popper .e3{animation-delay:0.20s}.a-party-popper .e4{animation-delay:0.30s}.a-party-popper .e5{animation-delay:0.40s}.a-party-popper .e6{animation-delay:0.50s}.a-party-popper .e7{animation-delay:0.60s}.a-party-popper .e8{animation-delay:0.70s}.a-party-popper .e9{animation-delay:0.80s}.a-party-popper .e10{animation-delay:0.90s}.a-party-popper .e11{animation-delay:1.00s}.a-party-popper .e12{animation-delay:1.10s}.a-party-popper .e13{animation-delay:1.20s}.a-party-popper .e14{animation-delay:1.30s}.a-party-popper .e15{animation-delay:1.40s}.a-party-popper .e16{animation-delay:1.50s}.a-party-popper .e17{animation-delay:1.60s}.a-party-popper .e18{animation-delay:1.70s}.a-party-popper .e19{animation-delay:1.80s}.a-party-popper .e20{animation-delay:1.90s}.a-party-popper .e21{animation-delay:2.00s}.a-party-popper .e22{animation-delay:2.10s}.a-party-popper .e23{animation-delay:2.20s}.a-party-popper .e24{animation-delay:2.30s}@keyframes lc-party-popper-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-party-popper *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M10 2.015a3 3 0 0 1 .836 3.216"/>
+<path class="e2" pathLength="1" d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2"/>
+<path class="e3" pathLength="1" d="M15 2h.01"/>
+<path class="e4" pathLength="1" d="M21 16h.01"/>
+<path class="e5" pathLength="1" d="M22 11.764a3 3 0 0 0-4.246.247"/>
+<path class="e6" pathLength="1" d="M22 7h.01"/>
+<path class="e7" pathLength="1" d="M3.828 15.828 8.13 20.13"/>
+<path class="e8" pathLength="1" d="m5.46 11.462 7.001 7"/>
+<path class="e9" pathLength="1" d="M6 3h.01"/>
+<path class="e10" pathLength="1" d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z"/>
+</svg>

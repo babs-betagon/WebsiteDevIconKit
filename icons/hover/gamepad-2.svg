@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gamepad-2 a-gamepad-2">
+<style>.a-gamepad-2 *{transform-box:view-box}.a-gamepad-2:hover>*{transform-origin:12px 12px;animation:lc-gamepad-2-t 1.6s ease-in-out infinite}.a-gamepad-2:hover .e3{animation:lc-gamepad-2-t 1.6s ease-in-out infinite,lc-gamepad-2-b .4s steps(1) infinite}.a-gamepad-2:hover .e4{animation:lc-gamepad-2-t 1.6s ease-in-out infinite,lc-gamepad-2-b .4s steps(1) -.2s infinite}@keyframes lc-gamepad-2-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}@keyframes lc-gamepad-2-b{0%,49%{opacity:1}50%,100%{opacity:.2}}@media (prefers-reduced-motion:reduce){.a-gamepad-2 *{animation:none!important}}</style>
+<line class="e1" pathLength="1" x1="6" x2="10" y1="11" y2="11"/>
+<line class="e2" pathLength="1" x1="8" x2="8" y1="9" y2="13"/>
+<line class="e3" pathLength="1" x1="15" x2="15.01" y1="12" y2="12"/>
+<line class="e4" pathLength="1" x1="18" x2="18.01" y1="10" y2="10"/>
+<path class="e5" pathLength="1" d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5"/>
+</svg>

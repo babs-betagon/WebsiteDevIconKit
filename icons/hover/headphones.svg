@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-headphones a-headphones">
+<style>.a-headphones *{transform-box:view-box}.a-headphones:hover>*{transform-origin:12px 12px;animation:lc-headphones-h 1s ease-in-out infinite}@keyframes lc-headphones-h{0%,50%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-6deg) translateY(-.6px)}75%{transform:rotate(6deg) translateY(-.6px)}}@media (prefers-reduced-motion:reduce){.a-headphones *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>
+</svg>

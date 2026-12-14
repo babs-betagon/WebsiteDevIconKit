@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plug a-plug">
+<style>.a-plug *{transform-box:view-box}.a-plug:hover>*{animation:lc-plug-f 1.8s linear infinite}@keyframes lc-plug-f{0%,100%{opacity:1}8%{opacity:.15}14%{opacity:1}20%{opacity:.3}26%{opacity:1}}@media (prefers-reduced-motion:reduce){.a-plug *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 22v-5"/>
+<path class="e2" pathLength="1" d="M15 8V2"/>
+<path class="e3" pathLength="1" d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"/>
+<path class="e4" pathLength="1" d="M9 8V2"/>
+</svg>

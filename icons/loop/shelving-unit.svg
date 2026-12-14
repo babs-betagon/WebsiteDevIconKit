@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shelving-unit a-shelving-unit">
+<style>.a-shelving-unit *{transform-box:view-box}.a-shelving-unit>*{stroke-dasharray:1 2;animation:lc-shelving-unit-d 2.6s ease-in-out infinite both}.a-shelving-unit .e2{animation-delay:0.10s}.a-shelving-unit .e3{animation-delay:0.20s}.a-shelving-unit .e4{animation-delay:0.30s}.a-shelving-unit .e5{animation-delay:0.40s}.a-shelving-unit .e6{animation-delay:0.50s}.a-shelving-unit .e7{animation-delay:0.60s}.a-shelving-unit .e8{animation-delay:0.70s}.a-shelving-unit .e9{animation-delay:0.80s}.a-shelving-unit .e10{animation-delay:0.90s}.a-shelving-unit .e11{animation-delay:1.00s}.a-shelving-unit .e12{animation-delay:1.10s}.a-shelving-unit .e13{animation-delay:1.20s}.a-shelving-unit .e14{animation-delay:1.30s}.a-shelving-unit .e15{animation-delay:1.40s}.a-shelving-unit .e16{animation-delay:1.50s}.a-shelving-unit .e17{animation-delay:1.60s}.a-shelving-unit .e18{animation-delay:1.70s}.a-shelving-unit .e19{animation-delay:1.80s}.a-shelving-unit .e20{animation-delay:1.90s}.a-shelving-unit .e21{animation-delay:2.00s}.a-shelving-unit .e22{animation-delay:2.10s}.a-shelving-unit .e23{animation-delay:2.20s}.a-shelving-unit .e24{animation-delay:2.30s}@keyframes lc-shelving-unit-d{0%{stroke-dashoffset:1.02}55%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-shelving-unit *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 12V9a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/>
+<path class="e2" pathLength="1" d="M16 20v-3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3"/>
+<path class="e3" pathLength="1" d="M20 22V2"/>
+<path class="e4" pathLength="1" d="M4 12h16"/>
+<path class="e5" pathLength="1" d="M4 20h16"/>
+<path class="e6" pathLength="1" d="M4 2v20"/>
+<path class="e7" pathLength="1" d="M4 4h16"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package-question-mark a-package-question-mark">
+<style>.a-package-question-mark *{transform-box:view-box}.a-package-question-mark :is(.e5,.e6){transform-origin:19px 18px;animation:lc-package-question-mark-w 1.8s ease-in-out infinite}@keyframes lc-package-question-mark-w{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(10deg)}30%{transform:rotate(-8deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}@media (prefers-reduced-motion:reduce){.a-package-question-mark *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 22V12l8.71-5"/>
+<path class="e2" pathLength="1" d="M21 10.342V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.332"/>
+<path class="e3" pathLength="1" d="M3.29 7 12 12"/>
+<path class="e4" pathLength="1" d="m7.5 4.27 9 5.15"/>
+<path class="e5" pathLength="1" d="M19 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1"/>
+<path class="e6" pathLength="1" d="M19 22h.01"/>
+</svg>

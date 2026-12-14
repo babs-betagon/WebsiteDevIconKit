@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-kanban a-folder-kanban">
+<style>.a-folder-kanban *{transform-box:view-box}.a-folder-kanban:hover>*{transform-origin:12px 20px;animation:lc-folder-kanban-l 2s ease-in-out infinite}@keyframes lc-folder-kanban-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-folder-kanban *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2"/>
+<path class="e2" pathLength="1" d="M8 10v4"/>
+<path class="e3" pathLength="1" d="M12 10v2"/>
+<path class="e4" pathLength="1" d="M16 10v6"/>
+</svg>

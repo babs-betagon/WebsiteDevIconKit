@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-check a-user-round-check">
+<style>.a-user-round-check *{transform-box:view-box}.a-user-round-check:hover :is(.e3){stroke-dasharray:1 2;animation:lc-user-round-check-d 2s ease-out infinite both}@keyframes lc-user-round-check-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-user-round-check *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M2 21a8 8 0 0 1 13.292-6"/>
+<circle class="e2" pathLength="1" cx="10" cy="8" r="5"/>
+<path class="e3" pathLength="1" d="m16 19 2 2 4-4"/>
+</svg>

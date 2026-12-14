@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flask-conical a-flask-conical">
+<style>.a-flask-conical *{transform-box:view-box}.a-flask-conical:hover>*{transform-origin:12px 20px;animation:lc-flask-conical-f 2s ease-in-out infinite}.a-flask-conical:hover .e2{transform-origin:12px 15px;animation:lc-flask-conical-l 2s ease-in-out infinite}@keyframes lc-flask-conical-f{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}@keyframes lc-flask-conical-l{0%,100%{transform:rotate(0)}25%{transform:rotate(7deg)}75%{transform:rotate(-7deg)}}@media (prefers-reduced-motion:reduce){.a-flask-conical *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/>
+<path class="e2" pathLength="1" d="M6.453 15h11.094"/>
+<path class="e3" pathLength="1" d="M8.5 2h7"/>
+</svg>

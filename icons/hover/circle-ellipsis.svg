@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-ellipsis a-circle-ellipsis">
+<style>.a-circle-ellipsis *{transform-box:view-box}.a-circle-ellipsis:hover :is(.e2,.e3){transform-origin:14.51px 12px;animation:lc-circle-ellipsis-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-circle-ellipsis:hover .e3{animation-delay:0.10s}@keyframes lc-circle-ellipsis-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-circle-ellipsis *{animation:none!important}}</style>
+<circle class="e1" pathLength="1" cx="12" cy="12" r="10"/>
+<path class="e2" pathLength="1" d="M17 12h.01"/>
+<path class="e3" pathLength="1" d="M12 12h.01"/>
+<path class="e4" pathLength="1" d="M7 12h.01"/>
+</svg>

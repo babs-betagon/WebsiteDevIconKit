@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shell a-shell">
+<style>.a-shell *{transform-box:view-box}.a-shell:hover>*{transform-origin:12px 12px;animation:lc-shell-t 3s cubic-bezier(.6,0,.3,1) infinite}@keyframes lc-shell-t{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.a-shell *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M14 11a2 2 0 1 1-4 0 4 4 0 0 1 8 0 6 6 0 0 1-12 0 8 8 0 0 1 16 0 10 10 0 1 1-20 0 11.93 11.93 0 0 1 2.42-7.22 2 2 0 1 1 3.16 2.44"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flashlight-off a-flashlight-off">
+<style>.a-flashlight-off *{transform-box:view-box}.a-flashlight-off:hover :is(.e1,.e3,.e4,.e5){stroke-dasharray:1 2;animation:lc-flashlight-off-d 2s ease-out infinite both}.a-flashlight-off:hover .e3{animation-delay:0.12s}.a-flashlight-off:hover .e4{animation-delay:0.24s}.a-flashlight-off:hover .e5{animation-delay:0.36s}@keyframes lc-flashlight-off-d{0%,8%{stroke-dashoffset:1.02}50%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.a-flashlight-off *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M11.652 6H18"/>
+<path class="e2" pathLength="1" d="M12 13v1"/>
+<path class="e3" pathLength="1" d="M16 16v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V6"/>
+<path class="e4" pathLength="1" d="m2 2 20 20"/>
+<path class="e5" pathLength="1" d="M7.649 2H17a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8a4 4 0 0 0-.55 1.007"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house-wifi a-house-wifi">
+<style>.a-house-wifi *{transform-box:view-box}.a-house-wifi :is(.e1,.e2,.e4){transform-origin:12px 13px;animation:lc-house-wifi-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-house-wifi .e2{animation-delay:0.10s}.a-house-wifi .e4{animation-delay:0.20s}@keyframes lc-house-wifi-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-house-wifi *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M9.5 13.866a4 4 0 0 1 5 .01"/>
+<path class="e2" pathLength="1" d="M12 17h.01"/>
+<path class="e3" pathLength="1" d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+<path class="e4" pathLength="1" d="M7 10.754a8 8 0 0 1 10 0"/>
+</svg>

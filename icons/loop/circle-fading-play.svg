@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-fading-play a-circle-fading-play">
+<style>.a-circle-fading-play *{transform-box:view-box}.a-circle-fading-play :is(.e2,.e6){transform-origin:12.46px 15px;animation:lc-circle-fading-play-p 2s cubic-bezier(.3,1.4,.5,1) infinite both}.a-circle-fading-play .e6{animation-delay:0.10s}@keyframes lc-circle-fading-play-p{0%{transform:scale(0);opacity:0}30%{transform:scale(1.12);opacity:1}42%,100%{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.a-circle-fading-play *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M12 2a10 10 0 0 1 7.38 16.75"/>
+<path class="e2" pathLength="1" d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/>
+<path class="e3" pathLength="1" d="M2.5 8.875a10 10 0 0 0-.5 3"/>
+<path class="e4" pathLength="1" d="M2.83 16a10 10 0 0 0 2.43 3.4"/>
+<path class="e5" pathLength="1" d="M4.636 5.235a10 10 0 0 1 .891-.857"/>
+<path class="e6" pathLength="1" d="M8.644 21.42a10 10 0 0 0 7.631-.38"/>
+</svg>

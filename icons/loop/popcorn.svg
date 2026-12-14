@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-popcorn a-popcorn">
+<style>.a-popcorn *{transform-box:view-box}.a-popcorn>*{transform-origin:12px 22px;animation:lc-popcorn-t 2s ease-in-out infinite}@keyframes lc-popcorn-t{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@media (prefers-reduced-motion:reduce){.a-popcorn *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M18 8a2 2 0 0 0 0-4 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0 0 4"/>
+<path class="e2" pathLength="1" d="M10 22 9 8"/>
+<path class="e3" pathLength="1" d="m14 22 1-14"/>
+<path class="e4" pathLength="1" d="M20 8c.5 0 .9.4.8 1l-2.6 12c-.1.5-.7 1-1.2 1H7c-.6 0-1.1-.4-1.2-1L3.2 9c-.1-.6.3-1 .8-1Z"/>
+</svg>

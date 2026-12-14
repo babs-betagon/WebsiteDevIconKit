@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-qr-code a-qr-code">
+<style>.a-qr-code *{transform-box:view-box}.a-qr-code:hover>*{transform-origin:12px 20px;animation:lc-qr-code-l 2s ease-in-out infinite}@keyframes lc-qr-code-l{0%,70%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-1.5px) rotate(-4deg)}55%{transform:translateY(0) rotate(1deg)}}@media (prefers-reduced-motion:reduce){.a-qr-code *{animation:none!important}}</style>
+<rect class="e1" pathLength="1" width="5" height="5" x="3" y="3" rx="1"/>
+<rect class="e2" pathLength="1" width="5" height="5" x="16" y="3" rx="1"/>
+<rect class="e3" pathLength="1" width="5" height="5" x="3" y="16" rx="1"/>
+<path class="e4" pathLength="1" d="M21 16h-3a2 2 0 0 0-2 2v3"/>
+<path class="e5" pathLength="1" d="M21 21v.01"/>
+<path class="e6" pathLength="1" d="M12 7v3a2 2 0 0 1-2 2H7"/>
+<path class="e7" pathLength="1" d="M3 12h.01"/>
+<path class="e8" pathLength="1" d="M12 3h.01"/>
+<path class="e9" pathLength="1" d="M12 16v.01"/>
+<path class="e10" pathLength="1" d="M16 12h1"/>
+<path class="e11" pathLength="1" d="M21 12v.01"/>
+<path class="e12" pathLength="1" d="M12 21v-1"/>
+</svg>

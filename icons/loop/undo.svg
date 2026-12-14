@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-undo a-undo">
+<style>.a-undo *{transform-box:view-box}.a-undo>*{transform-origin:12px 12px;animation:lc-undo-r 1.8s ease-in-out infinite}@keyframes lc-undo-r{0%,75%,100%{transform:rotate(0)}30%{transform:rotate(-18deg)}55%{transform:rotate(6deg)}}@media (prefers-reduced-motion:reduce){.a-undo *{animation:none!important}}</style>
+<path class="e1" pathLength="1" d="M3 7v6h6"/>
+<path class="e2" pathLength="1" d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/>
+</svg>
